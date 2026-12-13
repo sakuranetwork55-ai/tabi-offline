@@ -1,0 +1,1220 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><script>try{window.COCO_HOST=parent.__cocoHosts["dl"];window.BOOT=JSON.parse(window.COCO_HOST.bootJSON);}catch(e){}</script></head><body><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>ディズニーの名前でフランス語・英語</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
+<style>
+/* Layout: phone-first study app. Three tabs (きょう / 単語帳 / きろく) over a fixed tab bar; lessons take the whole screen with a fixed answer bar.
+   One showpiece: word cards printed on French school-notebook paper (Seyès ruling + red margin) with the picture as a sticker.
+   Rule: only things you can press get the raised lip; everything else is a flat surface. */
+:root{
+  --bg:#F4F5FA; --surface:#FFFFFF; --surface-2:#EDEFF6; --ink:#211D3A; --ink-2:#4A4664; --muted:#77738F; --line:#E3E5EF; --line-2:#CED1E2;
+  --primary:#5B3FE0; --primary-d:#4129B8; --primary-ink:#FFFFFF; --primary-soft:#ECE8FF;
+  --ok:#1AA35E; --ok-d:#11804A; --ok-soft:#DDF5E8; --ok-ink:#0C6338;
+  --ng:#E14F33; --ng-d:#B83A20; --ng-soft:#FFE5DE; --ng-ink:#9E2F17;
+  --flame:#FF8A1F; --flame-d:#C85F00; --flame-soft:#FFF0DE;
+  --gold:#F2B01E; --gold-soft:#FFF4D2; --gold-ink:#8A5B00;
+  --m:#2C62E8; --m-soft:#E4ECFF; --f:#D62E76; --f-soft:#FFE4EF;
+  --unit:#5B3FE0; --unit-ink:#FFFFFF; --unit-btn:#FFFFFF; --unit-btn-ink:#5B3FE0;
+  --on:#FFFFFF; --scrim:rgba(20,14,46,.48);
+  --lift:0 1px 0 rgba(33,29,58,.04),0 14px 32px -20px rgba(45,32,120,.38);
+  --r-s:8px; --r-m:12px; --r-l:16px;
+  --t-xs:12px; --t-s:13.5px; --t-m:15px; --t-l:18px; --t-xl:22px; --t-xxl:28px;
+  --f-fr:"Fredoka","Arial Rounded MT Bold","Helvetica Neue",Arial,sans-serif;
+  --f-body:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#14121D; --surface:#1E1B2A; --surface-2:#282438; --ink:#F1EFF8; --ink-2:#CAC6DD; --muted:#9C97B5; --line:#2F2B42; --line-2:#433E5C;
+    --primary:#A08CFF; --primary-d:#6A52E0; --primary-ink:#140F2B; --primary-soft:#2B2450;
+    --ok:#43D08C; --ok-d:#239E62; --ok-soft:#163626; --ok-ink:#8DF0BE;
+    --ng:#FF7B5E; --ng-d:#D0563B; --ng-soft:#3E211A; --ng-ink:#FFB6A4;
+    --flame:#FFA341; --flame-d:#FFB766; --flame-soft:#3A2914;
+    --gold:#FFCB52; --gold-soft:#372D14; --gold-ink:#FFCB52;
+    --m:#86AAFF; --m-soft:#1C2849; --f:#FF7DB3; --f-soft:#42192D;
+    --unit:#4532B5; --unit-ink:#FFFFFF; --unit-btn:#FFFFFF; --unit-btn-ink:#4532B5;
+    --on:#14121D; --scrim:rgba(0,0,0,.6);
+    --lift:0 1px 0 rgba(0,0,0,.3),0 16px 34px -20px rgba(0,0,0,.8);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#14121D; --surface:#1E1B2A; --surface-2:#282438; --ink:#F1EFF8; --ink-2:#CAC6DD; --muted:#9C97B5; --line:#2F2B42; --line-2:#433E5C;
+  --primary:#A08CFF; --primary-d:#6A52E0; --primary-ink:#140F2B; --primary-soft:#2B2450;
+  --ok:#43D08C; --ok-d:#239E62; --ok-soft:#163626; --ok-ink:#8DF0BE;
+  --ng:#FF7B5E; --ng-d:#D0563B; --ng-soft:#3E211A; --ng-ink:#FFB6A4;
+  --flame:#FFA341; --flame-d:#FFB766; --flame-soft:#3A2914;
+  --gold:#FFCB52; --gold-soft:#372D14; --gold-ink:#FFCB52;
+  --m:#86AAFF; --m-soft:#1C2849; --f:#FF7DB3; --f-soft:#42192D;
+    --unit:#4532B5; --unit-ink:#FFFFFF; --unit-btn:#FFFFFF; --unit-btn-ink:#4532B5;
+  --on:#14121D; --scrim:rgba(0,0,0,.6);
+  --lift:0 1px 0 rgba(0,0,0,.3),0 16px 34px -20px rgba(0,0,0,.8);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--f-body); font-size:var(--t-m); font-weight:500; line-height:1.6;
+  -webkit-font-smoothing:antialiased; -webkit-tap-highlight-color:transparent;
+  padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:12px 0;
+}
+button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none}
+:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#view{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:20px;padding-bottom:calc(108px + env(safe-area-inset-bottom,0px))}
+svg.ic{display:block;width:100%;height:100%}
+.ui{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:800}
+p{margin:0}
+
+/* ---------- pressables: the only things with a raised lip ---------- */
+.b3{appearance:none;border:0;border-radius:var(--r-m);min-height:52px;padding:10px 18px;font-weight:800;font-size:var(--t-m);letter-spacing:.06em;cursor:pointer;
+  background:var(--c,var(--primary));color:var(--ci,var(--primary-ink));box-shadow:0 2px 0 var(--cd,var(--primary-d)),0 6px 14px -10px var(--cd,var(--primary-d));transform:translateY(0);transition:transform .07s,box-shadow .07s}
+.b3:active:not(:disabled){transform:translateY(2px);box-shadow:0 0 0 var(--cd,var(--primary-d))}
+.b3:disabled{--c:var(--surface-2);--ci:var(--muted);--cd:var(--line-2);cursor:default;box-shadow:none}
+.b3.ok{--c:var(--ok);--cd:var(--ok-d);--ci:var(--on)}
+.b3.ng{--c:var(--ng);--cd:var(--ng-d);--ci:var(--on)}
+.b3.ghost{--c:var(--surface);--ci:var(--ink);--cd:var(--line-2);box-shadow:0 0 0 1px var(--line-2) inset,0 2px 0 var(--line-2)}
+.b3.ghost:active:not(:disabled){box-shadow:0 0 0 1px var(--line-2) inset}
+.b3.inv{--c:var(--unit-btn);--ci:var(--unit-btn-ink);--cd:rgba(20,10,70,.3)}
+.b3.wide{width:100%}
+.b3 small{display:block;font-size:var(--t-xs);font-weight:700;letter-spacing:.02em;opacity:.85}
+.tap{appearance:none;cursor:pointer;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);box-shadow:0 2px 0 var(--line);transition:transform .07s,box-shadow .07s,background .12s}
+.tap:active:not(:disabled){transform:translateY(2px);box-shadow:0 0 0 var(--line)}
+.tap:disabled{cursor:default}
+/* flat surfaces: information only */
+.panel{background:var(--surface);border-radius:var(--r-l)}
+
+/* ---------- french words ---------- */
+.hw{font-family:var(--f-fr);font-weight:600;letter-spacing:.005em;overflow-wrap:anywhere;min-width:0}
+.hw .art{font-weight:500;opacity:.72}
+.g-m{color:var(--m)} .g-f{color:var(--f)}
+.kana{font-size:var(--t-s);color:var(--muted);letter-spacing:.08em;font-weight:700}
+.gp{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-xs);font-weight:700;line-height:1;padding:6px 10px 6px 8px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
+.gp i{font-family:var(--f-fr);font-style:normal;font-weight:600;font-size:12px;opacity:.8}
+.gp.m{background:var(--m-soft);color:var(--m)} .gp.f{background:var(--f-soft);color:var(--f)}
+.gp .dot{width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+
+/* ---------- mascot ---------- */
+.coco{display:inline-block;flex:none;width:var(--s,72px);height:var(--s,72px)}
+.coco svg{display:block;width:100%;height:100%;overflow:visible}
+.coco.idle svg{animation:bob 3.2s ease-in-out infinite;transform-origin:50% 100%}
+.coco.hop svg{animation:hop .9s cubic-bezier(.3,.7,.3,1) 2;transform-origin:50% 100%}
+.coco.sad svg{transform:rotate(-6deg);transform-origin:50% 100%}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px) rotate(-2deg)}}
+@keyframes hop{0%{transform:translateY(0) scale(1,1)}20%{transform:translateY(0) scale(1.08,.9)}50%{transform:translateY(-18%) scale(.95,1.06)}80%{transform:translateY(0) scale(1.05,.94)}100%{transform:translateY(0) scale(1,1)}}
+.bubble{position:relative;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-m);padding:10px 14px;font-weight:700;line-height:1.55;min-width:0}
+.bubble::before{content:"";position:absolute;left:-7px;top:22px;width:12px;height:12px;background:var(--surface);border-left:1px solid var(--line-2);border-bottom:1px solid var(--line-2);transform:rotate(45deg);border-radius:0 0 0 2px}
+.bubble .fr{font-family:var(--f-fr);font-weight:600;color:var(--primary)}
+.speak{display:flex;align-items:flex-start;gap:14px}
+
+/* ---------- top bar ---------- */
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px}
+.logo{display:flex;align-items:center;gap:8px;font-family:var(--f-fr);font-weight:700;font-size:24px;letter-spacing:.01em;line-height:1}
+.logo .head{width:38px;height:38px;border-radius:10px;background:var(--primary-soft);display:grid;place-items:center;overflow:hidden}
+.logo .head svg{width:34px;height:34px;margin-top:4px}
+.stats{display:flex;gap:6px}
+.stat{display:inline-flex;align-items:center;gap:5px;padding:6px 11px 6px 7px;border-radius:999px;background:var(--surface);font-family:var(--f-fr);font-weight:600;font-size:16px;line-height:1;font-variant-numeric:tabular-nums}
+.stat .si{width:20px;height:20px}
+.stat.fire{color:var(--flame-d)} .stat.fire.off{color:var(--muted)} .stat.fire.off .si{filter:grayscale(1);opacity:.5}
+.stat.gold{color:var(--gold-ink)}
+
+/* ---------- home ---------- */
+.hero{display:flex;align-items:flex-end;gap:10px;margin-top:-4px}
+.hero .coco{--s:88px}
+.hero .bubble{flex:1;margin-bottom:20px;font-size:var(--t-m)}
+.unit{position:relative;background:var(--unit);color:var(--unit-ink);border-radius:var(--r-l);padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.unit::after{content:"";position:absolute;right:-38px;top:-48px;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.08);pointer-events:none}
+.unit-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:var(--t-s);font-weight:700;opacity:.86;font-variant-numeric:tabular-nums}
+.unit-name{display:flex;align-items:center;gap:12px;font-size:var(--t-xxl);line-height:1.2}
+.unit-name .ui-ic{width:52px;height:52px;border-radius:12px;background:rgba(255,255,255,.18);display:grid;place-items:center;flex:none}
+.unit-name .ui-ic svg{width:36px;height:36px}
+.unit-bar{height:10px;border-radius:999px;background:rgba(255,255,255,.22);overflow:hidden}
+.unit-bar i{display:block;height:100%;border-radius:999px;background:var(--unit-btn)}
+.unit .b3{margin-top:4px;min-height:56px;font-size:var(--t-l)}
+.unit .sub{font-size:var(--t-xs);font-weight:700;opacity:.8;text-align:center;margin-top:-4px}
+.goal{padding:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 14px;align-items:center}
+.ring{position:relative;width:var(--rs,64px);height:var(--rs,64px);flex:none}
+.ring svg{display:block;width:100%;height:100%;transform:rotate(-90deg)}
+.ring .rt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font-family:var(--f-fr);font-weight:600;font-variant-numeric:tabular-nums}
+.ring .rt b{font-weight:600;font-size:calc(var(--rs,64px) * .34)}
+.ring .rt .si{width:46%;height:46%}
+.goal h2{font-size:var(--t-m)}
+.goal p{font-size:var(--t-s);color:var(--muted);font-weight:700;margin-top:2px}
+.goal p b{color:var(--ink);font-weight:800}
+.week{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;padding-top:12px;border-top:1px solid var(--line)}
+.wd{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:var(--t-xs);font-weight:700;color:var(--muted)}
+.wd .dc{width:32px;height:32px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center}
+.wd .dc .si{width:20px;height:20px}
+.wd.met .dc{background:var(--flame-soft)}
+.wd.today{color:var(--ink)}
+.wd.today .dc{box-shadow:0 0 0 2.5px var(--flame)}
+.wd.today:not(.met) .dc{box-shadow:0 0 0 2.5px var(--line-2);background:var(--surface)}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:-8px}
+.sec-h h2{font-size:var(--t-l)}
+.sec-h span{font-size:var(--t-xs);color:var(--muted);font-weight:700}
+.list{display:flex;flex-direction:column;gap:10px}
+.row{width:100%;display:flex;align-items:center;gap:12px;padding:12px 14px;min-height:64px}
+.row .ri{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;flex:none;background:var(--primary-soft);color:var(--primary)}
+.row .ri svg{width:24px;height:24px}
+.row .rt2{flex:1;min-width:0}
+.row b{display:block;font-size:var(--t-m);font-weight:800;line-height:1.35}
+.row small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700}
+.row .rn{font-family:var(--f-fr);font-weight:600;font-size:var(--t-l);color:var(--ng);font-variant-numeric:tabular-nums}
+.row .chev{width:18px;height:18px;color:var(--muted);flex:none}
+.row:disabled{opacity:.5}
+.row:disabled .rn{color:var(--muted)}
+
+/* ---------- words tab ---------- */
+.bar{height:10px;border-radius:999px;background:var(--surface-2);overflow:hidden;display:flex}
+.bar i{display:block;height:100%;background:var(--ok);border-radius:999px}
+.bar.sm{height:6px}
+.overall{padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.overall .on{display:flex;align-items:baseline;gap:8px;font-weight:700;color:var(--muted);font-size:var(--t-s);flex-wrap:wrap}
+.overall .on b{font-family:var(--f-fr);font-size:38px;line-height:1;color:var(--ink);font-weight:600}
+.overall .on .seen{margin-left:auto}
+.back{appearance:none;display:inline-flex;align-items:center;gap:2px;border:0;background:none;padding:8px 6px 8px 0;font-weight:800;color:var(--ink-2);cursor:pointer;font-size:var(--t-s)}
+.back svg{width:20px;height:20px}
+.chead{display:flex;align-items:center;gap:14px;margin-top:-8px}
+.chead .chi{width:60px;height:60px;flex:none;border-radius:14px;background:var(--surface);display:grid;place-items:center}
+.chead .chi svg{width:44px;height:44px}
+.chead h1{font-size:var(--t-xl)}
+.chead p{font-size:var(--t-s);color:var(--muted);font-weight:700}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.row2 .b3{font-size:var(--t-s);letter-spacing:.03em;padding:10px 10px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:var(--t-xs);color:var(--muted);font-weight:700;margin-bottom:-8px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:9px;height:9px;border-radius:50%;background:var(--surface);box-shadow:inset 0 0 0 2px var(--line-2)}
+.legend i.ok{background:var(--ok);box-shadow:none} .legend i.ng{background:var(--ng);box-shadow:none}
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.wt{display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 6px 10px;text-align:center;position:relative;min-width:0}
+.wt .wi{width:46px;height:46px;margin-bottom:2px}
+.wt .hw{font-size:var(--t-m);line-height:1.2}
+.wt small{font-size:11px;color:var(--muted);font-weight:700;line-height:1.3}
+.wt .sd{position:absolute;top:8px;right:8px;width:9px;height:9px;border-radius:50%;background:var(--surface);box-shadow:inset 0 0 0 2px var(--line-2)}
+.wt .sd.ok{background:var(--ok);box-shadow:none} .wt .sd.ng{background:var(--ng);box-shadow:none}
+.wt.unseen .wi{filter:grayscale(1);opacity:.35}
+
+/* ---------- me tab ---------- */
+.sgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sbox{display:flex;align-items:center;gap:12px;padding:16px}
+.sbox:nth-child(odd){border-right:1px solid var(--line)}
+.sbox:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.sbox .sbi{width:30px;height:30px;flex:none}
+.sbox b{display:block;font-family:var(--f-fr);font-weight:600;font-size:26px;line-height:1.05;font-variant-numeric:tabular-nums}
+.sbox small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;padding:14px 6px 12px;min-width:0;border-radius:var(--r-m)}
+.badge .bi{width:56px;height:56px;border-radius:50%;background:var(--gold-soft);display:grid;place-items:center;box-shadow:0 0 0 3px var(--gold),0 0 0 6px var(--gold-soft)}
+.badge .bi .ic{width:60%;height:60%}
+.badge b{font-size:12.5px;font-weight:800;line-height:1.3;margin-top:6px}
+.badge small{font-size:10.5px;color:var(--muted);font-weight:700;line-height:1.4}
+.badge.lock .bi{background:var(--surface-2);box-shadow:none}
+.badge.lock .bi .ic{filter:grayscale(1);opacity:.3}
+.badge.lock b{color:var(--muted)}
+.settings{padding:2px 16px}
+.set{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0;flex-wrap:wrap}
+.set+.set{border-top:1px solid var(--line)}
+.set>span{font-weight:800;font-size:var(--t-s);flex:1 1 11em;min-width:0}
+.set>span small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700;margin-top:1px}
+.seg{display:inline-flex;gap:3px;padding:3px;border-radius:10px;background:var(--surface-2)}
+.seg button{appearance:none;border:0;background:transparent;border-radius:7px;padding:6px 12px;min-height:34px;font-family:var(--f-fr),var(--f-body);font-weight:600;font-size:var(--t-s);cursor:pointer;color:var(--muted)}
+.seg button[aria-checked="true"]{background:var(--surface);color:var(--primary);box-shadow:0 1px 0 var(--line-2),0 1px 3px rgba(0,0,0,.06)}
+.sw{appearance:none;border:0;background:var(--line-2);width:50px;height:30px;border-radius:999px;position:relative;cursor:pointer;flex:none;transition:background .2s}
+.sw::after{content:"";position:absolute;top:4px;left:4px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .2s}
+.sw[aria-checked="true"]{background:var(--ok)}
+.sw[aria-checked="true"]::after{transform:translateX(20px)}
+.linkbtn{appearance:none;background:none;border:0;padding:2px 0;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:var(--t-s);font-weight:700}
+.linkbtn.armed{color:var(--ng)}
+.credit{font-size:11.5px;color:var(--muted);line-height:1.6}
+.sic{display:inline-block;width:18px;height:18px;flex:none;vertical-align:-4px}
+.syncwarn{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border-radius:var(--r-m);background:var(--gold-soft);color:var(--ink)}
+.syncwarn .sic{width:26px;height:26px;color:var(--gold-ink)}
+.syncwarn b{display:block;font-size:var(--t-s);font-weight:800;line-height:1.4}
+.syncwarn small{display:block;font-size:var(--t-xs);color:var(--ink-2);font-weight:700;line-height:1.55}
+.syncfoot{display:flex;align-items:center;justify-content:center;gap:6px;font-size:var(--t-xs);font-weight:700;color:var(--muted);min-height:18px}
+.syncst{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-s);font-weight:800;color:var(--muted);white-space:nowrap}
+.syncst.cloud{color:var(--ok-ink)} .syncst.local,.syncst.error{color:var(--ng-ink)}
+
+/* ---------- tab bar ---------- */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);box-shadow:0 -1px 0 var(--line);
+  padding:6px max(16px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.tabbar .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:6px}
+.tabbar button{appearance:none;border:0;background:none;border-radius:14px;padding:4px 4px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.04em}
+.tabbar .ti{width:52px;height:30px;border-radius:999px;display:grid;place-items:center;transition:background .15s}
+.tabbar .ti svg{width:24px;height:24px}
+.tabbar button[aria-current="page"]{color:var(--primary)}
+.tabbar button[aria-current="page"] .ti{background:var(--primary-soft)}
+.tabbar button[aria-current="page"] .ui{stroke-width:2.4}
+
+/* ---------- lesson ---------- */
+.lhead{display:flex;align-items:center;gap:12px}
+.xbtn{appearance:none;border:0;background:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;cursor:pointer;color:var(--muted);flex:none;margin-left:-8px}
+.xbtn svg{width:26px;height:26px}
+.lbar{flex:1;height:12px;border-radius:999px;background:var(--surface-2);overflow:hidden;min-width:0}
+.lbar i{display:block;height:100%;width:0;border-radius:999px;background:var(--ok);position:relative;transition:width .45s cubic-bezier(.3,.8,.3,1)}
+.combo{display:inline-flex;align-items:center;gap:3px;font-family:var(--f-fr);font-weight:600;color:var(--flame-d);font-size:16px;flex:none;min-width:44px;justify-content:flex-end}
+.combo .si{width:20px;height:20px}
+.prompt{font-size:var(--t-xl);font-weight:800;line-height:1.35;margin-bottom:-4px}
+.qspeak{display:flex;align-items:center;gap:12px}
+.qspeak .coco{--s:80px}
+.qspeak .bubble{flex:1;padding:12px 12px 12px 16px;display:flex;align-items:center;gap:10px;min-width:0}
+.qspeak .bubble::before{top:auto;bottom:24px}
+.qspeak .qw{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.qspeak .hw{font-size:clamp(26px,8vw,34px);line-height:1.15}
+.qspeak .hw.long{font-size:clamp(21px,6.4vw,27px)}
+.qspeak .hw.xl{font-size:clamp(18px,5.4vw,23px)}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;min-height:62px;padding:8px 14px;font-size:var(--t-m);font-weight:800;min-width:0}
+.opt .k{width:24px;height:24px;border-radius:6px;border:1px solid var(--line-2);display:grid;place-items:center;font-family:var(--f-fr);font-size:13px;font-weight:600;color:var(--muted);flex:none}
+.opt .oi{width:36px;height:36px;flex:none}
+.opt .ot{min-width:0;overflow-wrap:anywhere}
+.opt.sel{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary),0 2px 0 var(--primary);background:var(--primary-soft);color:var(--primary)}
+.opt.sel .k{border-color:var(--primary);color:var(--primary)}
+.opt.right{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok),0 2px 0 var(--ok);background:var(--ok-soft);color:var(--ok-ink)}
+.opt.wrong{border-color:var(--ng);box-shadow:inset 0 0 0 1px var(--ng),0 2px 0 var(--ng);background:var(--ng-soft);color:var(--ng-ink)}
+.opt.right .k{border-color:var(--ok);color:var(--ok-ink)} .opt.wrong .k{border-color:var(--ng);color:var(--ng-ink)}
+.opt.dim{opacity:.45}
+.pics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pics .opt{flex-direction:column;justify-content:center;padding:14px 8px 12px;gap:8px;position:relative}
+.pics .opt .oi{width:min(76px,21vw);height:min(76px,21vw)}
+.pics .opt .k{position:absolute;top:8px;left:8px;width:24px;height:24px}
+.pics .opt .ot{font-size:var(--t-s);line-height:1.35;min-height:1.35em;text-align:center}
+
+/* the showpiece: the picture side of the word card, themed per language (LANG.paper)
+   shop (France): a café shop front — striped awning over a window, the picture displayed inside
+   post (Britain): an airmail postcard — the picture is the stamp, with today's postmark */
+:root{--awn:#C8323F;--awn-2:#FFFAF2;--wall:#F6EEDF;--wall-2:#FBF7EE;--frame:#2F5D4A;--glass:rgba(255,255,255,.35);--am-red:#D52B3A;--am-blue:#1F3F9E;--pm:rgba(30,40,95,.58);--post:#FFFDF7;--stamp:#E4EEFA}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--awn:#B23642;--awn-2:#E9DFCD;--wall:#2B2633;--wall-2:#2F2A38;--frame:#5E9C7F;--glass:rgba(255,255,255,.04);--am-red:#E0566A;--am-blue:#6F8BEA;--pm:rgba(214,220,255,.42);--post:#221F31;--stamp:#DCE7F5}}
+:root[data-theme="dark"]{--awn:#B23642;--awn-2:#E9DFCD;--wall:#2B2633;--wall-2:#2F2A38;--frame:#5E9C7F;--glass:rgba(255,255,255,.04);--am-red:#E0566A;--am-blue:#6F8BEA;--pm:rgba(214,220,255,.42);--post:#221F31;--stamp:#DCE7F5}
+.shop{position:relative;background:linear-gradient(var(--wall),var(--wall-2))}
+.shop::before{content:"";position:absolute;left:0;right:0;top:0;height:46px;z-index:1;pointer-events:none;
+  background:repeating-linear-gradient(90deg,var(--awn) 0 22px,var(--awn-2) 22px 44px);
+  -webkit-mask:radial-gradient(11px at 50% 0,#000 98%,#0000) 0 35px/22px 22px repeat-x,linear-gradient(#000 0 0) 0 0/100% 35px no-repeat;
+  mask:radial-gradient(11px at 50% 0,#000 98%,#0000) 0 35px/22px 22px repeat-x,linear-gradient(#000 0 0) 0 0/100% 35px no-repeat;
+  filter:drop-shadow(0 3px 2px rgba(0,0,0,.18))}
+.shop::after{content:"";position:absolute;inset:58px 22px 0;border:4px solid var(--frame);border-bottom:0;border-radius:10px 10px 0 0;z-index:0;pointer-events:none;
+  background:linear-gradient(125deg,var(--glass),transparent 45%)}
+.stage.shop .tag{left:auto;right:30px;top:66px;background:var(--frame);color:#fff;box-shadow:none;z-index:2}
+.stage.shop .pic{margin-top:40px}
+.post{position:relative;background:var(--post)}
+.post::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;border:7px solid transparent;
+  border-image:repeating-linear-gradient(-45deg,var(--am-red) 0 9px,transparent 9px 14px,var(--am-blue) 14px 23px,transparent 23px 28px) 7}
+.stage.post .tag{left:18px;top:17px;z-index:3}
+.stage .pic.stamp{width:auto;height:auto;filter:drop-shadow(0 7px 9px rgba(40,28,110,.22))}
+.stamp .st{--r:4.5px;--g:11px;display:block;width:clamp(112px,33vw,140px);aspect-ratio:5/6;padding:6px;background:#fff;
+  -webkit-mask:radial-gradient(var(--r) at var(--r) var(--r),#0000 96%,#000) calc(-1*var(--r)) calc(-1*var(--r))/var(--g) var(--g) round,linear-gradient(#000 0 0) content-box;
+  mask:radial-gradient(var(--r) at var(--r) var(--r),#0000 96%,#000) calc(-1*var(--r)) calc(-1*var(--r))/var(--g) var(--g) round,linear-gradient(#000 0 0) content-box}
+.stamp .sti{position:relative;display:grid;place-items:center;height:100%;padding:8px 8px 18px;background:var(--stamp);border-radius:2px}
+.stage .stamp .sti svg{width:84%;height:auto;filter:none}
+.stamp .val{position:absolute;left:7px;bottom:4px;font-family:var(--f-fr);font-weight:700;font-size:13px;line-height:1;color:#C8202F}
+.pm{position:absolute;z-index:3;right:max(8px,6%);top:20px;width:112px;height:60px;color:var(--pm);transform:rotate(-9deg);pointer-events:none}
+.pm text{font-family:var(--f-fr);font-weight:600;fill:currentColor}
+@media (prefers-color-scheme: light){.pm{mix-blend-mode:multiply}}
+.wcard{background:var(--surface);border-radius:var(--r-l);overflow:hidden;box-shadow:var(--lift)}
+.stage{position:relative;height:clamp(180px,54vw,240px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stage .pic{width:clamp(108px,34vw,150px);height:clamp(108px,34vw,150px);flex:none;position:relative;z-index:1;transform:rotate(-4deg);animation:stick .55s cubic-bezier(.3,1.5,.5,1)}
+.stage .pic svg{display:block;width:100%;height:100%;filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff) drop-shadow(0 8px 10px rgba(40,28,110,.22))}
+.face.back .stage .pic{animation:none}
+.stage .tag{position:absolute;left:16px;top:12px;font-size:var(--t-xs);font-weight:800;padding:4px 10px;border-radius:999px;background:var(--surface);color:var(--ink-2);box-shadow:0 1px 0 var(--line)}
+.stage .tag.m{color:var(--m)} .stage .tag.f{color:var(--f)}
+.iinfo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line)}
+.hwrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hwrow .hw{min-width:0}
+.iinfo .hw{font-size:clamp(30px,9vw,40px);line-height:1.12}
+.iinfo .hw.long{font-size:clamp(24px,7vw,31px)} .iinfo .hw.xl{font-size:clamp(20px,5.8vw,26px)}
+.irow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.mean{font-size:var(--t-xxl);font-weight:800;line-height:1.3}
+.fem{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:var(--t-s);font-weight:700}
+.fem .k{font-size:var(--t-xs);color:var(--muted)}
+.fem .hw{font-size:19px;color:var(--alt,var(--f))}
+.memo{font-size:var(--t-s);line-height:1.7;background:var(--surface-2);border-radius:var(--r-s);padding:9px 12px;font-weight:700;color:var(--ink-2)}
+.memo .k{font-size:var(--t-xs);color:var(--muted);margin-right:8px}
+/* 覚えるためのフック（つながり・まめ知識・ひとこと・使ってみよう） */
+.hooks{display:flex;flex-direction:column;background:var(--surface-2);border-radius:var(--r-m);padding:2px 14px;text-align:left}
+.hk{display:flex;flex-direction:column;gap:3px;padding:10px 0;min-width:0}
+.hk+.hk{border-top:1px solid var(--line-2)}
+.hk .k{display:flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--hkc,var(--muted));line-height:1.3}
+.hk .k .ui{width:15px;height:15px;flex:none;stroke-width:2.3}
+.hk p{font-size:var(--t-s);line-height:1.7;font-weight:700;color:var(--ink-2);overflow-wrap:anywhere}
+.hk.ln{--hkc:var(--primary)} .hk.fun{--hkc:var(--flame-d)} .hk.ex{--hkc:var(--ok-ink)} .hk.mn{--hkc:var(--primary)}
+.exrow{display:flex;align-items:center;gap:10px}
+.ext{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.ext .exf{font-family:var(--f-fr);font-weight:600;font-size:17px;line-height:1.35;color:var(--ink);overflow-wrap:anywhere}
+.ext .kana{font-size:var(--t-xs);letter-spacing:.04em;line-height:1.5}
+.ext .exj{font-size:var(--t-s);font-weight:700;color:var(--ink-2);line-height:1.5}
+.cardhooks{margin-top:14px;animation:slideUp .35s cubic-bezier(.3,1.1,.5,1) both}
+.cardhooks:empty{display:none}
+.fb .ft small.fbh{display:flex;gap:5px;margin-top:4px;font-size:var(--t-xs);line-height:1.55;font-weight:700;color:var(--ink-2)}
+.fb .ft small.fbh .ui{width:15px;height:15px;flex:none;margin-top:2px;color:var(--flame-d)}
+/* 文法・フレーズ */
+.pchead{display:flex;align-items:center;gap:8px;padding:10px 16px;background:var(--primary-soft);color:var(--primary);font-weight:800;font-size:var(--t-s);line-height:1.3}
+.pchead .pci{width:24px;height:24px;flex:none;display:grid;place-items:center}
+.pchead .pci svg{width:100%;height:100%}
+.pchead .pcu{margin-left:auto;font-size:var(--t-xs);color:var(--muted);font-weight:700;text-align:right}
+.phr{font-family:var(--f-fr);font-weight:600;font-size:clamp(23px,6.8vw,30px);line-height:1.25;overflow-wrap:anywhere;min-width:0}
+.pmean{font-size:var(--t-xl);font-weight:800;line-height:1.4}
+.gloss{display:flex;flex-wrap:wrap;gap:6px}
+.gl{display:inline-flex;flex-direction:column;align-items:flex-start;gap:1px;padding:5px 10px 6px;border-radius:6px;background:var(--surface-2);line-height:1.3;min-width:0}
+.gl b{font-family:var(--f-fr);font-weight:600;font-size:15px;color:var(--ink)}
+.gl small{font-size:11px;font-weight:700;color:var(--muted)}
+.gcard .iinfo{gap:10px}
+.gcard .gt{font-size:var(--t-l);font-weight:800;line-height:1.45}
+.gx{font-size:var(--t-s);line-height:1.75;font-weight:600;color:var(--ink-2)}
+.gtab{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden}
+.gr{display:flex;align-items:center;gap:10px;padding:8px 10px 8px 12px}
+.gr+.gr{border-top:1px solid var(--line)}
+.grt{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px}
+.grf{font-family:var(--f-fr);font-weight:600;font-size:17px;color:var(--ink);overflow-wrap:anywhere}
+.grt .kana{font-size:var(--t-xs);letter-spacing:.04em}
+.grj{flex-basis:100%;font-size:var(--t-xs);font-weight:700;color:var(--ink-2);line-height:1.5}
+.qja{font-size:var(--t-l);font-weight:800;line-height:1.45}
+.oans{min-height:66px;display:flex;flex-wrap:wrap;align-content:flex-start;align-items:center;gap:8px;padding:12px 2px 14px;border-bottom:1.5px solid var(--line-2)}
+.oans .ohint{color:var(--muted);font-size:var(--t-s);font-weight:700}
+.oend{font-family:var(--f-fr);font-weight:600;font-size:18px;color:var(--muted)}
+.obank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding-top:4px}
+.otile{appearance:none;border:1px solid var(--line-2);background:var(--surface);border-radius:8px;box-shadow:0 2px 0 var(--line);padding:7px 12px;min-height:44px;font-family:var(--f-fr);font-weight:600;font-size:17px;line-height:1.2;color:var(--ink);cursor:pointer;transition:transform .07s,box-shadow .07s}
+.otile:active:not(:disabled){transform:translateY(2px);box-shadow:0 0 0 var(--line)}
+.otile:disabled{cursor:default}
+.otile.used{background:var(--surface-2);border-color:var(--surface-2);color:transparent;box-shadow:none}
+.otile.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok-ink);box-shadow:0 2px 0 var(--ok)}
+.otile.ng{border-color:var(--ng);background:var(--ng-soft);color:var(--ng-ink);box-shadow:0 2px 0 var(--ng)}
+.psent{font-family:var(--f-fr);font-weight:600;font-size:21px;line-height:1.8;text-align:center;padding:4px 2px;overflow-wrap:anywhere}
+.blank{display:inline-block;min-width:3.2em;border-bottom:2px solid var(--line-2);color:var(--muted);text-align:center;padding:0 4px;line-height:1.35}
+.blank.on{border-color:var(--primary);color:var(--primary)}
+.blank.ok{border-color:var(--ok);color:var(--ok-ink)} .blank.ng{border-color:var(--ng);color:var(--ng-ink)}
+.opts.plist .opt{min-height:56px}
+.opts.plist .ot{font-family:var(--f-fr);font-weight:600;font-size:17px;line-height:1.35}
+.unit-g{font-size:var(--t-s);font-weight:700;opacity:.9;margin-top:-4px}
+.urow .ri.ic{background:var(--surface-2)}
+.urow .ri.ic svg{width:28px;height:28px}
+.urow .ust{font-family:var(--f-fr);font-weight:600;color:var(--ink-2);font-size:var(--t-m);flex:none;font-variant-numeric:tabular-nums;white-space:nowrap}
+.urow .ust small{display:inline;font-size:var(--t-xs);color:var(--muted)}
+.urow .ust .star svg{width:20px;height:20px;fill:var(--gold);display:block}
+.prow{display:flex;align-items:center;gap:6px;padding:4px 12px 4px 4px;border-radius:var(--r-m)}
+.prow-main{appearance:none;border:0;background:none;flex:1;min-width:0;display:flex;align-items:center;gap:10px;text-align:left;padding:8px 6px;cursor:pointer;color:inherit;font:inherit}
+.prow .sd{width:9px;height:9px;border-radius:50%;flex:none;background:var(--surface);box-shadow:inset 0 0 0 2px var(--line-2)}
+.prow .sd.ok{background:var(--ok);box-shadow:none} .prow .sd.ng{background:var(--ng);box-shadow:none}
+.prt{display:flex;flex-direction:column;min-width:0;gap:1px}
+.prf{font-family:var(--f-fr);font-weight:600;font-size:16.5px;line-height:1.35;color:var(--ink);overflow-wrap:anywhere}
+.prt .kana{font-size:11.5px;letter-spacing:.04em}
+.prj{font-size:var(--t-xs);font-weight:700;color:var(--ink-2);line-height:1.5}
+.prow.unseen .prf{color:var(--ink-2)}
+@media (max-width:439px){.etabs .in[style*="--n:5"] .ti{display:none}}
+/* 旅のまめ知識 */
+.tipcard{width:100%;text-align:left}
+.tipcard .stage{height:clamp(150px,44vw,200px)}
+.tipcard .stage .pic{width:clamp(96px,28vw,124px);height:clamp(96px,28vw,124px)}
+.tipcard .iinfo{gap:10px}
+.tiph{display:flex;align-items:center;gap:8px}
+.tiph .tpn{font-family:var(--f-fr);font-weight:600;font-size:clamp(22px,6.4vw,28px);line-height:1.2;overflow-wrap:anywhere;min-width:0}
+.tipsub{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.tipsub .tja{font-size:var(--t-l);font-weight:800;line-height:1.4}
+.tiphd{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:-6px}
+.tiphd h2{font-size:var(--t-m);display:flex;align-items:center;gap:6px}
+.tiphd .new{font-family:var(--f-fr);font-size:12px;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--flame);border-radius:999px;padding:1px 8px;line-height:1.6}
+.tiphd .cnt{font-size:var(--t-xs);font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.done-tip{animation:popIn .5s .35s backwards}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:12px;text-align:left;min-height:118px}
+.tt .tti{width:44px;height:44px;flex:none}
+.tt b{font-size:var(--t-s);font-weight:800;line-height:1.35}
+.tt small{font-family:var(--f-fr);font-size:12px;color:var(--muted);font-weight:500;line-height:1.3;overflow-wrap:anywhere}
+.tt .tti.ph{width:100%;height:auto;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:var(--surface-2);display:grid;place-items:center}
+.tt .tti.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tt .tti.ph svg{display:none;width:44px;height:44px}
+.tt .tti.ph.noimg img{display:none} .tt .tti.ph.noimg svg{display:block}
+.tipstage .tpfb{display:none}
+.tipstage.noimg .tphoto,.tipstage.noimg .tpcred{display:none}
+.tipstage.noimg .tpfb{display:block}
+.tphoto{position:relative;margin:0;height:clamp(180px,56vw,250px);overflow:hidden;background:var(--surface-2)}
+.tphoto img{display:block;width:100%;height:100%;object-fit:cover}
+.tphoto .tag{position:absolute;left:12px;top:12px;font-size:var(--t-xs);font-weight:800;padding:4px 10px;border-radius:999px;background:var(--surface);color:var(--ink-2);box-shadow:0 1px 0 var(--line)}
+.tpcred{font-size:11px;color:var(--muted);text-align:right;padding:5px 14px 0;line-height:1.4}
+.tpcred a{color:inherit}
+.tt.lock{background:var(--surface-2);box-shadow:none;border-color:transparent;cursor:default}
+.tt.lock .tti{color:var(--muted);display:grid;place-items:center;border-radius:12px;background:var(--surface)}
+.tt.lock .tti .ui{width:22px;height:22px}
+.tt.lock b,.tt.lock small{color:var(--muted)}
+.say{appearance:none;flex:none;width:46px;height:46px;padding:0;border-radius:50%;border:0;background:var(--primary);color:var(--primary-ink);display:inline-grid;place-items:center;cursor:pointer;box-shadow:0 2px 0 var(--primary-d);transition:transform .07s,box-shadow .07s}
+.say svg{width:24px;height:24px}
+.say:active{transform:translateY(2px);box-shadow:0 0 0 var(--primary-d)}
+.say.on .w{animation:wave .9s ease-in-out infinite}.say.on .w2{animation-delay:.2s}
+.say.sm{width:34px;height:34px;box-shadow:0 1px 0 var(--primary-d)} .say.sm svg{width:18px;height:18px}
+.say.lg{width:64px;height:64px;box-shadow:0 3px 0 var(--primary-d)} .say.lg svg{width:32px;height:32px}
+@keyframes wave{0%,100%{opacity:1}50%{opacity:.25}}
+/* match */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match .col{display:grid;gap:10px;align-content:start}
+.mt{min-height:58px;padding:8px 10px;font-weight:800;font-size:var(--t-m);line-height:1.3;display:flex;align-items:center;justify-content:center;text-align:center;gap:8px;min-width:0;transition:transform .07s,opacity .3s}
+.mt .hw{font-size:18px}
+.mt.sel{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary),0 2px 0 var(--primary);background:var(--primary-soft)}
+.mt.got{border-color:var(--ok);background:var(--ok-soft);box-shadow:inset 0 0 0 1px var(--ok),0 2px 0 var(--ok);opacity:.4}
+.mt.bad{border-color:var(--ng);background:var(--ng-soft);box-shadow:inset 0 0 0 1px var(--ng),0 2px 0 var(--ng);animation:shake .4s}
+/* flip card */
+.scene{perspective:1400px}
+.fcard{display:grid;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.75,.2,1);cursor:pointer}
+.fcard.flipped{transform:rotateY(180deg);cursor:default}
+.face{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:var(--r-l);overflow:hidden;min-width:0;box-shadow:var(--lift);background-color:var(--surface)}
+.face.back{transform:rotateY(180deg);display:block}
+/* iPhone の Safari は、中に重なり順（z-index）のある部品があると backface-visibility を無視して
+   うら側に表の面が鏡写しで透けるため、回転の途中で見えない方の面をはっきり隠す */
+.face{transform-style:flat;transition:visibility 0s .12s}
+.fcard.flipped .face.front,.fcard:not(.flipped) .face.back{visibility:hidden}
+.face.front{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;min-height:340px;padding:28px 18px 22px;-webkit-user-select:none;user-select:none}
+.face.front.shop{padding:86px 34px 26px}
+.face.front.post{padding:40px 22px 24px}
+.face.front .pm{top:16px;right:12px;width:96px;height:52px}
+.face.front .hw,.face.front .kana,.face.front .gp,.face.front .say,.face.front .hint{position:relative;z-index:2}
+.face.front .hw{font-size:clamp(38px,11vw,54px);line-height:1.1}
+.face.front .hw.long{font-size:clamp(28px,8.4vw,40px)} .face.front .hw.xl{font-size:clamp(23px,6.6vw,32px)}
+.face.front .say{margin-top:8px}
+.face.front .hint{font-size:var(--t-xs);color:var(--muted);font-weight:700;margin-top:4px}
+/* answer bar */
+.lfoot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--bg);box-shadow:0 -1px 0 var(--line);
+  padding:14px max(16px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));transition:background .2s}
+.lfoot .in{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.lfoot .btns{display:grid;grid-template-columns:1fr;gap:10px}
+.lfoot .btns.two{grid-template-columns:1fr 1fr}
+.lfoot.ok{background:var(--ok-soft);box-shadow:none}
+.lfoot.ng{background:var(--ng-soft);box-shadow:none}
+.fb{display:flex;align-items:center;gap:12px;animation:slideUp .28s cubic-bezier(.3,1.2,.5,1) both}
+.fb .coco{--s:56px}
+.fb .ft{min-width:0;display:flex;flex-direction:column;gap:1px}
+.fb .ft b{font-size:var(--t-xl);font-weight:800;line-height:1.3}
+.fb .ft .fr{font-family:var(--f-fr);font-weight:600}
+.lfoot.ok .ft{color:var(--ok-ink)} .lfoot.ng .ft{color:var(--ng-ink)}
+.fb .ft small{font-size:var(--t-s);font-weight:700;color:var(--ink)}
+.fb .ft small .hw{font-size:var(--t-m)}
+.lesson-pad{height:150px}
+/* finish */
+.finish{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;padding-top:28px}
+.finish .coco{--s:128px}
+.finish h1{font-size:var(--t-xxl)}
+.finish .sub{margin-top:-10px;font-family:var(--f-fr);font-weight:500;font-size:var(--t-l);color:var(--muted)}
+.results{width:100%;display:grid;grid-template-columns:repeat(3,1fr);padding:14px 4px}
+.results div{display:flex;flex-direction:column;align-items:center;gap:2px;animation:popIn .45s backwards}
+.results div+div{border-left:1px solid var(--line)}
+.results div:nth-child(2){animation-delay:.1s} .results div:nth-child(3){animation-delay:.2s}
+.results b{font-family:var(--f-fr);font-weight:600;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--c)}
+.results b small{font-family:var(--f-body);font-size:var(--t-xs);font-weight:800;margin-left:1px}
+.results span{font-size:var(--t-xs);font-weight:700;color:var(--muted)}
+.streakbox{width:100%;padding:20px 16px 16px;display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--flame-soft)}
+.streakbox .bigf{width:72px;height:72px;animation:flicker 1.6s ease-in-out infinite}
+.streakbox .sn{font-family:var(--f-fr);font-size:48px;font-weight:600;line-height:1;color:var(--flame-d)}
+.streakbox .sl{font-weight:800;color:var(--flame-d)}
+.streakbox .week{width:100%;max-width:330px;border-top-color:rgba(255,138,31,.18);margin-top:8px}
+.streakbox .wd:not(.met) .dc{background:var(--surface)}
+.goalline{width:100%;padding:14px 16px;display:flex;align-items:center;gap:14px;text-align:left}
+.goalline b{display:block;font-size:var(--t-m);font-weight:800}
+.goalline small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700}
+.newb{width:100%;display:flex;flex-direction:column;gap:10px}
+.newb h2{font-size:var(--t-m);text-align:left}
+.nb{display:flex;align-items:center;gap:12px;padding:12px 14px;text-align:left;background:var(--gold-soft);border-radius:var(--r-m);animation:popIn .55s backwards}
+.nb .bi{width:46px;height:46px;flex:none}
+.nb b{display:block;font-size:var(--t-m);font-weight:800} .nb small{display:block;font-size:var(--t-xs);color:var(--ink-2);font-weight:700}
+/* modal & toast */
+.modal{position:fixed;inset:0;z-index:40;background:var(--scrim);display:flex;align-items:flex-end;justify-content:center;animation:fade .2s}
+.msheet{background:var(--bg);width:100%;max-width:560px;border-radius:20px 20px 0 0;max-height:92vh;overflow:auto;
+  padding:20px max(16px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:14px;animation:slideUp .3s cubic-bezier(.3,1.1,.5,1)}
+.msheet h2{font-size:var(--t-l)}
+.msheet>p{color:var(--muted);font-weight:700;font-size:var(--t-s)}
+.toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:45;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:800;font-size:var(--t-s);display:flex;align-items:center;gap:8px;max-width:calc(100% - 32px);animation:slideDown .3s}
+.toast .ti{width:24px;height:24px;flex:none}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}
+@keyframes popIn{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes stick{0%{transform:rotate(-14deg) scale(.6);opacity:0}100%{transform:rotate(-4deg) scale(1);opacity:1}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+@keyframes slideUp{from{transform:translateY(24px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes slideDown{from{transform:translate(-50%,-16px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes flicker{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(1.06,1.1) rotate(-3deg)}60%{transform:scale(.97,1.03) rotate(2deg)}}
+/* ---------- inside 旅のしおり (html.embed): the trip app owns the bottom tab bar, so our tabs sit at the top ---------- */
+html.embed body{padding-block:8px 0}
+html.embed #tabbar{display:none}
+html.embed #view{padding-bottom:32px}
+.etabs{position:sticky;top:0;z-index:15;margin:-12px calc(-1 * max(16px,env(safe-area-inset-left,0px))) -10px;padding:8px max(16px,env(safe-area-inset-left,0px));background:var(--bg)}
+.etabs .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:4px;padding:4px;border-radius:12px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.etabs button{appearance:none;border:0;background:none;border-radius:9px;min-height:40px;padding:6px 2px;display:flex;align-items:center;justify-content:center;gap:4px;cursor:pointer;font-size:12.5px;font-weight:800;color:var(--muted);letter-spacing:.03em;white-space:nowrap;min-width:0}
+.etabs .ti{width:20px;height:20px;flex:none}
+.etabs button[aria-current="page"]{background:var(--primary-soft);color:var(--primary)}
+.etabs button[aria-current="page"] .ui{stroke-width:2.4}
+/* course switch: the logo becomes a button when the trip app offers more than one language */
+.lbtn{appearance:none;border:0;background:none;padding:0;color:inherit;font:inherit;cursor:pointer;display:flex;align-items:center;gap:8px;min-width:0}
+.lchip{display:inline-flex;align-items:center;gap:2px;padding:6px 6px 6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line-2);box-shadow:0 2px 0 var(--line);font-family:var(--f-body);font-size:var(--t-m);font-weight:800;letter-spacing:.02em;line-height:1.2;white-space:nowrap;transition:transform .07s,box-shadow .07s}
+.lchip .ui{width:20px;height:20px;color:var(--muted)}
+.lbtn:active .lchip{transform:translateY(2px);box-shadow:0 0 0 var(--line)}
+.crow .ri{background:var(--surface-2);overflow:hidden;width:48px;height:48px;border-radius:12px}
+.crow .ri svg{width:40px;height:40px;margin-top:6px}
+.crow[aria-current]{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary),0 2px 0 var(--primary)}
+.crow .cur{font-size:var(--t-xs);font-weight:800;color:var(--primary);white-space:nowrap}
+/* みんな: flat list of the trip members */
+.team{padding:2px 16px}
+.tm{display:flex;align-items:center;gap:12px;padding:13px 0}
+.tm+.tm{border-top:1px solid var(--line)}
+.tm .av{width:42px;height:42px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;font-size:var(--t-m);flex:none;line-height:1}
+.tm .tmn{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.tm .tmn b{display:flex;align-items:center;gap:6px;font-size:var(--t-m);font-weight:800;line-height:1.35;min-width:0}
+.tm .tmn b span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.tm .you{font-size:11px;font-weight:800;line-height:1.6;color:var(--primary);background:var(--primary-soft);border-radius:999px;padding:0 8px;flex:none}
+.tm .tmn small{font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.4}
+.tm .tmn .bar{margin-top:3px}
+.tm.none .av{filter:grayscale(.6);opacity:.55}
+.tm .tmc{display:flex;flex-direction:column;align-items:flex-end;gap:3px;flex:none;min-width:64px;line-height:1}
+.tm .tmc small{font-size:11px;font-weight:800;color:var(--muted)}
+.tm .tmc b{font-family:var(--f-fr);font-weight:600;font-size:26px;color:var(--ink);font-variant-numeric:tabular-nums}
+.tm .tmc b i{font-style:normal;font-family:var(--f-body);font-size:var(--t-xs);font-weight:800;margin-left:2px}
+.tm.none .tmc b{color:var(--muted)}
+/* まとまった一覧：1つの枠の中に、線で区切った行を並べる（行ごとの箱はやめる） */
+.list.grp{gap:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);box-shadow:0 2px 0 var(--line);overflow:hidden}
+.list.grp>.tap,.list.grp>.panel{border:0;border-radius:0;box-shadow:none;background:transparent}
+.list.grp>*+*{border-top:1px solid var(--line)!important}
+.list.grp>.tap:active:not(:disabled){transform:none;background:var(--surface-2)}
+.cats .row{min-height:58px;padding:10px 14px}
+.cats .cti{width:32px;height:32px;flex:none}
+.cats .rt2{display:flex;flex-direction:column;gap:7px}
+.cats .rt2 .bar{max-width:240px}
+.cats .cn{flex:none;font-size:var(--t-s);color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cats .cn .star{display:inline-flex;align-items:center;gap:4px;color:var(--gold-ink)}
+.cats .cn .star svg{width:14px;height:14px;fill:currentColor;stroke:none}
+.cats .mastered .bar i{background:var(--gold)}
+/* 完全に覚えた（もう出さない） */
+.lfoot .btns.mst{grid-template-columns:auto 1fr}
+.lfoot .btns.mst .b3.ghost{padding:8px 14px;font-size:var(--t-s);letter-spacing:.02em}
+.mstlink{appearance:none;border:0;background:none;align-self:center;font:inherit;font-size:var(--t-s);font-weight:700;color:var(--ink-2);text-decoration:underline;text-underline-offset:3px;padding:2px 6px;margin-bottom:-4px;cursor:pointer}
+.wt .sd.done,.legend i.done{background:var(--gold);box-shadow:0 0 0 2px var(--gold-soft)}
+.wrec{font-size:var(--t-s);color:var(--muted);font-weight:700;margin-top:-6px}
+.wrec b{color:var(--ink)}
+/* 思い出すレッスン：書いて答える・日本語→外国語のカード */
+.bubble.tq{align-items:center;gap:12px}
+.tq .tqi{width:44px;height:44px;flex:none}
+.tq .tqt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+.tq .qja{font-size:var(--t-xl)}
+.tbox{margin-top:2px}
+.tin{width:100%;font-family:var(--f-fr);font-weight:600;font-size:24px;line-height:1.2;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-m);padding:14px 16px;box-shadow:0 2px 0 var(--line);-webkit-appearance:none;appearance:none}
+.tin:focus{outline:none;border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary),0 2px 0 var(--primary)}
+.tin::placeholder{color:var(--muted);font-family:var(--f-body);font-weight:700;font-size:var(--t-m)}
+.tbox.ok .tin{border-color:var(--ok);background:var(--ok-soft);color:var(--ok-ink);box-shadow:inset 0 0 0 1px var(--ok)}
+.tbox.ng .tin{border-color:var(--ng);background:var(--ng-soft);color:var(--ng-ink);box-shadow:inset 0 0 0 1px var(--ng);text-decoration:line-through;text-decoration-thickness:2px}
+.tin:disabled{opacity:1;-webkit-text-fill-color:currentColor}
+.tnote{font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.6}
+.face.front.rface{gap:12px}
+.rface .rpic{width:clamp(96px,30vw,124px);height:clamp(96px,30vw,124px);position:relative;z-index:2;transform:rotate(-4deg);filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff) drop-shadow(0 8px 10px rgba(40,28,110,.22))}
+.rface .rpic svg{display:block;width:100%;height:100%}
+.rface .rja{position:relative;z-index:2;font-size:var(--t-xxl);font-weight:800;line-height:1.3;color:var(--ink)}
+.face.front.rface .gp{position:relative;z-index:2}
+.unit .b3 small{font-size:var(--t-xs);font-weight:700;opacity:.8;letter-spacing:.02em}
+.unit-alt{appearance:none;border:0;background:none;color:var(--unit-ink);opacity:.92;font:inherit;font-size:var(--t-s);font-weight:700;text-decoration:underline;text-underline-offset:3px;padding:4px 0 0;cursor:pointer;align-self:center}
+/* みんなで早押し：1台をテーブルに置いて、2〜4人で囲む */
+.bz-red{--sc:#E5484D;--sd:#B3303A;--si:#FFFFFF}
+.bz-blue{--sc:#2F6FEB;--sd:#1F4FB5;--si:#FFFFFF}
+.bz-green{--sc:#1E9E5A;--sd:#127243;--si:#FFFFFF}
+.bz-yellow{--sc:#F4B41E;--sd:#B98300;--si:#3B2A00}
+html.bzon,html.bzon body{overflow:hidden;overscroll-behavior:none}
+.bz{position:fixed;inset:0;z-index:30;background:var(--bg);display:flex;flex-direction:column;
+  padding:max(10px,env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px));
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+.bzh{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
+.bzh.top{transform:rotate(180deg)}
+.bzqa{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:4px 2px;overflow:hidden}
+.bzrow{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:10px}
+.bzb{appearance:none;border:0;border-radius:18px;min-height:clamp(78px,13vh,112px);padding:10px 14px 12px;background:var(--sc);color:var(--si);box-shadow:0 5px 0 var(--sd);
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:2px;font:inherit;text-align:left;cursor:pointer;position:relative;min-width:0;
+  touch-action:manipulation;transition:transform .06s,box-shadow .06s,opacity .15s,filter .15s}
+.bzb:active{transform:translateY(4px);box-shadow:0 1px 0 var(--sd)}
+.bzb .bzn{font-weight:800;font-size:var(--t-m);line-height:1.25;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bzb .bzs{font-weight:800;font-size:var(--t-s);line-height:1}
+.bzb .bzs b{font-family:var(--f-fr);font-size:32px;font-weight:600;margin-right:2px;letter-spacing:-.01em}
+.bzb .bzk{position:absolute;right:12px;bottom:12px;font-size:var(--t-xs);font-weight:800;opacity:.85;letter-spacing:.08em}
+.bzb.dim{opacity:.38;filter:saturate(.6)}
+.bzb.lock{background:var(--surface-2);color:var(--muted);box-shadow:0 5px 0 var(--line-2)}
+.bzb.on{box-shadow:0 0 0 3px var(--bg),0 0 0 7px var(--sc),0 5px 0 var(--sd);animation:bzpulse .9s ease-in-out infinite alternate}
+.bzb.win{box-shadow:0 0 0 3px var(--bg),0 0 0 7px var(--gold),0 5px 0 var(--sd)}
+@keyframes bzpulse{to{filter:brightness(1.12)}}
+.bzmid{position:relative;height:0;margin:9px 4px;border-top:2px dashed var(--line-2)}
+.bzquit{appearance:none;border:0;position:absolute;left:50%;top:0;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--surface);color:var(--muted);
+  box-shadow:0 0 0 1px var(--line-2),0 2px 0 var(--line-2);display:grid;place-items:center;cursor:pointer;z-index:2}
+.bzquit svg{width:20px;height:20px}
+.bz.side .bzquit{left:auto;right:max(10px,env(safe-area-inset-right,0px));top:max(10px,env(safe-area-inset-top,0px));transform:none}
+.bzno{font-size:var(--t-xs);font-weight:800;color:var(--muted);letter-spacing:.06em}
+.bzbig{font-size:var(--t-xl);font-weight:800;color:var(--ink-2)}
+.bzword{font-family:var(--f-fr);font-weight:600;line-height:1.15;color:var(--ink);overflow-wrap:anywhere;min-height:1.2em;max-width:100%}
+.bzword.mini{font-size:24px;color:var(--ink-2);min-height:0}
+.bzword.s1{font-size:48px}.bzword.s2{font-size:40px}.bzword.s3{font-size:32px}.bzword.s4{font-size:25px}
+.bzword .caret{display:inline-block;width:3px;height:.85em;margin-left:4px;border-radius:2px;background:var(--primary);vertical-align:-.06em;animation:bzblink 1s steps(1) infinite}
+@keyframes bzblink{50%{opacity:0}}
+.bzbar{width:min(240px,78%);height:6px;border-radius:999px;background:var(--surface-2);overflow:hidden;flex:none}
+.bzbar i{display:block;height:100%;border-radius:inherit;background:var(--muted);transform-origin:left center;animation:bzt var(--d) linear forwards}
+.bzbar.t i{background:var(--ng)}
+@keyframes bzt{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.bzhint{font-size:var(--t-xs);font-weight:700;color:var(--muted)}
+.bzwho{font-weight:800;font-size:var(--t-m);color:var(--ink)}
+.bzwho.c{color:var(--sd)}
+.bz-yellow.bzwho.c{color:#9A6B00}
+.bzch{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:420px}
+.bzch .tap{min-height:50px;padding:8px 10px;font:inherit;font-weight:800;font-size:var(--t-m);line-height:1.3;color:var(--ink);display:flex;align-items:center;justify-content:center;text-align:center}
+.bzmark{width:56px;height:56px;line-height:0;flex:none}
+.bzmark svg{width:100%;height:100%}
+.bzmark.ok{color:var(--ok)}.bzmark.ng{color:var(--ng)}
+.bzans .hw{font-size:34px}
+.bzja{font-size:var(--t-l);font-weight:800;color:var(--ink-2)}
+@media (max-height:620px){.bzword.s1{font-size:40px}.bzword.s2{font-size:34px}.bzmark{width:42px;height:42px}.bzword.mini{display:none}.bzans .hw{font-size:28px}.bzb{min-height:72px}.bzb .bzs b{font-size:26px}.bzch .tap{min-height:44px}}
+/* 早押し：遊ぶ前の設定・結果 */
+.bzhd{display:flex;align-items:center;gap:6px}
+.bzhd h1{font-size:var(--t-l)}
+.bzpanel{padding:4px 16px}
+.bzseats{display:flex;gap:14px;align-items:center;padding:12px 0 14px;border-top:1px solid var(--line)}
+.bzmap{flex:none;width:86px;height:124px;border-radius:16px;border:2px solid var(--line-2);background:var(--surface-2);display:flex;flex-direction:column;justify-content:space-between;padding:7px 6px}
+.bzmap .r{display:flex;justify-content:space-around;gap:2px}
+.bzmap .bzdot{width:22px;height:22px;font-size:10px}
+.bzdot{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--sc);color:var(--si);font-size:11px;font-weight:800;flex:none}
+.bzsl{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.bzseat{display:flex;align-items:center;gap:8px;min-width:0}
+.bzseat .bzpos{font-size:var(--t-xs);font-weight:800;color:var(--ink-2);width:5.2em;flex:none;line-height:1.3}
+.bzsel{flex:1;min-width:0;font:inherit;font-size:16px;font-weight:700;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-s);padding:7px 8px;appearance:auto}
+.bzrules{margin:0;padding-left:1.2em;font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.7}
+.bzrank{display:flex;flex-direction:column}
+.bzr{display:flex;align-items:center;gap:12px;padding:12px 16px}
+.bzr+.bzr{border-top:1px solid var(--line)}
+.bzr .no{width:2.2em;font-family:var(--f-fr);font-weight:600;font-size:var(--t-l);color:var(--muted);flex:none}
+.bzr.top .no{color:var(--gold-ink)}
+.bzr .nm{flex:1;min-width:0;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bzr .pt{font-family:var(--f-fr);font-weight:600;font-size:var(--t-xl)}
+.bzr .pt small{font-family:var(--f-body);font-size:var(--t-xs);font-weight:800;margin-left:2px;color:var(--muted)}
+.bzwin{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.bzwin .coco{--s:96px}
+.bzwin h2{font-size:var(--t-xl)}
+.bzwin p{font-weight:800;color:var(--ink-2)}
+.bzlog .bzl{display:flex;align-items:center;gap:10px;padding:10px 14px}
+.bzlog .bzl+.bzl{border-top:1px solid var(--line)}
+.bzlog .bzl .hw{font-size:var(--t-l)}
+.bzlog .bzl .ja{flex:1;min-width:0;font-weight:700;font-size:var(--t-s);color:var(--ink-2)}
+.bzlog .bzl .bzdot{width:22px;height:22px;font-size:10px}
+.bzlog .bzl .bzdot.none{background:var(--surface-2);color:var(--muted)}
+/* 旅のまめ知識：写真を選ぶ */
+.tphoto .tpchg{position:absolute;right:10px;bottom:10px;appearance:none;border:0;display:inline-flex;align-items:center;gap:5px;padding:6px 11px 6px 9px;border-radius:999px;background:rgba(20,16,40,.62);color:#fff;font:inherit;font-size:var(--t-xs);font-weight:700;line-height:1.2;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.tphoto .tpchg .ui{width:15px;height:15px}
+.tipstage>.tpcred .linkbtn{font-size:var(--t-xs)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pcand{appearance:none;border:0;padding:0;border-radius:var(--r-s);overflow:hidden;aspect-ratio:4/3;background:var(--surface-2);cursor:pointer;position:relative}
+.pcand img{display:block;width:100%;height:100%;object-fit:cover}
+.pcand.on{box-shadow:0 0 0 3px var(--primary)}
+.pcand:active{opacity:.75}
+.pmore{grid-column:1/-1;justify-self:center;padding:6px 0}
+.pphint{grid-column:1/-1;font-size:var(--t-s);color:var(--muted);font-weight:700;padding:18px 0;text-align:center}
+.ppurl{display:flex;flex-direction:column;gap:6px}
+.ppurl label{font-size:var(--t-xs);font-weight:800;color:var(--ink-2)}
+.ppurl-row{display:flex;gap:8px}
+.ppurl input{flex:1;min-width:0;font:inherit;font-size:16px;font-weight:500;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-s);padding:10px 12px}
+.ppurl input:focus{outline:2px solid var(--primary);outline-offset:0;border-color:transparent}
+.ppurl .b3{min-height:46px;padding:8px 16px}
+.ppact{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ppact .b3{min-height:46px;padding:8px 18px}
+.ppact .sp{flex:1}
+/* language theme (from the build) */
+/* ディズニーの名前でフランス語・英語：色（ピンク＝パリのお城のかべの色）。画面の部品は reader/reader.css
+   美術館のワイン色とまちがえないよう、明るいピンク。文字に使うピンクは --pt（白い地で読みやすい、こいピンク） */
+:root{--primary:#D6337F;--primary-d:#A51F5E;--primary-ink:#FFFFFF;--primary-soft:#FCE6F0;--pt:#B4266B}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--primary:#FF8CC4;--primary-d:#E0559A;--primary-ink:#2A0A1A;--primary-soft:#3D1529;--pt:#FF9ACB}}
+:root[data-theme="dark"]{--primary:#FF8CC4;--primary-d:#E0559A;--primary-ink:#2A0A1A;--primary-soft:#3D1529;--pt:#FF9ACB}
+/* 曲名で読む英語（読みもの）の画面の部品。ビートルズ・エド・シーランで共通
+   色（--primary など）と、文字に使う色 --pt は、コースごとの css（beatles/beatles.css・ed/ed.css）で決める */
+.bubble .fr,.crow .cur{color:var(--pt)}
+.hk.mn{--hkc:var(--pt)} .hk.gm{--hkc:var(--m)} .hk.st{--hkc:var(--ok-ink)} .hk.tk{--hkc:var(--primary-d)}
+#view{display:flex;flex-direction:column;gap:18px;padding-bottom:28px}
+.bnote{margin-top:-6px}
+
+/* 一覧の小さな絵（写真があれば写真） */
+.bth{position:relative;width:52px;height:52px;flex:none;border-radius:12px;background:var(--primary-soft);display:grid;place-items:center;overflow:hidden}
+.bth svg{width:34px;height:34px}
+.bth img{display:none}
+.bth.ph img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bth.ph svg{visibility:hidden}
+.row .rt2 b{display:block;line-height:1.35}
+.row .rt2 b.en{font-family:var(--f-fr);font-weight:600;font-size:var(--t-m)}
+.row .rt2 small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.5}
+.row .chev{width:18px;height:18px;color:var(--muted);flex:none}
+
+/* 曲の一覧＝年表（時代ごと） */
+.btl{display:flex;flex-direction:column;gap:14px}
+.bera{display:flex;flex-direction:column;gap:8px}
+.tle{position:relative;display:flex;align-items:center;gap:12px;padding:6px 4px;width:100%;text-align:left;background:none;border:0;box-shadow:none}
+.tld{position:relative;z-index:1;width:44px;height:44px;flex:none;border-radius:50%;background:var(--surface);box-shadow:0 0 0 3px var(--ec),0 0 0 6px var(--bg);display:grid;place-items:center}
+.tld svg{width:26px;height:26px}
+.tlb{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.tly{font-size:11.5px;font-weight:800;color:var(--ec);letter-spacing:.02em}
+.tlb b{font-size:var(--t-m);font-weight:800;line-height:1.35}
+.tlb>small{font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.5}
+.tle .chev{width:18px;height:18px;color:var(--muted);flex:none}
+.bsongs{border-left:3px solid var(--ec)!important}
+.erah{display:flex;align-items:center;gap:14px}
+.erah .tld{width:54px;height:54px;box-shadow:0 0 0 3px var(--ec),0 0 0 6px var(--bg)}
+.erah .tld svg{width:34px;height:34px}
+.erah h2{font-size:var(--t-xl)}
+.erah .tly{font-size:var(--t-xs)}
+.erad{font-size:var(--t-s);line-height:1.85;font-weight:700;color:var(--ink-2);background:var(--surface);border-radius:var(--r-m);padding:12px 14px}
+
+/* 曲・場所の絵（写真がないとき） */
+.bstage{position:relative;height:clamp(150px,44vw,200px);display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 55%,var(--primary-soft) 0 38%,transparent 39%),repeating-linear-gradient(-45deg,var(--surface-2) 0 10px,var(--surface) 10px 20px)}
+.bstage .tag,.bphoto .tag{position:absolute;left:14px;top:12px;font-size:var(--t-xs);font-weight:800;padding:4px 10px;border-radius:999px;background:var(--surface);color:var(--ink-2);box-shadow:0 1px 0 var(--line)}
+.bpic{width:clamp(90px,26vw,116px);height:clamp(90px,26vw,116px)}
+.bpic svg{display:block;width:100%;height:100%}
+.bphoto .bfb{display:none}
+.bphoto.noimg .tphoto,.bphoto.noimg .tpcred{display:none}
+.bphoto.noimg .bfb{display:block}
+
+/* 曲の読みもの */
+.bsong .iinfo{gap:10px}
+.bsera{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-xs);font-weight:800;color:var(--ink-2)}
+.bsera i{width:9px;height:9px;border-radius:50%;background:var(--ec)}
+.bline{font-family:var(--f-fr);font-weight:600;font-size:clamp(26px,7.6vw,36px);line-height:1.15;letter-spacing:.005em;overflow-wrap:anywhere;min-width:0;flex:1}
+.tiph{display:flex;align-items:center;gap:10px}
+.kana{font-size:var(--t-s);color:var(--muted);font-weight:700}
+.bparts{display:flex;flex-wrap:wrap;gap:6px}
+.bpart{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 12px 5px;border-radius:10px;background:var(--primary-soft);min-width:52px}
+.bpart b{font-family:var(--f-fr);font-weight:600;font-size:var(--t-l);line-height:1.2;color:var(--ink)}
+.bpart small{font-size:11px;font-weight:800;color:var(--pt);line-height:1.4;white-space:nowrap}
+.blit{font-size:var(--t-l);font-weight:800;line-height:1.5}
+.ytl{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:4px;text-decoration:none;min-height:50px}
+.ytl .ui{width:22px;height:22px;flex:none}
+.ytl small{font-size:var(--t-xs);font-weight:700;letter-spacing:0}
+.back .ui{width:18px;height:18px}
+
+/* 前の曲・次の曲 */
+.bnav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bnv{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 14px;min-height:62px;text-align:left}
+.bnv.nx{align-items:flex-end;text-align:right}
+.bnv small{display:flex;align-items:center;gap:2px;font-size:var(--t-xs);font-weight:800;color:var(--muted)}
+.bnv small .ui{width:14px;height:14px}
+.bnv b{font-family:var(--f-fr);font-weight:600;font-size:var(--t-s);line-height:1.3}
+/* 写真を入れる（メンバーが入れた写真。しおりの中で開いたときだけボタンが出る） */
+.bstage .tpchg{position:absolute;right:10px;bottom:10px;appearance:none;border:0;display:inline-flex;align-items:center;gap:5px;padding:6px 11px 6px 9px;border-radius:999px;background:rgba(20,16,40,.62);color:#fff;font:inherit;font-size:var(--t-xs);font-weight:700;line-height:1.2;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.bstage .tpchg .ui{width:15px;height:15px}
+.ppup .b3{min-height:46px;display:flex;align-items:center;justify-content:center;gap:8px}
+.ppup .b3 .ui{width:18px;height:18px}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+
+<main id="view" aria-live="off"></main>
+<div id="layer"></div>
+<p class="sr" aria-live="polite" id="live"></p>
+
+<script>
+const RAW={};
+const ICONS={"locomotive":"<g fill=\"none\"><path fill=\"#ffb02e\" d=\"M6.527 20a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3\"/><path fill=\"#1c1c1c\" d=\"M29.027 28h-21v-4h21z\"/><path fill=\"#636363\" d=\"M7.027 9.41V7h10v2.41c0 .38-.15.74-.42 1.01L15.027 12v3.004H9.004V12l-1.557-1.58c-.27-.27-.42-.63-.42-1.01\"/><path fill=\"#636363\" d=\"M7.027 6L12 7l5.027-1V4c0-.55-.45-1-1-1h-8c-.55 0-1 .45-1 1zm.78 18h15.72V14H8.777c-1.52 0-2.75 1.23-2.75 2.75v5.47c0 .98.8 1.78 1.78 1.78\"/><path fill=\"#f92f60\" d=\"M29.017 24h-9.99V7.76c0-.97.78-1.75 1.75-1.75h6.49c.97 0 1.75.78 1.75 1.75zm-2.89-10c.49 0 .9-.4.9-.9V8.9c0-.5-.4-.9-.9-.9h-4.2c-.5 0-.9.4-.9.9v4.2c0 .5.4.9.9.9zm-19.1 15h-4.3c-.65 0-.97-.78-.51-1.24L7.027 23l1 1v5z\"/><path fill=\"#d3d3d3\" d=\"M29.027 22h-23v2h23z\"/><path fill=\"#ffb02e\" d=\"M17.027 6h-10v2h10z\"/><path fill=\"#636363\" d=\"M21 29a3 3 0 0 0 3-3a3 3 0 1 0 6 0a3 3 0 0 0-6 0a3 3 0 1 0-3 3m-8-2a2 2 0 1 1-4 0a2 2 0 0 1 4 0m2 2a2 2 0 1 1 0-4a2 2 0 0 1 0 4\"/><path fill=\"#d3d3d3\" d=\"M21 28a2 2 0 1 0 0-4a2 2 0 0 0 0 4m-6-2h-4c-.55 0-1 .45-1 1s.45 1 1 1h4c.55 0 1-.45 1-1s-.45-1-1-1m14 0a2 2 0 1 1-4 0a2 2 0 0 1 4 0\"/></g>","mountain":"<g fill=\"none\"><path fill=\"#8c5543\" d=\"M8.977 9.818c-1.293 0-1.447.729-1.362 1.093v14.405l17.117 1.899L30 22.5v-7.458l-6.812-6.776l-.328-.244L15.5 9l-3.086-.978c-.21.134-.463.303-.605.443c-.816.81-1.454 1.353-2.832 1.353\"/><path fill=\"#cdc4d6\" d=\"M13.62 9.31c-.585-.221-1.174-.509-1.816-.836c.654-.654 2.255-2.258 3.426-3.436c1.463-1.472 3.426-1.34 4.738 0l.868.88c-2.32 1.144-4.445 1.77-7.216 3.393\"/><path fill=\"#f4f4f4\" d=\"M13.156 9.122c.944.408 1.845.664 2.905.664c1.547 0 2.756-.594 3.36-.915s1.66-.67 2.576-.67c.703 0 1.092.058 1.213.09c-.4-.397-.848-.845-1.282-1.281c-.377-.376-.782-.78-1.169-1.17c-1.305-1.15-3.142-1.197-4.529.199c-.996 1.002-2.303 2.312-3.074 3.083\"/><path fill=\"#7d4533\" d=\"M5.968 11.24c-.898 1.09-3.015 3.62-3.961 4.748V22.5L16 27.813l6.972-2.502l-7.14-7.17c-1.065-1.078-2.47-1.931-4.116-1.931c-1.721 0-2.724-1.467-2.724-3.203c0-2.04 3.397-2.834 4.168-3.882c-.717-.314-1.054-.48-1.34-.66C10.626 9.689 9.799 9.79 9.294 9.79c-.331 0-1.697-.177-3.325 1.451\"/><path fill=\"#00d26a\" d=\"M11.013 23.02C7.06 21.658 4.124 21.927 2 22.466v7.53h28V22.46c-3.173 1.407-6.579 2.565-9.992 2.565c-3.412 0-5.044-.644-8.995-2.006\"/></g>","ghost":"<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"M16.034 1.5c-5.29 0-9.78 3.792-10.536 8.904l-.001.009L5.26 12.5H2.748c-1.088 0-1.627 1.32-.864 2.084L4.702 17.4L3.557 27.467c-.207 1.386.725 2.813 2.209 3a4 4 0 0 0 3.296-1.097a3.02 3.02 0 0 1 4.18 0c1.538 1.499 4.035 1.499 5.574 0a3.02 3.02 0 0 1 4.179 0a4 4 0 0 0 2.968 1.121h.001c1.584-.073 2.76-1.501 2.537-3.043l-1.143-10.082l2.783-2.782c.764-.764.224-2.084-.863-2.084h-2.47l-.237-2.087l-.002-.008C25.825 5.291 21.324 1.5 16.035 1.5\"/><path fill=\"#fff\" d=\"m6.152 13.5l.337-2.957c.684-4.6 4.735-8.043 9.545-8.043s8.87 3.443 9.545 8.042l.335 2.958h3.364c.192 0 .293.24.156.376L26.311 17l1.198 10.577l.001.009c.141.954-.591 1.86-1.591 1.906a3 3 0 0 1-2.227-.838c-1.538-1.499-4.035-1.499-5.574 0a3.02 3.02 0 0 1-4.179 0c-1.539-1.499-4.035-1.499-5.574 0a3 3 0 0 1-2.474.822c-.874-.111-1.48-.978-1.344-1.868l.001-.01L5.75 17.036l-3.159-3.159c-.136-.136-.036-.376.157-.376z\"/><path fill=\"#89029c\" d=\"M21 12H11s0 5 5 5s5-5 5-5\"/><path fill=\"#f70a8d\" d=\"m19.588 16.058l.177-.885a1.254 1.254 0 0 0-.925-1.463a11.7 11.7 0 0 0-5.68 0a1.254 1.254 0 0 0-.925 1.463l.177.885a3.66 3.66 0 0 0 7.176 0\"/><path fill=\"#321b41\" d=\"M11.724 7.053a.5.5 0 1 0-.447.894l1.105.553l-1.105.553a.5.5 0 1 0 .447.894l2-1a.5.5 0 0 0 0-.894zM21 8.5a1.5 1.5 0 1 1-3 0a1.5 1.5 0 0 1 3 0\"/></g>","pirate-flag":"<g fill=\"none\"><path fill=\"#321b41\" d=\"M2 7a1 1 0 0 1 1-1h26a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z\"/><path fill=\"#f3eef8\" d=\"M11.707 10.707A1 1 0 1 0 10 10a1 1 0 1 0 .707 1.707l1.116 1.116a.25.25 0 0 0 .354 0l.646-.646a.25.25 0 0 0 0-.354zm0 10.482a1 1 0 1 1-1.707.707a1 1 0 1 1 .707-1.707l1.116-1.116a.25.25 0 0 1 .354 0l.646.647a.25.25 0 0 1 0 .353zM19.897 10c0 .276.111.526.292.707l-1.116 1.116a.25.25 0 0 0 0 .354l.647.646a.25.25 0 0 0 .353 0l1.116-1.116A1 1 0 1 0 21.896 10a1 1 0 1 0-2 0m.292 11.19a1 1 0 1 0 1.707.707a1 1 0 1 0-.707-1.708l-1.116-1.116a.25.25 0 0 0-.353 0l-.647.647a.25.25 0 0 0 0 .353zM19.75 15c0-1.933-1.679-3.5-3.75-3.5s-3.75 1.567-3.75 3.5c0 .442.088.864.248 1.253l-.274.41a1.5 1.5 0 0 0 .934 2.3l.342.073v.714a.75.75 0 0 0 1.5 0v-.5h.25v.5a.75.75 0 0 0 1.5 0v-.5H17v.5a.75.75 0 0 0 1.5 0v-.714l.342-.074a1.5 1.5 0 0 0 .934-2.298l-.274-.41c.16-.39.248-.812.248-1.254m-4.82 1.582c-.48.482-1.184.558-1.57.172c-.323-.323-.27-1.3.074-1.645c.343-.343 1.396-.369 1.668-.097c.386.386.31 1.09-.172 1.57m3.7.172c-.387.386-1.09.31-1.571-.172c-.481-.48-.558-1.184-.172-1.57c.272-.272 1.325-.246 1.668.097c.344.344.397 1.322.074 1.645m-2.847.126a.25.25 0 0 1 .434 0l.57.996a.25.25 0 0 1-.218.374H15.43a.25.25 0 0 1-.217-.374z\"/></g>","roller-coaster":"<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"M30 4.44h-1v25h1zm-4 1.9h1v23.1h-1zm-2 2.95h-1v20.15h1zm-4 3.1h1v17.05h-1zm-2 3.01h-1v14.04h1zm-4 3.04h1v11h-1zm-2 1.85h-1v9.15h1zm-9 .27v8.88H2v-8.88zm3 .88H5v8h1zm2 0h1v8H8z\"/><path fill=\"#f8312f\" d=\"M24.67 6.8L13.31 18.16c-3 3-7.54 3.74-11.31 1.93v2.16c1.39.54 2.84.82 4.28.82c3.08 0 6.13-1.2 8.44-3.5L26.08 8.21A7.9 7.9 0 0 1 30 6.07V4.04a9.76 9.76 0 0 0-5.33 2.76\"/><path fill=\"#ff6723\" d=\"m22.213 8.338l2.5-2.5c.52-.52.52-1.36 0-1.87c-.52-.52-1.35-.52-1.87 0l-2.5 2.5c-.52.52-.52 1.35 0 1.87s1.35.52 1.87 0M20.31 10.22l-2.5 2.5a1.315 1.315 0 0 1-1.79.073c.444.515.42 1.298-.075 1.792l-2.5 2.5c-.52.52-1.35.52-1.87 0s-.52-1.35 0-1.87l2.5-2.5a1.315 1.315 0 0 1 1.795-.07c-.45-.522-.426-1.3.07-1.795l2.5-2.5c.52-.52 1.35-.52 1.87 0c.52.51.52 1.35 0 1.87\"/><path fill=\"#321b41\" d=\"M24.403 6.808a.66.66 0 1 0 0-1.32a.66.66 0 0 0 0 1.32m-3.742 3.723a.66.66 0 1 1-1.32 0a.66.66 0 0 1 1.32 0m-4.365 4.365a.66.66 0 1 1-1.32 0a.66.66 0 0 1 1.32 0m-1.87 1.87a.66.66 0 1 1-1.32 0a.66.66 0 0 1 1.32 0m3.705-3.705a.66.66 0 1 0 0-1.32a.66.66 0 0 0 0 1.32m5.061-5.043a.66.66 0 1 1-1.32 0a.66.66 0 0 1 1.32 0\"/><path fill=\"#f9c23c\" d=\"M20.313 8.319a1.2 1.2 0 0 1-.239-.36l4.26-4.263a1.26 1.26 0 0 1 .627.61l-4.27 4.282c-.13-.06-.268-.16-.378-.27m-4.644 4.025c.04.087.084.17.142.247a1.4 1.4 0 0 0-.235-.135l-4.26 4.263c.06.13.129.25.239.36s.249.209.379.269l4.27-4.282a1.2 1.2 0 0 0-.142-.23q.111.083.224.137l4.27-4.281a1.26 1.26 0 0 0-.627-.611z\"/></g>","deciduous-tree":"<g fill=\"none\"><path fill=\"#6d4534\" d=\"M18 22.24h-4v7.78h4z\"/><path fill=\"#44911b\" d=\"M25.9 15.2c.38-.76.6-1.62.6-2.53c0-2.91-2.19-5.3-5-5.63V7c0-2.76-2.24-5-5-5s-5 2.24-5 5v.04a5.662 5.662 0 0 0-4.4 8.16c-1.26.94-2.1 2.43-2.1 4.12c0 2.84 2.32 5.16 5.16 5.16h12.68c2.84 0 5.16-2.32 5.16-5.16c0-1.69-.84-3.18-2.1-4.12\"/></g>","castle":"<g fill=\"none\"><path fill=\"#f8312f\" d=\"M18.73 8.235h-5.42c-.3 0-.5-.32-.36-.59l2.71-5.42a.4.4 0 0 1 .72 0l2.71 5.42c.14.27-.06.59-.36.59M12.348 20H3.652c-.485 0-.802-.417-.58-.773l4.348-8.934c.242-.39.918-.39 1.16 0l4.348 8.934c.221.356-.095.773-.58.773m7.304 0h8.696c.485 0 .802-.417.58-.773l-4.348-8.934c-.242-.39-.918-.39-1.16 0l-4.348 8.934c-.221.356.095.773.58.773\"/><path fill=\"#998ea4\" d=\"M19.391 7h-.447a.6.6 0 0 0-.609.605a.606.606 0 0 1-.609.624h-.285a.6.6 0 0 1-.609-.605a.606.606 0 0 0-.609-.624h-.447a.6.6 0 0 0-.608.605a.606.606 0 0 1-.61.624h-.285a.6.6 0 0 1-.608-.605a.606.606 0 0 0-.61-.624h-.446a.616.616 0 0 0-.609.614v3.811c0 .336.167.575.5.575h.5c-.504 0-1 0-1 1v11h8V13c0-1-.496-1-1-1h.5c.333 0 .5-.239.5-.575V7.614A.6.6 0 0 0 19.39 7\"/><path fill=\"#b4acbc\" d=\"M30 19.198v.39L29.99 30H18.957l-2.99-1.697L12.977 30H2V18.599c0-.333.31-.599.66-.599h.47c.35 0 .63.266.63.599s.28.599.63.599h.289c.35 0 .63-.267.63-.6s.28-.598.63-.598h.46c.35 0 .63.266.63.599s.28.599.629.599h.3c.35 0 .63-.267.63-.6s.28-.598.63-.598h.47c.35 0 .629.266.629.599s.28.599.63.599h.31c.35 0 .63-.267.63-.6s.28-.598.63-.598h.46c.349 0 .629.266.629.599s.28.599.63.599h.29c.35 0 .63-.267.63-.6s.28-.598.63-.598h.499c.35 0 .63.266.63.599s.28.599.63.599h.29c.35 0 .63-.267.63-.6s.279-.598.629-.598h.46c.35 0 .63.266.63.599s.28.599.63.599h.29c.35 0 .629-.267.629-.6s.28-.598.63-.598h.47c.35 0 .63.266.63.599s.28.599.63.599h.289c.35 0 .63-.267.63-.6s.28-.598.63-.598h.46c.35 0 .63.266.63.599s.28.599.629.599h.29c.35 0 .63-.267.63-.6s.28-.598.63-.598h.46c.35 0 .629.266.629.599z\"/><path fill=\"#5235a6\" d=\"M15 14h2v-1c0-.557-.456-1-1-1c-.557 0-1 .456-1 1zm-2 16h5.99v-3.23c0-1.781-1.33-2.77-2.99-2.77c-1.65 0-3 .979-3 2.77z\"/><path fill=\"#26c9fc\" d=\"M7.5 7.306V9.19c0 .215.212.361.414.293l2.35-1.117a.125.125 0 0 0 0-.226l-2.36-1.127a.312.312 0 0 0-.404.293m16 0V9.19c0 .215.212.361.414.293l2.35-1.117a.125.125 0 0 0 0-.226l-2.36-1.127a.312.312 0 0 0-.404.293\"/></g>","dragon":"<g fill=\"none\"><path fill=\"#f70a8d\" d=\"M12.783 6.96h5.14c.3 0 .54.24.54.54v.6a2.32 2.32 0 0 1-2.306 2.32h1.626c.38 0 .69.31.69.69v1.7c0 1.76-1.067 3.19-3.19 3.19h-2.5zm16.19 11.03c-.64-.63-1.51-.99-2.41-.99h-1.25c-.18 0-.32-.15-.32-.32v-.95c0-.4-.33-.73-.73-.73h-2.71c-.98 0-1.89.48-2.45 1.28L16.493 20h7.49l-.01 7h4.71c.72 0 1.31-.58 1.31-1.31v-5.26c0-.92-.37-1.79-1.02-2.44\"/><path fill=\"#fcd53f\" d=\"M3.993 7.64c0 .28.22.5.5.5s.5-.22.5-.5V6.262c0-.498 0-.809.507-.809h1.688c.64 0 1.093-.462 1.343-1.052l.43-1.01c.1-.23.452-.297.692-.297h1.98c.46 0 .586-.22.586-.5s-.149-.477-.586-.477h-1.98c-.64 0-1.31.246-1.56.836l-.43 1.02c-.09.23-.236.48-.476.48h-1.57c-.844 0-1.624.297-1.624 1.847zm10.368-4.628h2.455c.11 0 .213.088.173.188l-.999 1.4a.1.1 0 0 1-.081.042h-1.517c-.669 0-.836.86-.852 1.379c-.022.67-1.635.79-1.635 0c0-1.485.755-3.008 2.455-3.008\"/><path fill=\"#00d26a\" d=\"M15.188 14.578c-.22 1.235-1.228 2.801-2.278 3.791c-1.21 1.142-3.02 1.543-3.8 2.834c-1.007 1.665.38 3.861 2.423 3.547c3.03-.797 3.748-5.5 6.94-7.125c2.41-1.227 4.848-1.57 7.62 1.063c1.415 1.342 1.9 3.283 1.9 5.172c0 2.86-1.65 6.14-5.41 6.14h-2.94c-.44 0-.69-.306-.69-.656c.125-2.424 2.89-1.695 3.531-2.235s.51-1.558.51-2.52V22.5l-.494-1H21l-4.213 5.07l-4.564 2.833L8.5 28.5c-.27-.12-1.007.59-1.267.44l-.5.77c-.12.18-.32.29-.54.29h-2.66c-.43 0-.68-.47-.44-.82l1.548-2.313L4 22.5l.5-3.5l5.5-4l.877-2H6.553c-.84 0-1.71-.956-1.71-1.605c0-.149.156-.446.344-.446h4.258c.16 0 .242-.194.13-.308l-.27-.274c-.22-.22-.54-.312-.797-.312h-3.59c-.652 0-1.012-.475-1.012-.995V6.99c0-.43.281-.763.797-.842c.69-.104 1.195.134 1.688.555c.19.17.462.287.722.287h1.08c.659 0 .412-.6 1.018-1.053s1.25-.39 3.055-.39h4.57c.258 0 .445 0 .445.24l-.114.554c-.16.62-.884 1.089-1.304 1.089s-.832-.078-.902.203c0 0 .375.328.375.967c-.005 1.952.07 4.744-.149 5.978\"/><path fill=\"#008463\" d=\"M4.672 7.676a.41.41 0 1 1 .82 0v.867a.41.41 0 0 1-.82 0z\"/><path fill=\"#1c1c1c\" d=\"M10 8.008a.5.5 0 0 1 1 0v1.057a.5.5 0 0 1-1 0z\"/><path fill=\"#fcd53f\" d=\"M4.64 26.86h-.005c-.903-1.156-1.428-2.835-1.447-4.227c-.01-.72.036-1.566.226-2.266c.602-2.43 2.334-3.99 4.469-5.039c.937-.46 1.994-1.278 1.994-2.328h1.277c.371 0 .479.047.479.471c0 .425-.623 1.824-1.415 2.408c-.255.187-.622.39-1.046.623c-1.454.802-3.567 1.966-4.014 4.132c-.512 2.474.133 4.304.445 4.882zm17.203-6.32c.64.03 1.13.56 1.16 1.2v1.44c-.01-.16-.04-.31-.1-.45c-.13-.28-.38-.51-.66-.62a1.4 1.4 0 0 0-.41-.07h-.04c-.08 0-.15.01-.23.03s-.15.05-.22.08a1.1 1.1 0 0 0-.38.28a.1.1 0 0 0-.03.03c-.01.02-.03.04-.04.05l-.66.87l-1.75 2.32l-.66.87l-.11.15l-.16.2q-.66.81-1.5 1.44a8.35 8.35 0 0 1-4.86 1.64h-.09c-.33 0-.66-.02-1.01-.07q-.165-.022-.338-.055l-.192-.035c-.08-.02-.17-.04-.26-.06a3 3 0 0 1-.26-.07a7.3 7.3 0 0 1-1.82-.77l.82-1.26c.19.11.38.21.58.3c.29.13.55.22.81.29h.02c.07.02.12.03.17.04h.02l.05.01q.076.023.145.035l.025.005l.05.01c.13.03.26.05.36.06h.04c.24.03.5.05.78.05h.07c.31 0 .59-.02.85-.06a6.8 6.8 0 0 0 3.12-1.28c.45-.34.86-.74 1.22-1.18l.15-.18l.1-.13l.66-.87l1.75-2.32l.66-.87l.04-.05l.02-.02c.02-.03.05-.06.07-.08l.04-.05c.25-.27.54-.48.86-.62c.15-.07.31-.12.47-.16h.02c.16-.04.33-.06.51-.07z\"/></g>","sailboat":"<g fill=\"none\"><path fill=\"#fcd53f\" d=\"m14 3l8 15l-4 .468L14 18l-.358-7.5zm-1 3L8 18l2.5.468L13 18l.445-6z\"/><path fill=\"#ff8257\" d=\"m9 27l-3-5l10.5-1L27 22v5z\"/><path fill=\"#fff\" d=\"M13.5 2a.5.5 0 0 0-.5.5V18H7.5a.5.5 0 0 0 0 1H13v1l.5.27l.5-.27v-1h8.5a.5.5 0 0 0 0-1H14V2.5a.5.5 0 0 0-.5-.5\"/><path fill=\"#00a6ed\" d=\"M30.01 24c-1.75 0-1.75 1-3.51 1c-1.75 0-1.75-1-3.51-1c-1.75 0-1.74 1-3.49 1s-1.76-1-3.51-1s-1.74 1-3.49 1s-1.76-1-3.51-1s-1.75 1-3.49 1c-1.75 0-1.75-1-3.5-1v6h28z\"/><path fill=\"#ff9f2e\" d=\"M4 21a1 1 0 0 1 1-1h22a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1\"/></g>","red-apple":"<g fill=\"none\"><path fill=\"#00d26a\" d=\"M10.25 2H4.22a5.92 5.92 0 0 0 5.92 5.92h6.03C16.18 4.66 13.52 2 10.25 2\"/><path fill=\"#f8312f\" d=\"M18.09 7.38c-1.34.57-2.86.57-4.2 0c-4.2-1.77-9.04.26-10.72 4.51a16.72 16.72 0 0 0 0 12.29a9.227 9.227 0 0 0 11.06 5.49c1.15-.32 2.37-.32 3.52 0a9.203 9.203 0 0 0 11.06-5.49c1.56-3.95 1.56-8.34 0-12.29c-1.67-4.25-6.51-6.28-10.72-4.51\"/></g>","globe-showing-europe-africa":"<g fill=\"none\"><path fill=\"#0074ba\" d=\"M16 30c7.732 0 14-6.268 14-14S23.732 2 16 2S2 8.268 2 16s6.268 14 14 14\"/><path fill=\"#00d26a\" d=\"M6 14.12v.71c0 .89 1.11 2.58 2 2.58h2.86c.93 0 1.68.75 1.68 1.68v1.72c0 .36.3.66.66.66h.35c.21 0 .5.14.5.7v2.25c0 .59.48 1.08 1.08 1.08h.49c.29 0 .56-.11.76-.32l1.7-1.7l.06-2.42c.01-.33.28-.59.61-.59h.34L21 17.62c.1-.2.15-.42.15-.64v-.36c0-.16-.13-.3-.29-.32c-.99-.16-2.73-.97-2.73-1.98v-.5c0-1.4 1.144-1.4 1.434-1.4h.006c.28 0 .5.23.5.5v.85c0 .36.3.66.66.66h.35l1.15-.58c.51-.26.6-.95.16-1.32l-.23-.19c-.31-.27-.11-.93.42-.93h1.55c1.2 0 2 1.95 2 3.15v.54c0 .17.14.31.31.31h.34c.22 0 .42-.11.54-.29l2.093-3.143a14.02 14.02 0 0 0-10.346-9.64L18.06 3.37h-1.01l-.67-.67c-.21-.21-.5-.33-.8-.33H14.3c-.18 0-.35.04-.5.12l-1.5.75a.5.5 0 0 0-.28.43c-.024.48-.015.653-.005.863c.007.136.015.288.015.547c0 .31.31.35.55.34c.25-.02.45-.24.45-.49v-.14c0-.27.11-.52.29-.71l.28-.28c.604-.122.575.502.544 1.165q-.012.226-.014.445c0 .58-.39.98-.98.98h-1.58c-.287-.006-.59-.136-.887-.263c-.188-.08-.374-.16-.553-.207c-.42-.1-.99.02-.99.81v.31c0 .19-.15.35-.35.35a.66.66 0 0 0-.66.66v1.2c0 .35.29.64.65.64h.58c.36 0 .61-.49.61-.85l.04-.3c0-.19.15-.35.35-.35h.97c.09 0 .55.01.91.31l.44.34c.23.23.53.35.85.35h.14c.23 0 .44-.11.56-.3l.62-.92c.12-.18.32-.28.53-.28h.37c.16 0 .29.13.29.29v.72c0 .27.22.49.49.49h.37c.63 0 1.15.51 1.15 1.14c0 .33-.36.53-.65.36c-.53-.32-1.43-.57-1.88-.46c-.44.1-1.4.97-1.4.97s-1.13.26-1.1-.32v-.28c.01-.27-.25-.39-.48-.39H11.5c-.31 0-.61.12-.83.34l-.32.32c-.22.22-.51.34-.82.34H8.47c-.35-.01-.69.13-.93.38l-1.07 1.13c-.3.32-.47.75-.47 1.2M21.53 21c-.29 0-.53.24-.53.53v1.06c0 .29.24.53.53.53s.53-.24.53-.53v-1.06c0-.3-.24-.53-.53-.53\"/></g>","elephant":"<g fill=\"none\"><path fill=\"#636363\" d=\"M14 24.563c0-1.247-.98-2.258-2.25-2.258L19 16.7v11.093C19 28.46 18.43 29 17.75 29h-2.5c-.68 0-1.25-.54-1.25-1.207zm8.51-2.313L22 22h7v6.06c0 .52-.42.94-.94.94h-3.12c-.52 0-.94-.42-.94-.94v-3.39c0-1.03-.57-1.96-1.49-2.42\"/><path fill=\"#9b9b9b\" d=\"M19.35 6C25.23 6 30 10.723 29.99 16.567V27.78c0 .674-.55 1.22-1.23 1.22h-2.526c-.68 0-1.23-.546-1.23-1.22v-3.265c0-1.26-1.03-2.515-2.3-2.515H17.5c-1.01 0-1.71.957-2.18 1.79l-.27.483c-1.027 1.85-2.627 4.727-4 4.727H8.31q-.039-.001-.072-.005q-.03-.005-.058-.005c-.83-.08-1.22-1.062-.73-1.726l1.71-2.332c.72-.973.91-2.252.43-3.354c-.742-1.702-2.43-2.436-4.59-2.723V22.5c0 .278.072.395.09.415c.003.005.013.017.05.032A.9.9 0 0 0 5.5 23a1.5 1.5 0 0 1 0 3c-1.111 0-2.068-.387-2.716-1.165C2.177 24.105 2 23.222 2 22.5V10.99C2 8.234 4.25 6 7.03 6z\"/><path fill=\"#1c1c1c\" d=\"M5.5 12.5a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-1 0v-1a.5.5 0 0 1 .5-.5\"/><path fill=\"#d3d3d3\" d=\"M10 6c4.474 0 8.203 3.182 8.977 7.376A1.383 1.383 0 0 1 17.602 15h-6.207A1.386 1.386 0 0 1 10 13.624zM3.46 19.7c0 .5.4.9.9.9c2 0 3.62-1.6 3.63-3.6h-1.8c0 1.01-.82 1.8-1.83 1.8c-.5 0-.9.4-.9.9\"/></g>","rocket":"<g fill=\"none\"><path fill=\"#ca0b4a\" d=\"M29.2 2.95c-.947-.947-2.7-.998-3.818-.425c-.913.314-1.874.667-2.854 1.063l.01.01c-2.575 1.095-6.427 3.04-9.51 5.902c-2.164 2.01-3.404 3.556-4.235 4.965l-5.298 1.95a1 1 0 0 0-.362 1.646l11.138 11.137a1 1 0 0 0 1.645-.362l2.204-5.986c1.608-.958 3.223-2.165 4.908-3.85c2.39-2.39 4.366-6.56 5.513-9.357l.009.008c.4-.99.758-1.961 1.074-2.883c.573-1.118.74-2.654-.424-3.818\"/><path fill=\"#f4f4f4\" d=\"M23.299 4.365c-2.517 1.04-6.478 2.978-9.59 5.868c-2.015 1.87-3.172 3.294-3.94 4.55c-.769 1.255-1.175 2.38-1.663 3.74l-.002.007c-.17.474-.35.977-.559 1.514l4.556 4.556c3.602-1.48 6.74-2.828 10.22-6.307c2.351-2.352 4.339-6.642 5.454-9.421z\"/><path fill=\"#9b9b9b\" d=\"M24.528 11.25a3.25 3.25 0 1 1-6.5 0a3.25 3.25 0 0 1 6.5 0\"/><path fill=\"#83cbff\" d=\"M23.528 11.25a2.25 2.25 0 1 1-4.5 0a2.25 2.25 0 0 1 4.5 0\"/><path fill=\"#ff8257\" d=\"M2.451 29.61C1.744 28.905 2.028 24 4.528 23c0 0 2.5-1 4.11.6c1.612 1.601.89 3.4.89 3.4c-.707 2.121-3.718 2.965-4.071 2.61c-.195-.194.156-.55 0-.706c-.157-.157-.398.022-1.06.353c-.472.236-1.663.637-1.946.354\"/><path fill=\"#533566\" d=\"M6.088 21.06a1.5 1.5 0 0 1 2.122 0l3.535 3.536a1.5 1.5 0 1 1-2.121 2.122l-3.536-3.536a1.5 1.5 0 0 1 0-2.121\"/><path fill=\"#f92f60\" d=\"M15.535 18.722c.442-1.2-.725-2.368-1.926-1.926l-7.114 2.619a1 1 0 0 0-.362 1.646l5.138 5.137a1 1 0 0 0 1.645-.362z\"/></g>","anchor":"<path fill=\"#00a6ed\" fill-rule=\"evenodd\" d=\"M13 5c0 .89.387 1.69 1 2.238V10h-3.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5H14v13.776A9.02 9.02 0 0 1 7.94 22h.04c.87 0 1.34-1.02.77-1.68l-3.39-3.96c-.57-.67-1.66-.35-1.78.52l-.57 3.96c-.09.61.39 1.16 1.01 1.16h.67c1.64 4.66 6.08 8 11.31 8s9.67-3.34 11.31-8h.67c.62 0 1.1-.55 1.01-1.16l-.57-3.96c-.12-.87-1.21-1.19-1.78-.52l-3.39 3.96c-.57.66-.1 1.68.77 1.68h.04A9.02 9.02 0 0 1 18 26.776V13h3.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5H18V7.238c.615-.549 1-1.347 1-2.238c0-1.66-1.34-3-3-3s-3 1.34-3 3m2 0c0-.55.45-1 1-1s1 .45 1 1s-.45 1-1 1s-1-.45-1-1\" clip-rule=\"evenodd\"/>","flying-saucer":"<g fill=\"none\"><path fill=\"#26c9fc\" d=\"M17.48 18.9a6.45 6.45 0 1 0 0-12.9a6.45 6.45 0 0 0 0 12.9\"/><path fill=\"#fcd53f\" d=\"M19.527 22.04L11.745 20L5 30h15z\"/><path fill=\"#9b9b9b\" d=\"M2 13.06c1.05 3.56 3.85 6.5 7.7 7.53l10.45 2.8c3.84 1.03 7.75-.12 10.43-2.67l-13.558-5.304z\"/><path fill=\"#d3d3d3\" d=\"M30.58 20.72c-1.05-3.56-3.85-6.5-7.7-7.53l-10.45-2.8C8.59 9.35 4.68 10.5 2 13.06z\"/><path fill=\"#fff\" d=\"M21 11a1 1 0 1 0 0-2a1 1 0 0 0 0 2\"/><path fill=\"#321b41\" d=\"M9.61 12.6a1 1 0 1 1-2 0a1 1 0 0 1 2 0m3.08 2.09a1 1 0 1 0 0-2a1 1 0 0 0 0 2m4.09 1.1a1 1 0 1 0 0-2a1 1 0 0 0 0 2m4.08 1.09a1 1 0 1 0 0-2a1 1 0 0 0 0 2m5.08.09a1 1 0 1 1-2 0a1 1 0 0 1 2 0\"/></g>","hotel":"<g fill=\"none\"><path fill=\"#ffdea7\" d=\"M21 8.016A5.004 5.004 0 0 0 16 3c-2.76 0-5 2.248-5 5.016V8H3v22h26V8h-8z\"/><path fill=\"#f3ad61\" d=\"M11 8v22h-1V8zm11 0h-1v22h1z\"/><path fill=\"#f3c07b\" d=\"M20 20h-8v8h8z\"/><path fill=\"#83cbff\" d=\"M6 21.306v2.383c0 .17-.14.311-.32.311H4.31c-.17 0-.31-.14-.31-.31v-2.384c0-.17.14-.31.31-.31h1.38c.17 0 .31.14.31.31m3 0v2.383c0 .17-.14.311-.32.311H7.31c-.17 0-.31-.14-.31-.31v-2.384c0-.17.14-.31.31-.31h1.38c.17 0 .31.14.31.31m-3-5.008v2.384c0 .17-.14.31-.32.31H4.31c-.17 0-.31-.14-.31-.31v-2.384c0-.17.14-.31.31-.31h1.38c.17 0 .31.14.31.31m3 0v2.384c0 .17-.14.31-.32.31H7.31c-.17 0-.31-.14-.31-.31v-2.384c0-.17.14-.31.31-.31h1.38c.17 0 .31.14.31.31M6 11.31v2.384c0 .17-.14.31-.32.31H4.31c-.17 0-.31-.14-.31-.31V11.31c0-.17.14-.31.31-.31h1.38c.17 0 .31.14.31.31m3 0v2.384c0 .17-.14.31-.32.31H7.31c-.17 0-.31-.14-.31-.31V11.31c0-.17.14-.31.31-.31h1.38c.17 0 .31.14.31.31m15.994 9.996v2.383c0 .17-.14.311-.31.311H23.31a.31.31 0 0 1-.311-.31v-2.384c0-.17.14-.31.31-.31h1.373c.17 0 .311.14.311.31m3.007 0v2.383c0 .17-.14.311-.31.311h-1.373a.31.31 0 0 1-.311-.31v-2.384c0-.17.14-.31.31-.31h1.373c.17 0 .311.14.311.31m-3.006-5.008v2.384c0 .17-.14.31-.31.31H23.31a.31.31 0 0 1-.311-.31v-2.384c0-.17.14-.31.31-.31h1.373c.17 0 .311.14.311.31m3.007 0v2.384c0 .17-.14.31-.31.31h-1.373a.31.31 0 0 1-.311-.31v-2.384c0-.17.14-.31.31-.31h1.373c.17 0 .311.14.311.31m-3.006-4.988v2.384c0 .17-.14.31-.31.31H23.31a.31.31 0 0 1-.311-.31V11.31c0-.17.14-.31.31-.31h1.373c.17 0 .311.14.311.31m3.007 0v2.384c0 .17-.14.31-.31.31h-1.373a.31.31 0 0 1-.311-.31V11.31c0-.17.14-.31.31-.31h1.373c.17 0 .311.14.311.31m-13 4.38v-2.38c0-.17-.14-.31-.312-.31h-1.376a.313.313 0 0 0-.312.31v2.38c0 .17.14.31.312.31h1.376c.171 0 .312-.14.312-.31m4-2.38v2.38c0 .17-.14.31-.312.31h-1.376a.31.31 0 0 1-.312-.31v-2.38c0-.17.14-.31.312-.31h1.376c.171 0 .312.14.312.31M15.137 27h-1.774a.365.365 0 0 1-.363-.37v-6.26c0-.2.157-.37.363-.37h1.774c.196 0 .363.16.363.37v6.26c0 .21-.167.37-.363.37m1.726 0h1.774c.196 0 .363-.16.363-.37v-6.26c0-.21-.167-.37-.363-.37h-1.774a.365.365 0 0 0-.363.37v6.26c0 .21.167.37.363.37\"/><path fill=\"#f8312f\" d=\"M21.15 5.02h6.69c.921 0 1.698.661 2.01 1.589c.14.418.195.83-.155 1.164a.9.9 0 0 1-.615.247h-8.12l-.006-.018q-.013-.028-.014-.062c0-.31-.03-.62-.09-.92c-.14-.74-.46-1.41-.89-2A4.93 4.93 0 0 0 15.99 3c-1.63 0-3.07.8-3.97 2.02c-.43.59-.75 1.26-.89 2c-.06.3-.09.61-.09.92a.1.1 0 0 1-.01.04q-.009.018-.01.04H2.9a.89.89 0 0 1-.682-.317c-.26-.306-.227-.642-.123-1.004c.278-.975 1.074-1.679 2.025-1.679h6.69A5.95 5.95 0 0 1 15.98 2a5.95 5.95 0 0 1 5.17 3.02M17.511 6h-.02a.49.49 0 0 0-.488.49V8h-2.005V6.49a.49.49 0 0 0-.49-.49h-.02a.49.49 0 0 0-.488.49v4.02c0 .27.22.49.489.49h.02a.49.49 0 0 0 .489-.49v-1.5h2.005v1.5c0 .27.219.49.488.49h.02a.49.49 0 0 0 .489-.49V6.49a.49.49 0 0 0-.489-.49m4.479 24H10v-.38c0-.34.28-.62.621-.62H11v-.434c0-.313.25-.566.56-.566h8.88c.31 0 .56.253.56.566V29h.379c.34 0 .621.28.621.62V30zm-1.53-9.64q-.006-.008-.005-.02t-.005-.02a5.16 5.16 0 0 0-4.44-2.53a5.16 5.16 0 0 0-4.44 2.53v.009q-.001.003-.01.011c-.03.06-.06.13-.06.21c0 .25.202.45.454.45h8.092a.45.45 0 0 0 .454-.45a.4.4 0 0 0-.04-.19\"/></g>","cheese-wedge":"<g fill=\"none\"><path fill=\"#fcd53f\" d=\"M29 15.075c-1.27 0-2.38-1.03-2.38-2.31c0-1.314 1.096-2.31 2.38-2.31v-2.03c0-.87-.8-1.52-1.65-1.33l-10.94-.717l-11.34 5.627c-.62.14-1.07.69-1.07 1.33v9.01a2.121 2.121 0 0 1 0 4.24v2.01c0 .87.8 1.52 1.65 1.33l22.28-4.91c.62-.14 1.07-.69 1.07-1.33z\"/><path fill=\"#ffb02e\" d=\"m15.74 2.565l-11.02 9.56l23.35-4.99l-9.78-4.89c-.84-.42-1.84-.29-2.55.32m8.74 13.87a3.67 3.67 0 1 1-7.34 0a3.67 3.67 0 0 1 7.34 0m-11.87 5.55a2.12 2.12 0 1 0 0-4.24a2.12 2.12 0 0 0 0 4.24m6.35 1.14a1.14 1.14 0 1 1-2.28 0a1.14 1.14 0 0 1 2.28 0\"/></g>","shield":"<g fill=\"none\"><path fill=\"#e6e6e6\" d=\"M12.096 2a2.78 2.78 0 0 0-1.9.694c-.837.75-.724 1.467-1.471 2.521A2.9 2.9 0 0 1 6.833 6.53l-.03.007a2.63 2.63 0 0 0-1.921 2.356c-.65 5.089 1.1 13 5.322 17.331a24.4 24.4 0 0 0 3.749 2.919a6.53 6.53 0 0 0 4.259 0a22.6 22.6 0 0 0 3.77-2.922c4.087-4.192 5.983-12.138 5.322-17.33a2.59 2.59 0 0 0-1.951-2.364a2.9 2.9 0 0 1-1.892-1.315c-.676-.954-.667-1.8-1.471-2.52a2.78 2.78 0 0 0-1.9-.695z\"/><path fill=\"#aeddff\" d=\"M20.009 3.5H16l-3.214 12.419L16 28.5c2 0 2-.5 4-2c0 0 6.5-4.5 6-17c0 0 .002-1.25-1-1.5c-2.5-.5-3.5-3.5-3.5-3.5c-.132-.334-.5-1-1.491-1\"/><path fill=\"#00a6ed\" d=\"M12.019 3.5h4.008v25c-2 0-2-.5-4-2c0 0-6.5-4.5-6-17c0 0-.002-1.25 1-1.5c2.5-.5 3.5-3.5 3.5-3.5c.132-.334.5-1 1.492-1\"/></g>","canoe":"<g fill=\"none\"><path fill=\"#ff822d\" d=\"M2.07 18.583c.38 4.15 4.22 7.42 8.94 7.42h9.98c4.71 0 8.56-3.27 8.94-7.42z\"/><path fill=\"#000\" d=\"M29.97 17.913c0-.46-.39-.82-.89-.88c-.07 0-.14-.02-.22-.01c-1.52.16-3.07.28-4.64.38c-5.43.35-11.05.35-16.48 0c-1.56-.1-3.12-.22-4.64-.38c-.08-.01-.15.01-.22.01c-.49.05-.88.42-.88.88c0 .1.01.19.02.29c.01.13.02.25.04.37c8.96 1 18.89 1 27.85 0c.01-.12.03-.25.04-.37c.01-.09.02-.19.02-.29\"/><path fill=\"#f3ad61\" d=\"m25.658 9.788l.342.335c.25.24.14.67-.2.76l-.22.06a1.13 1.13 0 0 1-.67-.02l-11.15 11.32a1.99 1.99 0 0 1-.29 2.44l-4.91 4.98a.99.99 0 0 1-1.42 0l-1.42-1.39a1 1 0 0 1-.01-1.42l4.91-4.98a1.995 1.995 0 0 1 2.44-.32l11.15-11.32a1.13 1.13 0 0 1-.029-.67l.06-.22c.08-.34.5-.46.75-.21l.336.328a.5.5 0 0 1 .332.326\"/><path fill=\"#00a6ed\" d=\"M30 23c-1.75 0-1.75 1.307-3.509 1.307c-1.75 0-1.75-1.307-3.508-1.307c-1.75 0-1.75 1.307-3.5 1.307S17.735 23 15.986 23s-1.75 1.307-3.499 1.307S10.736 23 8.988 23c-1.75 0-1.75 1.307-3.49 1.307C3.75 24.307 3.75 23 2 23v7h27.99z\"/></g>","snowflake":"<path fill=\"#00a6ed\" d=\"m23.564 18.9l5.112-1.36c.553-.15 1.137.15 1.288.71c.15.56-.182 1.12-.735 1.27l-3.11.83l2.224 1.27c.483.28.655.89.373 1.37s-.896.65-1.379.37l-2.224-1.27l.836 3.09c.15.56-.171 1.12-.735 1.27a1.04 1.04 0 0 1-1.278-.73l-1.368-5.08l-2.315-1.33a5.07 5.07 0 0 1-2.747 1.59v2.63l3.744 3.72c.402.4.402 1.06 0 1.46c-.403.4-1.067.4-1.47 0l-2.274-2.26V29a1.006 1.006 0 0 1-2.012 0v-2.54l-2.274 2.26c-.403.4-1.067.4-1.47 0a1.034 1.034 0 0 1 0-1.46l3.744-3.72v-2.63c-1.097-.22-2.033-.8-2.747-1.59l-2.305 1.32l-1.368 5.08c-.151.55-.725.88-1.278.73a1.04 1.04 0 0 1-.735-1.27l.836-3.09l-2.224 1.28A1.02 1.02 0 0 1 4.294 23a.976.976 0 0 1 .363-1.35l2.223-1.28l-3.109-.83a1.04 1.04 0 0 1-.735-1.27c.151-.55.725-.88 1.278-.73l5.112 1.36l2.315-1.33a4.8 4.8 0 0 1-.282-1.57c0-.55.11-1.08.282-1.55l-2.315-1.33l-5.112 1.36a1.04 1.04 0 0 1-1.278-.73c-.15-.56.182-1.12.735-1.27l3.11-.83l-2.224-1.28A1.004 1.004 0 0 1 4.294 9c.272-.48.896-.64 1.369-.37l2.234 1.28l-.836-3.09c-.15-.55.182-1.11.735-1.26s1.117.18 1.268.73l1.368 5.08l2.305 1.32a5.07 5.07 0 0 1 2.747-1.59V8.47L11.74 4.75a1.034 1.034 0 0 1 0-1.46a1.05 1.05 0 0 1 1.469 0l2.274 2.26V3a1.006 1.006 0 0 1 2.012 0v2.55l2.274-2.26a1.05 1.05 0 0 1 1.47 0c.402.4.402 1.06 0 1.46l-3.744 3.72v2.63a5.05 5.05 0 0 1 2.737 1.58l2.314-1.33l1.369-5.08c.151-.55.724-.88 1.278-.73c.553.15.886.72.735 1.27l-.836 3.09l2.224-1.27a1.02 1.02 0 0 1 1.379.37a1 1 0 0 1-.363 1.36l-2.223 1.27l3.109.83c.553.15.885.72.734 1.27c-.15.55-.724.88-1.277.73l-5.112-1.36l-2.314 1.33c.17.49.281 1.02.281 1.57s-.11 1.07-.281 1.57zM19.509 16c0-1.657-1.352-3-3.019-3a3.01 3.01 0 0 0-3.019 3c0 1.657 1.352 3 3.019 3a3.01 3.01 0 0 0 3.019-3\"/>","party-popper":"<g fill=\"none\"><path fill=\"#f9c23c\" d=\"m5.05 29.9l1.472-.394l.394-.855l2.55.067l2.653-.71l.598-.926l2.482.102l2.591-.694c1.8-.48 2.41-2.74 1.09-4.06L9.56 13.1c-1.32-1.32-3.58-.72-4.06 1.09l-.773 2.887l.108 2.344l-.88.542l-.79 2.951l.132 2.248l-.863.484l-.344 1.284c-.49 1.8 1.16 3.45 2.96 2.97\"/><path fill=\"#3f5fff\" d=\"M7.8 25.053c-1.48-1.383-2.74-3.047-3.854-5.058l.778-2.904c1.278 2.798 2.716 4.889 4.441 6.5c1.663 1.553 3.633 2.697 6.07 3.583l-3.128.837c-1.602-.797-3.027-1.764-4.306-2.958m-3.514 2.833a12 12 0 0 1-1.855-2.234l.745-2.783c.703 1.49 1.49 2.634 2.476 3.557c.984.92 2.208 1.659 3.838 2.285l-2.989.8a12 12 0 0 1-2.215-1.625\"/><path fill=\"#6d4534\" d=\"M19.11 25.69c1.4-1.4-.34-5.4-3.88-8.94S7.7 11.47 6.3 12.87s.34 5.4 3.88 8.94s7.54 5.27 8.93 3.88\"/><path fill=\"#f70a8d\" d=\"M11.61 7.27a9.73 9.73 0 0 1 .72 7.49a9.7 9.7 0 0 1-3.81 5.2c-.52-.65-.97-1.3-1.35-1.93a7.4 7.4 0 0 0 2.91-3.96c.59-1.91.4-3.93-.54-5.69c-.31-.58-.09-1.29.48-1.59c.58-.31 1.29-.09 1.59.48m10.54 9.443a6.65 6.65 0 0 1 6.454-1.01a1.048 1.048 0 0 0 .732-1.965a8.74 8.74 0 0 0-8.486 1.33a1.048 1.048 0 1 0 1.3 1.645M6.01 9.69a1.16 1.16 0 1 0 0-2.32a1.16 1.16 0 0 0 0 2.32m20.12-1.16a1.16 1.16 0 1 1-2.32 0a1.16 1.16 0 0 1 2.32 0\"/><path fill=\"#f9c23c\" d=\"M12.49 3.96a.96.96 0 1 1-1.92 0a.96.96 0 0 1 1.92 0m12.99 20.45a.97.97 0 1 1-1.94 0a.97.97 0 0 1 1.94 0\"/><path fill=\"#00a6ed\" d=\"M21.63 4.02a.95.95 0 0 0-.58-.24a.99.99 0 0 0-1.04.92c-.07 1.1-.83 3.09-1.12 3.76q-.001.008-.005.015q-.005.008-.005.015q-.08.198-.172.39a2.8 2.8 0 0 0-1.358-.92l-.03-.01c-1.35-.45-2.82.28-3.27 1.64c-.22.66-.17 1.36.14 1.98s.84 1.08 1.5 1.3q.106.036.214.045q.76.206 1.465.015a6 6 0 0 1-.099.41c-.14.52.17 1.06.69 1.2a.98.98 0 0 0 1.2-.69a8.2 8.2 0 0 0 .293-2.482q.78-.98 1.247-2.148l.015-.036c.185-.448 1.158-2.802 1.255-4.374c.01-.31-.12-.6-.34-.79m-4.88 5.79c.275.092.558.246.678.876c-.492.457-.808.407-1.088.314a1 1 0 0 0-.102-.028a.6.6 0 0 1-.288-.292a.58.58 0 0 1-.03-.48c.11-.33.47-.51.8-.4zm1.52 8.35c3.41-.95 6.98-.52 10.06 1.22c.57.33.77 1.04.46 1.6c-.32.57-1.04.77-1.61.45a10.85 10.85 0 0 0-8.27-1c-2.31.64-4.29 2-5.72 3.88c-.61-.42-1.24-.9-1.86-1.44c1.73-2.27 4.14-3.93 6.94-4.71m-1.646-1.175a1.15 1.15 0 1 1-2.3 0a1.15 1.15 0 0 1 2.3 0\"/></g>","scroll":"<g fill=\"none\"><path fill=\"#ffdea7\" d=\"M23.51 2.01H8.6V2H4.45v3h2.5v22.07c0 1.62 1.32 2.94 2.94 2.94h15.67c.77 0 1.39-.62 1.39-1.39V5.45c0-1.9-1.54-3.44-3.44-3.44\"/><path fill=\"#e19747\" d=\"M10.86 29.99s2.24-.33 2.73-2.5c.07-.3.41-.52.81-.52h14.73c.52 0 .91.36.82.74c-.23.89-.6 2.29-4.37 2.29c-5.57 0-14.72-.01-14.72-.01\"/><path fill=\"#d3883e\" d=\"M6.95 5c0-1.66-1.12-3-2.5-3c-1.19 0-2.18 1-2.44 2.33c-.06.34.15.67.44.67zm3.47 6.87a.5.5 0 1 0 0 1H23.5a.5.5 0 0 0 0-1zm-.44 3.46a.5.5 0 0 1 .5-.5H23.5a.5.5 0 0 1 0 1H10.48a.5.5 0 0 1-.5-.5m.5 2.52a.5.5 0 1 0 0 1H23.5a.5.5 0 0 0 0-1zm.03 2.98a.5.5 0 1 0 0 1h7.96a.5.5 0 1 0 0-1z\"/></g>","speech-balloon":"<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"M16.028 4C8.166 4 3.53 9.756 1.668 12.703a4.27 4.27 0 0 0 0 4.594c.867 1.373 2.305 3.307 4.36 5.005v4.2a1.5 1.5 0 0 0 2.184 1.335l4.35-2.23a15.3 15.3 0 0 0 3.466.393c7.861 0 12.497-5.756 14.36-8.703a4.27 4.27 0 0 0 0-4.594C28.524 9.756 23.89 4 16.028 4\"/><path fill=\"#fff\" d=\"M16.028 25a14.2 14.2 0 0 1-3.59-.454l-4.682 2.4a.5.5 0 0 1-.728-.444v-4.68c-2.142-1.673-3.632-3.662-4.516-5.06a3.27 3.27 0 0 1 0-3.525C4.328 10.367 8.702 5 16.028 5s11.7 5.367 13.515 8.237a3.27 3.27 0 0 1 0 3.526C27.728 19.633 23.353 25 16.028 25\"/></g>","globe-with-meridians":"<path fill=\"#83cbff\" d=\"M2 16C2 8.28 8.28 2 16 2s14 6.28 14 14s-6.28 14-14 14S2 23.72 2 16m2.041-1h3.99a16 16 0 0 1 1.129-5H5.609a11.9 11.9 0 0 0-1.568 5m5.994 0H15v-5h-3.654a14 14 0 0 0-1.31 5M15 17h-4.965a14 14 0 0 0 1.31 5H15zm0 7h-2.494A14 14 0 0 0 15 26.73zm4.005 3.62A12 12 0 0 0 24.94 24h-3.074a16 16 0 0 1-2.86 3.62M22.84 22h3.55v.002A11.9 11.9 0 0 0 27.959 17h-3.99a16 16 0 0 1-1.13 5m-.875-5H17v5h3.654a14 14 0 0 0 1.31-5m2.004-2h3.99a11.9 11.9 0 0 0-1.569-5.002V10h-3.55a16 16 0 0 1 1.13 5m-3.315-5H17v5h4.965a14 14 0 0 0-1.31-5m1.212-2h3.073a12 12 0 0 0-5.926-3.618A16 16 0 0 1 21.865 8M17 5.27V8h2.494A14 14 0 0 0 17 5.27m-2 0A14 14 0 0 0 12.506 8H15zM17 24v2.73A14 14 0 0 0 19.494 24zM5.609 22h3.554a16 16 0 0 1-1.132-5H4.04c.15 1.81.703 3.506 1.568 5M13 27.621A16 16 0 0 1 10.14 24H7.06a12 12 0 0 0 5.941 3.621M10.134 8a16 16 0 0 1 2.853-3.617A12 12 0 0 0 7.061 8z\"/>","christmas-tree":"<g fill=\"none\"><path fill=\"#6d4534\" d=\"M19.157 29.988h-6.311c-.536 0-.943-.47-.826-.96l.515-2.13l3.374-1.059l3.56 1.059l.513 2.13c.108.49-.289.96-.825.96\"/><path fill=\"#44911b\" d=\"m14.86 7.19l-2.68 4.792c-.5.89.12 2.018 1.12 2.018h.608C11.747 14 10 15.592 10 17.56c0 .8.71 1.439 1.579 1.439h.144C9.116 19 7 21.227 7 23.97C7 25.65 8.294 27 9.878 27h12.244C23.716 27 25 25.639 25 23.97c.01-2.743-2.106-4.97-4.723-4.97h.144C21.3 19 22 18.352 22 17.56c0-1.959-1.747-3.56-3.908-3.56h.558c1 0 1.62-1.118 1.12-2.018L17.09 7.19c-.49-.89-1.73-.89-2.23 0\"/><path fill=\"#f8312f\" d=\"M18.982 18.306a1.29 1.29 0 1 0 0-2.58a1.29 1.29 0 0 0 0 2.58m-8.005 7.081a1.29 1.29 0 1 0 0-2.58a1.29 1.29 0 0 0 0 2.58m12.313-1.359a1.29 1.29 0 1 1-2.58 0a1.29 1.29 0 0 1 2.58 0\"/><path fill=\"#fcd53f\" d=\"M18.289 12.016a1.29 1.29 0 1 1-2.58 0a1.29 1.29 0 0 1 2.58 0m-4.313 5.274a1.29 1.29 0 1 0 0-2.58a1.29 1.29 0 0 0 0 2.58M16 23.254a1.29 1.29 0 1 0 0-2.58a1.29 1.29 0 0 0 0 2.58\"/><path fill=\"#f9c23c\" d=\"m17.005 3.09l.695.106a.43.43 0 0 1 .242.735l-.503.493a.43.43 0 0 0-.125.377l.116.695a.434.434 0 0 1-.628.455l-.619-.329a.43.43 0 0 0-.406 0l-.619.329a.434.434 0 0 1-.628-.455l.116-.695a.43.43 0 0 0-.126-.377l-.502-.493a.43.43 0 0 1 .242-.735l.696-.097a.44.44 0 0 0 .328-.232l.31-.628a.432.432 0 0 1 .773 0l.309.628a.48.48 0 0 0 .329.223\"/></g>","sparkles":"<path fill=\"#f9c23c\" d=\"M10.52 7.052a1.17 1.17 0 0 1-.639-.636L8.93 4.257c-.178-.343-.69-.343-.858 0l-.952 2.16a1.28 1.28 0 0 1-.638.635l-1.214.524a.462.462 0 0 0 0 .838l1.214.524c.293.121.523.353.638.636l.952 2.169c.178.343.69.343.858 0l.952-2.17c.126-.282.356-.504.638-.635l1.214-.524a.462.462 0 0 0 0-.838zm15.054 6.503a3.73 3.73 0 0 1-1.922-1.977L20.79 4.81a1.432 1.432 0 0 0-2.58 0l-2.863 6.768a3.8 3.8 0 0 1-1.921 1.977l-3.622 1.64c-1.072.53-1.072 2.08 0 2.61l3.622 1.64a3.74 3.74 0 0 1 1.922 1.977l2.862 6.768a1.432 1.432 0 0 0 2.58 0l2.863-6.768a3.8 3.8 0 0 1 1.921-1.977l3.622-1.64c1.072-.53 1.072-2.08 0-2.61zM8.281 20.33c.16.392.454.696.822.872l1.55.725a.646.646 0 0 1 0 1.146l-1.55.725c-.368.176-.661.49-.822.872l-1.228 2.977a.61.61 0 0 1-1.106 0L4.72 24.67a1.66 1.66 0 0 0-.822-.872l-1.55-.725a.646.646 0 0 1 0-1.146l1.55-.725c.368-.176.661-.49.822-.872l1.228-2.977a.61.61 0 0 1 1.106 0z\"/>","snowman":"<g fill=\"none\"><path fill=\"#b4acbc\" d=\"M23.62 12.155c0 1.072-.215 1.972-.659 2.694a11.18 11.18 0 0 1 3.779 8.386c0 1.544-.314 2.852-.934 3.935c-.623 1.086-1.518 1.883-2.58 2.456c-2.08 1.122-4.845 1.409-7.686 1.409s-5.607-.287-7.686-1.409c-1.062-.573-1.957-1.37-2.58-2.457c-.62-1.082-.934-2.39-.934-3.934c0-3.33 1.456-6.32 3.762-8.372c-.441-.725-.652-1.63-.652-2.708a8.074 8.074 0 0 1 8.08-8.08c4.46 0 8.09 3.616 8.09 8.08\"/><path fill=\"#433b6b\" d=\"M6.5 13.575a.5.5 0 0 0-1 0v1.607l-1.09-.954a.5.5 0 1 0-.659.753l2.35 2.054H4.95a.5.5 0 1 0 0 1h2.24q.025 0 .05-.003l1.67 1.46a.5.5 0 0 0 .658-.754l-3.072-2.685l.003-.058zm18.52-.5a.5.5 0 0 1 .5.5v1.607l1.091-.954a.5.5 0 1 1 .658.753l-2.36 2.064h1.111a.5.5 0 0 1 0 1h-2.256L22.11 19.49a.5.5 0 0 1-.658-.753l3.072-2.685l-.003-.058v-2.42a.5.5 0 0 1 .5-.5\"/><path fill=\"#fff\" d=\"M21.535 14.984c.687-.568 1.085-1.453 1.085-2.83c0-3.91-3.18-7.08-7.09-7.08s-7.08 3.16-7.08 7.08c0 1.39.392 2.278 1.072 2.846a10.19 10.19 0 0 0-4.182 8.235c0 5.63 4.57 6.8 10.2 6.8s10.2-1.17 10.2-6.8c0-3.39-1.657-6.396-4.205-8.251\"/><path fill=\"#0074ba\" d=\"M20.54 24.035h-1.01v.5c0 .26-.22.49-.49.49a.49.49 0 0 1-.49-.49v-.5h-1.03v.49a.49.49 0 0 1-.98 0v-.944a.7.7 0 0 1-.03-.196v-5.35h5.03v5.35q0 .084-.02.161v.989c0 .26-.22.49-.49.49a.49.49 0 0 1-.49-.49z\"/><path fill=\"#0084ce\" d=\"M8.815 14.081c-.256.287-.395.793-.395 1.614c0 3.93 3.19 4.39 7.12 4.39s7.12-.46 7.12-4.39c0-.836-.145-1.345-.41-1.63c-.933 1.941-3.53 1.94-6.585 1.94h-.378c-3.035.001-5.56.002-6.472-1.924\"/><path fill=\"#321b41\" d=\"m9.548 6.359l.293-.844l-.8-.332c-.44-1.03.03-2.22 1.06-2.66l1.81-.78c1.03-.44 2.21.03 2.65 1.06l-.403.846l.912.342l.251-.108a.711.711 0 1 1 .56 1.31l-6.04 2.59a.715.715 0 0 1-.94-.37c-.15-.36.01-.79.38-.94z\"/><path fill=\"#0074ba\" d=\"m15.074 3.99l-5.53 2.37l-.503-1.177l5.53-2.37z\"/><path fill=\"#ff6723\" d=\"m19.69 11.135l-4.06-.42c-.45 0-.81.36-.81.81s.36.81.81.81l4.06-.42c.22 0 .4-.18.4-.4s-.18-.38-.4-.38\"/><path fill=\"#433b6b\" d=\"M14.5 8a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 1 0v-1a.5.5 0 0 0-.5-.5m3 0a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 1 0v-1a.5.5 0 0 0-.5-.5\"/><path fill=\"#00a6ed\" d=\"M5.28 9.705h.2c.29 0 .53.24.53.53s-.24.53-.53.53h-.2l.15.13c.2.21.2.54 0 .75c-.21.21-.55.21-.75 0l-.14-.14v.2c0 .29-.24.53-.53.53s-.53-.24-.53-.53v-.2l-.14.15c-.21.21-.55.21-.75 0a.525.525 0 0 1 0-.75l.14-.14h-.2c-.29 0-.53-.24-.53-.53s.24-.53.53-.53h.2l-.15-.14a.525.525 0 0 1 0-.75c.21-.21.55-.21.75 0l.14.15v-.2c0-.29.24-.53.53-.53s.53.24.53.53v.2l.14-.15c.21-.21.54-.21.75 0c.2.21.2.54 0 .75zm22.44.23h-.11l.08-.08c.11-.11.11-.29 0-.4a.284.284 0 0 0-.4 0l-.08.08v-.11c0-.15-.13-.28-.28-.28s-.28.13-.28.28v.11l-.08-.08a.284.284 0 0 0-.4 0c-.11.11-.11.29 0 .4l.08.08h-.11c-.15 0-.28.13-.28.28s.13.28.28.28h.11l-.08.08c-.11.11-.11.29 0 .4s.29.11.4 0l.08-.08v.11c0 .15.13.28.28.28s.28-.13.28-.28v-.11l.08.08c.11.11.29.11.4 0s.11-.29 0-.4l-.08-.08h.11c.15 0 .28-.13.28-.28c0-.16-.12-.28-.28-.28m.96 13.02h.11c.16 0 .28.13.28.28s-.13.28-.28.28h-.11l.08.08c.11.11.11.29 0 .4s-.29.11-.4 0l-.08-.08v.11c0 .15-.13.28-.28.28s-.28-.13-.28-.28v-.11l-.08.08c-.11.11-.29.11-.4 0a.284.284 0 0 1 0-.4l.08-.08h-.11c-.15 0-.28-.13-.28-.28s.13-.28.28-.28h.11l-.08-.08a.283.283 0 0 1 .4-.4l.08.08v-.11c0-.15.13-.28.28-.28s.28.13.28.28v.11l.08-.08a.283.283 0 0 1 .4.4z\"/><path fill=\"#26c9fc\" d=\"M26.28 4.705h.2c.29 0 .53.24.54.52c0 .29-.24.53-.53.53h-.2l.14.14c.2.21.2.54 0 .75c-.21.21-.55.21-.75 0l-.14-.14v.21c0 .29-.24.53-.53.53s-.53-.24-.53-.53v-.2l-.14.14c-.21.21-.55.21-.75 0a.525.525 0 0 1 0-.75l.14-.14h-.2c-.29 0-.53-.24-.53-.53s.24-.53.52-.53h.2l-.14-.14a.525.525 0 0 1 0-.75c.21-.21.55-.21.75 0l.14.14v-.2c0-.29.24-.53.53-.53s.53.24.53.53v.2l.14-.14c.21-.21.54-.21.75 0c.2.21.2.54 0 .75zm-19.59.25h.1c.16 0 .29.13.29.28s-.13.28-.28.28h-.11l.08.08c.11.11.11.29 0 .4s-.29.11-.4 0l-.08-.08v.11c0 .15-.13.28-.28.28s-.28-.13-.28-.28v-.11l-.08.08c-.11.11-.29.11-.4 0a.284.284 0 0 1 0-.4l.08-.08h-.11c-.15 0-.28-.13-.28-.28s.13-.28.28-.28h.11l-.08-.08a.284.284 0 0 1 0-.4c.11-.11.29-.11.4 0l.08.08v-.11c0-.15.13-.28.28-.28s.28.13.28.28v.11l.08-.08c.11-.11.29-.11.4 0s.11.29 0 .4zm-2.03 14.98h-.11l.08-.08c.11-.11.11-.29 0-.4a.284.284 0 0 0-.4 0l-.08.08v-.11c0-.15-.13-.28-.28-.28s-.28.13-.28.28v.11l-.08-.08a.284.284 0 0 0-.4 0c-.11.11-.11.29 0 .4l.08.08h-.11c-.15 0-.28.13-.28.28s.13.28.28.28h.11l-.08.08c-.11.11-.11.29 0 .4s.29.11.4 0l.08-.08v.11c0 .15.13.28.28.28s.28-.13.28-.28v-.11l.08.08c.11.11.29.11.4 0s.11-.29 0-.4l-.08-.07h.11c.15 0 .28-.13.28-.28c0-.16-.13-.29-.28-.29\"/></g>","fireworks":"<g fill=\"none\"><path fill=\"#533566\" d=\"M26.32 2H5.68C3.65 2 2 3.65 2 5.68v20.64C2 28.35 3.65 30 5.68 30h20.64c2.03 0 3.68-1.65 3.68-3.68V5.68C30 3.65 28.35 2 26.32 2\"/><path fill=\"#fff478\" d=\"M12 7.5a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0m9 18a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0M6.5 13a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1M26 20.5a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0M6.5 21a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1M26 12.5a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0M11.5 26a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1M21 7.5a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0\"/><path fill=\"#fcd53f\" d=\"M20.62 16.944a.48.48 0 0 1 0-.71l2.19-1.98c.33-.3.1-.86-.35-.83l-2.95.15a.48.48 0 0 1-.5-.5l.15-2.95c.02-.45-.53-.68-.83-.35l-1.98 2.19c-.19.21-.52.21-.71 0l-1.98-2.19c-.3-.33-.86-.1-.83.35l.15 2.95c.01.28-.22.52-.5.5l-2.95-.15c-.45-.02-.68.53-.35.83l2.19 1.98c.21.19.21.52 0 .71l-2.19 1.98c-.33.3-.1.86.35.83l2.95-.15c.28-.01.52.22.5.5l-.15 2.95c-.02.45.53.68.83.35l1.06-1.17c.13-.14.37-.05.37.14l.55 4.73c.02.18.18.32.36.32c.19 0 .34-.14.36-.32l.55-4.73c0-.19.24-.29.37-.14l1.06 1.17c.3.33.86.1.83-.35l-.15-2.95c-.01-.28.22-.52.5-.5l2.95.15c.45.02.68-.53.35-.83z\"/><path fill=\"#f8312f\" d=\"M15.55 5.484c0 .25.2.45.45.45s.45-.2.45-.45v-.79c0-.25-.2-.45-.45-.45s-.45.2-.45.45zm-.05 4.6c0 .25.222.45.5.45s.5-.21.5-.45v-3.09c0-.25-.222-.45-.5-.45s-.5.2-.5.45zm-6.97-1.05c-.18.18-.46.18-.64 0l-.56-.56a.447.447 0 0 1 0-.64c.18-.18.46-.18.64 0l.56.56c.17.17.17.46 0 .64m2.61 3.25c.18.18.46.18.64 0c.17-.18.17-.47 0-.64L9.6 9.464a.447.447 0 0 0-.64 0c-.18.18-.18.46 0 .64zm12.32 11.68c.18-.18.46-.18.64 0l.56.56c.18.18.18.46 0 .64s-.46.18-.64 0l-.56-.56a.465.465 0 0 1 0-.64m-2.6-3.24a.447.447 0 0 0-.64 0c-.18.17-.18.46 0 .64l2.18 2.18c.18.18.46.18.64 0s.18-.46 0-.64zM5.43 16.5c0 .278-.2.5-.45.5h-.79c-.25 0-.45-.222-.45-.5c0-.277.2-.5.45-.5h.79c.25-.01.45.211.45.5m4.119.5c.25 0 .451-.222.451-.5c0-.289-.21-.51-.451-.5H6.45c-.25 0-.451.223-.451.5c0 .278.2.5.451.5zm17.011-.5c0-.278.2-.5.45-.5h.79c.25 0 .45.222.45.5s-.2.5-.45.5h-.79c-.25 0-.45-.222-.45-.5m-4.109-.5c-.25 0-.451.222-.451.5s.21.5.451.5h3.098c.25 0 .451-.222.451-.5s-.2-.5-.451-.5zM8.53 23.964c.18.18.18.46 0 .64l-.56.56c-.18.18-.46.18-.64 0a.447.447 0 0 1 0-.64l.56-.56c.17-.17.46-.17.64 0m3.25-2.6c.18-.18.18-.46 0-.64a.447.447 0 0 0-.64 0l-2.18 2.18c-.18.18-.18.46 0 .64s.46.18.64 0zm11.68-12.33a.447.447 0 0 1 0-.64l.56-.56c.18-.18.46-.18.64 0s.18.46 0 .64l-.56.56c-.17.17-.46.17-.64 0m-3.24 2.61c-.18.18-.18.46 0 .64c.17.17.46.17.64 0l2.18-2.18c.18-.18.18-.46 0-.64a.447.447 0 0 0-.64 0z\"/></g>","train":"<g fill=\"none\"><path fill=\"#212121\" d=\"M22.59 23.13c-.767.12-1.166.05-1.59.37c-.4.302-.5.5-.863 1.495h.746c.538 0 .731.241.94.547c.168.244.274.41.306.461H9.855c.047-.065.18-.259.335-.51c.193-.313.683-.498.973-.498h.7c0-.737-.437-1.166-.863-1.495c-.39-.302-.81-.37-1.59-.37l-3.023 4.317A2.14 2.14 0 0 0 6 28.675C6 29.407 6.593 30 7.325 30h17.35c.732 0 1.325-.593 1.325-1.325c0-.44-.135-.868-.387-1.228zM24 28H8l.42-.584A1 1 0 0 1 9.233 27h13.536a1 1 0 0 1 .811.416z\"/><path fill=\"#3f5fff\" d=\"M25 16v1a9 9 0 1 1-18 0v-1z\"/><path fill=\"#9b9b9b\" d=\"M24.828 8.34A8 8 0 0 0 17 2h-2a8 8 0 0 0-7.831 6.358c-.33 1.58.246 2.68.831 4.142c-.469 1.171-1.086 2.225-.945 3.5a9.001 9.001 0 0 0 17.89 0c0-1.084-1.227-1.282-1.945-2c.467-1.87 1.945-3.63 1.828-5.66\"/><path fill=\"#5092ff\" d=\"M7 14v2h1.5a1.5 1.5 0 0 0 1.5-1.5V14L7.172 8.344A8 8 0 0 0 7 10zm18 0v2h-1.5a1.5 1.5 0 0 1-1.5-1.5V14l2.828-5.656q.17.803.172 1.656z\"/><path fill=\"#ffb02e\" d=\"M11.5 20a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3m9 0a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3\"/><path fill=\"#212121\" d=\"M14 18.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5\"/><path fill=\"#26c9fc\" d=\"M10.243 8.97A4 4 0 0 1 14.123 4h3.754a4 4 0 0 1 3.88 4.97l-.787 3.15a5.123 5.123 0 0 1-9.94 0z\"/></g>","ticket":"<g fill=\"none\"><path fill=\"#f9c23c\" d=\"M27.81 9H22.7c-.25 0-.46.174-.53.42c-.19.665-.8 1.157-1.51 1.157s-1.32-.481-1.51-1.157a.56.56 0 0 0-.53-.42H4.19C2.98 9 2 10.003 2 11.242v10.516C2 22.997 2.98 24 4.19 24h14.43c.25 0 .46-.174.53-.42c.19-.665.8-1.157 1.51-1.157s1.32.481 1.51 1.157c.07.246.28.42.53.42h5.11c1.21 0 2.19-1.003 2.19-2.242V11.242C30 10.003 29.02 9 27.81 9m-7.15 11.642c-.87 0-1.66-.743-1.66-1.634s.79-1.602 1.66-1.602s1.596.711 1.596 1.602c0 .89-.726 1.634-1.596 1.634m0-5.038c-.87 0-1.648-.727-1.648-1.618c0-.89.778-1.617 1.648-1.617s1.621.727 1.621 1.617c0 .891-.751 1.618-1.621 1.618\"/><path fill=\"#d3883e\" d=\"M10.116 14H5.884C5.395 14 5 13.569 5 13.035s.395-.965.884-.965h4.232c.489 0 .884.431.884.965c0 .545-.395.965-.884.965m-4.532 5h9.842c.313 0 .584-.223.574-.5c0-.277-.26-.5-.584-.5H5.584c-.323 0-.584.223-.584.5s.26.5.584.5m0 2h9.842c.313 0 .584-.232.574-.5c0-.277-.26-.5-.584-.5H5.584c-.323 0-.584.223-.584.5s.26.5.584.5m19.155-4h2.522c.41 0 .739.33.739.739v2.522c0 .41-.33.739-.739.739H24.74a.737.737 0 0 1-.739-.739V17.74c0-.41.33-.739.739-.739\"/></g>","backpack":"<g fill=\"none\"><path fill=\"#ca0b4a\" d=\"M16.09 3.59a3.42 3.42 0 1 0 0 6.84a3.42 3.42 0 0 0 0-6.84m-4.92 3.42a4.92 4.92 0 1 1 9.84 0a4.92 4.92 0 0 1-9.84 0\"/><path fill=\"#f8312f\" d=\"M23.35 30H8.74A3.74 3.74 0 0 1 5 26.26V16.11c0-6.1 4.95-11.05 11.05-11.05S27.1 10.01 27.1 16.11v10.15A3.756 3.756 0 0 1 23.35 30\"/><path fill=\"#ca0b4a\" d=\"M8 25.57c0-4.78 3.58-8.65 8-8.65s8 3.87 8 8.65v-.87c0-4.78-3.58-8.65-8-8.65s-8 3.87-8 8.65z\"/><path fill=\"#fcd53f\" d=\"M8.366 11.578a.5.5 0 0 1-.922-.387l.001-.002l.002-.005l.006-.014a3 3 0 0 1 .106-.221c.074-.146.184-.35.337-.591a9.3 9.3 0 0 1 1.45-1.77c1.353-1.291 3.516-2.572 6.732-2.572s5.336 1.282 6.646 2.579a8.8 8.8 0 0 1 1.386 1.774a7 7 0 0 1 .393.766q.014.03.02.05l.006.014l.002.005v.001l.001.002a.5.5 0 0 1-.934.356l-.003-.007l-.007-.018l-.006-.014l-.061-.136a6 6 0 0 0-.272-.51c-.252-.428-.65-1-1.229-1.573c-1.149-1.137-3.023-2.29-5.942-2.29s-4.844 1.154-6.043 2.297a8.3 8.3 0 0 0-1.293 1.578a7 7 0 0 0-.373.681z\"/><path fill=\"#fcd53f\" d=\"M17.85 12.09h-3.6a1.207 1.207 0 0 1-1.21-1.21v-.6c0-.67.54-1.21 1.21-1.21h3.59c.67 0 1.21.54 1.21 1.21v.6c.004.255-.072.492-.205.687a1.2 1.2 0 0 1-.995.523m-9.811 11.5c.39 0 .72.29.77.67l.27 1.86c.06.46-.3.88-.77.88h-.53a.77.77 0 0 1-.77-.88l.26-1.86c.06-.39.38-.67.77-.67m-.43.77c0 .24.19.43.43.43s.43-.19.43-.43s-.19-.43-.43-.43s-.43.19-.43.43\"/></g>","placard":"<g fill=\"none\"><path fill=\"#f3ad61\" d=\"M13 5a3 3 0 1 1 6 0v22a3 3 0 1 1-6 0z\"/><path fill=\"#d3883e\" d=\"M13 18h6v2h-6z\"/><path fill=\"#cdc4d6\" d=\"M5 7.5A2.5 2.5 0 0 1 7.5 5h17A2.5 2.5 0 0 1 27 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-17A2.5 2.5 0 0 1 5 16.5z\"/><path fill=\"#998ea4\" d=\"M11 8.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m2 3a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m-.5 2.5a.5.5 0 0 0 0 1h7a.5.5 0 0 0 0-1z\"/></g>","magic-wand":"<g fill=\"none\"><path fill=\"#433b6b\" d=\"m5 29l-2-2l16-16l2 2z\"/><path fill=\"#f4f4f4\" d=\"m18 12l2 2l1.674-1.667c.435-.445.435-1.24 0-1.675l-.33-.331C20.9 9.89 20 10 19.5 10.5zM2.338 29.252l.41.41c.44.452 1.17.452 1.61-.01L6 28.007L4 26l-1.662 1.627a1.146 1.146 0 0 0 0 1.625\"/><path fill=\"#f9c23c\" d=\"M27.87 4.423c.131.284.352.508.644.635l1.215.527a.453.453 0 0 1 0 .83l-1.205.527a1.22 1.22 0 0 0-.643.635l-.954 2.167c-.17.341-.683.341-.854 0l-.954-2.167a1.26 1.26 0 0 0-.643-.635l-1.205-.527a.453.453 0 0 1 0-.83l1.205-.527a1.22 1.22 0 0 0 .643-.635l.954-2.167c.17-.341.683-.341.854 0zm-11.429 1.18a.88.88 0 0 1-.458-.438l-.676-1.49c-.125-.233-.49-.233-.614 0l-.676 1.49a.85.85 0 0 1-.458.438l-.864.36a.309.309 0 0 0 0 .574l.864.36a.9.9 0 0 1 .458.438l.676 1.49c.125.233.49.233.614 0l.676-1.49a.85.85 0 0 1 .458-.438l.864-.36a.309.309 0 0 0 0-.574zm9.51 10.695a.95.95 0 0 1-.46-.48l-.686-1.622c-.128-.261-.492-.261-.61 0l-.685 1.623a.95.95 0 0 1-.46.479l-.857.392c-.257.13-.257.5 0 .62l.856.392a.95.95 0 0 1 .46.48l.686 1.622c.128.261.492.261.61 0l.685-1.622a.95.95 0 0 1 .46-.48l.857-.392c.257-.13.257-.5 0-.62zM12 14a1 1 0 1 0 0-2a1 1 0 0 0 0 2m18-1a1 1 0 1 1-2 0a1 1 0 0 1 2 0M19 4a1 1 0 1 0 0-2a1 1 0 0 0 0 2m1 17a1 1 0 1 1-2 0a1 1 0 0 1 2 0\"/></g>","fountain":"<g fill=\"none\"><path fill=\"#b4acbc\" d=\"M4.93 15.989h22.14c.51 0 .93.38.93.84v.17c-.06 4.4-4.03 7.99-8.89 7.99h-.12v3.02h.91c.6 0 1.08.49 1.07 1.08v.92H11v-.92c0-.59.49-1.08 1.08-1.08h.91v-3.02h-.1c-4.86 0-8.84-3.59-8.89-7.99v-.16c0-.47.42-.85.93-.85\"/><path fill=\"#83cbff\" d=\"M19 4.999c-1.2 0-2.27.538-3 1.375A3.97 3.97 0 0 0 13 5c-2.21 0-4 1.784-4 3.988v2.034h.01A1.99 1.99 0 0 0 11 12.955a1.99 1.99 0 0 0 1.99-1.934v-1.008a1.005 1.005 0 0 1 1.95-.338L15.2 14c0 .549.35.998.79.998s.79-.45.79-.998l.26-4.317a1.01 1.01 0 0 1 1.96.34v1.006h.01A1.99 1.99 0 0 0 21 12.965a1.99 1.99 0 0 0 1.99-1.935H23V8.987a3.993 3.993 0 0 0-4-3.988m7 2a1 1 0 1 0 0-2a1 1 0 0 0 0 2m-19 7a1 1 0 1 1-2 0a1 1 0 0 1 2 0\"/></g>","fork-and-knife-with-plate":"<g fill=\"none\"><path fill=\"#cdc4d6\" d=\"M16.5 28C22.851 28 28 22.851 28 16.5S22.851 5 16.5 5S5 10.149 5 16.5S10.149 28 16.5 28\"/><path fill=\"#e1d8ec\" d=\"M16.5 24.5a8 8 0 1 0 0-16a8 8 0 0 0 0 16\"/><path fill=\"#998ea4\" d=\"M6.82 6.31a.68.68 0 0 0-.68.68v2.69c0 .2-.16.35-.35.35c-.2 0-.35-.16-.35-.35V7.02c0-.37-.29-.7-.66-.71c-.39-.01-.71.3-.71.68v2.69c0 .2-.16.35-.35.35c-.2 0-.35-.16-.35-.35V7.02c0-.37-.29-.7-.66-.71c-.39-.01-.71.3-.71.68v4.58c0 .902.437 1.707 1.109 2.209c.601.339.601 1.891.601 1.891v10.02c0 .52.42.94.94.94h.23c.52 0 .94-.42.94-.94V15.67s0-1.491.601-1.891A2.76 2.76 0 0 0 7.53 11.57V6.99a.72.72 0 0 0-.71-.68m21.54 0c.9 0 1.63.73 1.63 1.63V25.7c0 .52-.42.94-.94.94h-.23c-.52 0-.94-.42-.94-.94v-8.617a3.15 3.15 0 0 1-1.85-2.883V8.65a2.32 2.32 0 0 1 2.33-2.34\"/></g>","station":"<g fill=\"none\"><path fill=\"#321b41\" d=\"M7.477 24.9a78 78 0 0 0-1.186 1.707l-.069.115c-.182.3-.408.673-.162 1.098c.267.46.848.454 1.018.453H21.91c.318 0 .703-.02.954-.347c.25-.327.27-.722-.068-1.261c-.154-.248-.96-1.45-1.732-2.602a441 441 0 0 1-1.383-2.071H9.495c-.353.542-1.258 1.829-2.018 2.909m1.832.096c.06-.103.243-.406.305-.506c.077-.125.432-.5.885-.5h8.016c.395 0 .69.23.873.5c.1.149.184.307.237.41c.024.045.042.08.053.096zm-1.303 1.99c.058-.076.195-.265.28-.404c.106-.173.617-.596 1.07-.596h10.548c.212 0 .525.118.665.328l.445.673z\"/><path fill=\"#d3d3d3\" d=\"M8.98 3C8.44 3 8 3.449 8 4h-.071C6.859 4 6 4.85 6 5.91V16c0 2.22 1.819 4.01 4.068 4.01h8.864C21.182 20.01 23 18.22 23 16V5.91C23 4.85 22.13 4 21.061 4H21c0-.551-.44-1-.98-1z\"/><path fill=\"#efd5ff\" d=\"M24.43 20.01c-1.27 0-1.91 1.54-1.01 2.44L30 29v-9z\"/><path fill=\"#00a6ed\" d=\"M30 12.02V8.98c0-.54-.44-.98-.98-.98h-3.04c-.54 0-.98.44-.98.98v3.04c0 .54.44.98.98.98h3.04c.54 0 .98-.44.98-.98m-7 6.97V16H6v2.99C6 21.21 7.819 23 10.068 23h8.864C21.182 23 23 21.21 23 18.99\"/><path fill=\"#26eafc\" d=\"M21 8.45v8.1C21 17.9 19.9 19 18.55 19h-8.1C9.1 19 8 17.9 8 16.55v-8.1C8 7.1 9.1 6 10.45 6h8.1C19.9 6 21 7.1 21 8.45\"/><path fill=\"#636363\" d=\"M21 8.45V9H8v-.55C8 7.1 9.1 6 10.45 6h8.1C19.9 6 21 7.1 21 8.45M27.5 21c-.28 0-.5-.22-.5-.5v-7.504h1V20.5c0 .28-.22.5-.5.5M8 16v2.55C8 19.9 9.1 21 10.45 21h8.1C19.9 21 21 19.9 21 18.55V16z\"/><path fill=\"#d3d3d3\" d=\"M18.5 8h-8c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h8c.28 0 .5.22.5.5s-.22.5-.5.5\"/><path fill=\"#ed9200\" d=\"M30 6.98V9h-5V6.98c0-.54.44-.98.98-.98h3.04c.54 0 .98.44.98.98M13 19h-2c-.55 0-1-.45-1-1s.45-1 1-1h2c.55 0 1 .45 1 1c0 .56-.44 1-1 1m3 0h2c.56 0 1-.44 1-1c0-.55-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1\"/></g>","cactus":"<g fill=\"none\"><path fill=\"#86d72f\" d=\"M11 7c0-2.76 2.24-5 5-5s5 2.24 5 5v6h1.32c.93 0 1.68-.75 1.68-1.68V8.5a2.5 2.5 0 0 1 5 0v2.82C29 15 26 18 22.32 18H21v11.06c0 .52-.42.94-.94.94h-8.12c-.52 0-.94-.42-.94-.94V25H9.68A6.68 6.68 0 0 1 3 18.32V11.5C3 10.14 4.09 9.03 5.45 9C6.85 8.97 8 10.15 8 11.55v6.77c0 .93.75 1.68 1.68 1.68H11z\"/><path fill=\"#44911b\" d=\"M13 22V3c.31-.23.64-.43 1-.58V30h-1v-7H9.68C7.1 23 5 20.9 5 18.32V11.5c0-.27.22-.49.49-.5h.01c.27 0 .5.26.5.55v6.77C6 20.35 7.65 22 9.68 22zm5 8h1V3c-.31-.23-.64-.43-1-.58zm8-23.95c.16-.03.33-.05.5-.05s.34.02.5.05v5.27C27 13.9 24.9 16 22.32 16H21v-1h1.32c2.03 0 3.68-1.65 3.68-3.68z\"/><path fill=\"#c3ef3c\" d=\"m19.44 3.85l.71-.71c.2-.2.51-.2.71 0s.2.51 0 .71l-.71.71c-.2.2-.51.2-.71 0c-.2-.19-.2-.51 0-.71M11.5 10h-1c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h1c.28 0 .5.22.5.5s-.22.5-.5.5m.35-6.85l.71.7c.2.2.2.52 0 .72s-.51.2-.71 0l-.71-.71c-.2-.2-.2-.51 0-.71s.51-.2.71 0m15.3 12.29l.71.71c.2.2.2.51 0 .71s-.51.2-.71 0l-.71-.71c-.2-.2-.2-.51 0-.71c.19-.2.51-.2.71 0m-24-5.59l.7.71c.2.2.52.2.72 0s.2-.51 0-.71l-.71-.71c-.2-.2-.51-.2-.71 0s-.2.51 0 .71m21.7-2.29l-.71-.71c-.2-.2-.2-.51 0-.71s.51-.2.71 0l.71.71c.2.2.2.51 0 .71c-.19.2-.51.2-.71 0m-20 16.3l.71-.71c.2-.2.2-.52 0-.71c-.2-.2-.51-.2-.71 0l-.71.71c-.2.2-.2.51 0 .71s.51.2.71 0m2.59-9.01l.71-.71c.2-.2.51-.2.71 0s.2.51 0 .71l-.71.71c-.2.2-.51.2-.71 0c-.2-.19-.2-.51 0-.71M21.5 24h-1c-.28 0-.5.22-.5.5s.22.5.5.5h1c.28 0 .5-.22.5-.5s-.22-.5-.5-.5m-10 3h-1c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h1c.28 0 .5.22.5.5s-.22.5-.5.5M18 11h1.5c.28 0 .5.22.5.5s-.22.5-.5.5H18zm-5.81 5.15L14 18v-1.44l-1.1-1.12c-.2-.2-.51-.2-.71 0s-.2.51 0 .71m5.83 5.97l1.81-1.85c.2-.19.2-.51 0-.71s-.51-.2-.71 0l-1.1 1.12z\"/></g>","palm-tree":"<g fill=\"none\"><path fill=\"#6d4534\" d=\"M19.04 8.86H13.6V30h5.44z\"/><path fill=\"#86d72f\" d=\"M5 8.16c-.552 0-1.009-.45-.92-.996A6.165 6.165 0 0 1 10.16 2c3.4 0 6.16 2.75 6.16 6.16zm11.32 0h11.32c.552 0 1.008-.45.92-.996A6.16 6.16 0 0 0 22.48 2c-3.4 0-6.16 2.76-6.16 6.16\"/><path fill=\"#44911b\" d=\"M15.636 7.624c.413.263.954.263 1.367 0a6.15 6.15 0 0 1 7.657.846a6.17 6.17 0 0 1 .647 7.949c-.322.448-.964.444-1.354.054l-6.926-6.926a1 1 0 0 0-1.414 0l-6.926 6.926c-.39.39-1.032.394-1.355-.054A6.15 6.15 0 0 1 7.98 8.47a6.175 6.175 0 0 1 7.656-.846\"/><path fill=\"#d3883e\" d=\"M15.55 11.93a2.16 2.16 0 1 1-4.32 0a2.16 2.16 0 0 1 4.32 0m5.86 1.77a2.16 2.16 0 1 1-4.32 0a2.16 2.16 0 0 1 4.32 0\"/></g>","crown":"<g fill=\"none\"><path fill=\"#00a6ed\" fill-rule=\"evenodd\" d=\"M6.94 23.5a1.58 1.58 0 1 1-3.16 0a1.58 1.58 0 0 1 3.16 0m21.26 0a1.58 1.58 0 1 1-3.16 0a1.58 1.58 0 0 1 3.16 0\" clip-rule=\"evenodd\"/><path fill=\"#e19747\" fill-rule=\"evenodd\" d=\"m10.25 13.27l3.18 4.27l-6.59.76l2.12-4.89c-.51-.2-.87-.7-.87-1.28c0-.76.62-1.38 1.38-1.38a1.383 1.383 0 0 1 .78 2.52m12.76.14l2.12 4.89l-6.59-.76l3.18-4.27c-.36-.25-.6-.67-.6-1.14c0-.76.62-1.38 1.38-1.38s1.38.62 1.38 1.38c0 .58-.36 1.08-.87 1.28\" clip-rule=\"evenodd\"/><path fill=\"#ffb02e\" d=\"M29.98 13.09c0-.76-.62-1.38-1.38-1.38s-1.38.62-1.38 1.38c0 .28.09.55.23.76c-.22 0-.44.05-.65.19l-3.93 2.54c-.52.33-1.2.21-1.57-.29l-4.37-5.93a.7.7 0 0 0-.11-.13a1.721 1.721 0 1 0-1.66 0c-.04.04-.08.08-.11.13l-4.37 5.93c-.36.5-1.05.62-1.57.29l-3.93-2.54c-.21-.14-.43-.19-.65-.19c.15-.22.23-.48.23-.76c0-.76-.62-1.38-1.38-1.38S2 12.33 2 13.09s.62 1.38 1.38 1.38c.05 0 .1 0 .14-.01c-.13.23-.18.5-.12.79L6 28.22c.19.93 1.01 1.6 1.96 1.6h16.06c.95 0 1.77-.67 1.96-1.6l2.6-12.97c.06-.29 0-.57-.12-.79c.05 0 .1.01.14.01c.76 0 1.38-.62 1.38-1.38\"/><path fill=\"#00a6ed\" d=\"M15.99 26a2.5 2.5 0 1 0 0-5a2.5 2.5 0 0 0 0 5\"/><path fill=\"#f8312f\" fill-rule=\"evenodd\" d=\"M11 23.5a1.5 1.5 0 1 1-3 0a1.5 1.5 0 0 1 3 0m13 0a1.5 1.5 0 1 1-3 0a1.5 1.5 0 0 1 3 0\" clip-rule=\"evenodd\"/></g>","telescope":"<g fill=\"none\"><path fill=\"#7167a4\" d=\"M16.25 29.25a.75.75 0 1 1-1.5 0V18.285l-8.396 11.41a.75.75 0 0 1-1.208-.89l8.696-11.817A1.004 1.004 0 0 1 13 16c0-.55.45-1 .998-1h.752v-3.25a.75.75 0 0 1 1.5 0V15h.752c.548 0 .998.45.998 1c0 .421-.264.784-.634.93l8.738 11.875a.75.75 0 1 1-1.208.89l-8.646-11.75z\"/><path fill=\"#aeddff\" d=\"M3.227 4.278c-.618 1.651.08 3.508 1.583 4.33l.94.351L8 8l1-4l-.8-1.598l-.937-.35c-1.673-.368-3.418.575-4.036 2.226\"/><path fill=\"#d3d3d3\" d=\"m22.834 8.947l4.721 1.767L29 13l-1 2l-2.231.384l-4.687-1.754L20 10.5z\"/><path fill=\"#bebebe\" d=\"m8.596 3.942l3.341-.141l11.248 4.21l-2.454 6.555l-11.25-4.21l-1.995-2.632z\"/><path fill=\"#5235a6\" d=\"M11.946 3.804L8.2 2.402L5.746 8.958l3.746 1.402zM29.39 11.4l-1.873-.7l-1.753 4.682l1.874.7a1 1 0 0 0 1.287-.585l1.051-2.81a1 1 0 0 0-.586-1.287\"/></g>","clapper-board":"<g fill=\"none\"><path fill=\"#6b438b\" d=\"M27.21 30.02H9.46c-.92 0-2.67-.75-2.67-1.67V16.74l11.093-1.91l11.007 1.91v11.61c-.01.92-.75 1.67-1.68 1.67\"/><path fill=\"#a4aeeb\" d=\"M11.96 10.02L9.708 9.002L8.25 7.01l4.527-1.198l3.65.074l2.013-1.572l4.51-1.194l2.615 1.092L26.66 6.12l-4.52 1.2h-3.732l-1.927 1.5zm12.57 6.72l2.461-1.986l.35-1.874h-4.683l-3.812 1.349l-2.033-1.349H12.14l-2.527 1.874l-.283 1.986h4.72l3.842-1.14l1.956 1.14z\"/><path fill=\"#635994\" d=\"m26.66 6.12l-3.71-3L27.16 2l.99 3.73zM7.75 11.14L6.225 9.762L6.77 7.41l1.48-.4l3.71 3.01zm10.7-6.83l-5.69 1.51l3.7 3.01l5.7-1.51zm10.43 12.43v-3.86h-1.54l-2.81 3.86zm-16.74-3.86l-2.81 3.86H6.79v-3.86zm10.55 0H16.8l-2.81 3.86h5.89z\"/><path fill=\"#321b41\" d=\"m6.77 7.41l.98 3.73l-2.76.73L4 8.14l1.49-.39zm1.02 5.47v15.47c0 .92.75 1.67 1.67 1.67H6.6c-.92 0-1.67-.75-1.67-1.67V12.88z\"/></g>","teddy-bear":"<g fill=\"none\"><path fill=\"#d3883e\" d=\"M11.5 7.07a2.5 2.5 0 1 0 0-5a2.5 2.5 0 0 0 0 5m9 0a2.5 2.5 0 1 0 0-5a2.5 2.5 0 0 0 0 5m-2.937 8.491a3 3 0 0 1 4.123-.998l6.83 4.166a3 3 0 0 1-3.126 5.122l-6.829-4.167a3 3 0 0 1-.998-4.123M3.598 18.68a3 3 0 0 0 3 5.195l6.928-4a3 3 0 0 0-3-5.196z\"/><path fill=\"#e19747\" d=\"M24 10.152c0 4.418-3.582 5.918-8 5.918s-8-1.5-8-5.918s4.5-7.582 8-7.582s8 3.164 8 7.582\"/><path fill=\"#ff822d\" d=\"M24 10.152c0 4.418-3.582 5.918-8 5.918s-8-1.5-8-5.918s4.5-7.582 8-7.582s8 3.164 8 7.582\"/><path fill=\"#e19747\" d=\"M21.23 15.017c1.697-.902 2.77-2.446 2.77-4.865c0-4.418-4.5-7.582-8-7.582s-8 3.164-8 7.582c0 2.419 1.073 3.963 2.77 4.865a8 8 0 1 0 10.461 0\"/><path fill=\"#d3883e\" d=\"M7.54 22.52a3.5 3.5 0 0 1 4.898.718l.896 1.203a3.5 3.5 0 0 1-5.616 4.18l-.895-1.203a3.5 3.5 0 0 1 .717-4.897m16.931 0a3.5 3.5 0 0 0-4.897.718l-.896 1.203a3.5 3.5 0 0 0 5.615 4.18l.896-1.203a3.5 3.5 0 0 0-.718-4.897\"/><path fill=\"#ffdea7\" d=\"M21.856 5.212a1.5 1.5 0 0 0-2.38-1.738a9.2 9.2 0 0 1 2.38 1.738m-9.332-1.738a1.5 1.5 0 0 0-2.38 1.738a9.2 9.2 0 0 1 2.38-1.738M19.5 11.5c0 1.38-1.567 3-3.5 3s-3.5-1.62-3.5-3S14.067 9 16 9s3.5 1.12 3.5 2.5M21 22.07v.042a3.5 3.5 0 0 0-1.426 1.126l-.896 1.203a3.5 3.5 0 0 0-.69 2.219c-.61.264-1.282.41-1.988.41c-.702 0-1.37-.144-1.976-.405a3.5 3.5 0 0 0-.69-2.224l-.896-1.203A3.5 3.5 0 0 0 11 22.107v-.037a5 5 0 0 1 10 0m-9.736 2.08a2 2 0 0 0-3.209 2.39l.896 1.203a2 2 0 1 0 3.209-2.389zm12.282-.41a2 2 0 0 0-2.798.41l-.896 1.204a2 2 0 0 0 3.209 2.389l.895-1.204a2 2 0 0 0-.41-2.798\"/><path fill=\"#000\" d=\"M14 8.5a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0m5 0a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0m-3.958 1.799A.5.5 0 0 1 15.5 10h1a.5.5 0 0 1 .458.299c.053.121-.01.254-.104.347l-.5.5a.5.5 0 0 1-.708 0l-.5-.5c-.093-.093-.157-.226-.104-.347\"/></g>","high-voltage":"<path fill=\"#ff822d\" d=\"m17.831 3.306l-9.726 13.9c-.26.37-.045.794.395.794h4c.35 0 .5.14.5.5v10.763c0 .71.86 1.02 1.27.45l9.618-12.828c.27-.37.052-.885-.388-.885H20c-.5 0-1-.5-1-1V3.5c0-.5-.76-.774-1.169-.194\"/>","world-map":"<g fill=\"none\"><path fill=\"#fff\" d=\"M2.52 6.84L8.97 5l.53 11.5l-.53 11.49l-6.12 1.99a.684.684 0 0 1-.85-.66V7.5c0-.31.22-.58.52-.66M15.98 7l6.99-2l.53 11.5l-.51 11.5l-7.01 2L15 18.5z\"/><path fill=\"#e6e6e6\" d=\"M15.98 7L8.97 5v22.99L15.98 30zm13.42-.16L22.97 5v23l6.09 1.98c.43.11.85-.22.85-.66V7.5c0-.31-.21-.58-.51-.66\"/><path fill=\"#00a6ed\" d=\"M3.95 8.34L8.97 7L10 16.5L8.97 26l-4.66 1.42a.687.687 0 0 1-.87-.66V9c0-.31.21-.58.51-.66M15.94 9l7.03-1.98L24 16.5l-1.03 9.49l-7.03 2L15 18.5z\"/><path fill=\"#0074ba\" d=\"M15.94 9L8.97 7.02v18.97l6.97 2zm12-.66l-4.97-1.32v19l4.61 1.42c.44.12.87-.21.87-.66V9c0-.31-.21-.58-.51-.66\"/><path fill=\"#00d26a\" d=\"m14.32 17.64l.53-.53c.072-.063.16-.101.242-.138l.028-.012h.43c.22 0 .4-.18.4-.4v-.19c0-.22-.18-.4-.4-.4h-.19c-.22 0-.4-.18-.4-.4v-1.19c0-.22.18-.4.4-.4h.19c.22 0 .4-.18.4-.4v-.19c0-.22.18-.4.4-.4h1.44c.1 0 .2-.03.27-.1l1.75-1.57c.08-.08.13-.19.13-.3v-.03c0-.55.45-1 1-1h.4c.33 0 .6.27.6.6c0 .22.18.4.4.4h1.19c.22 0 .4-.18.4-.4v-.19c0-.22.18-.4.4-.4h.04c.85 0 1.55.69 1.55 1.55v1.94c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-.1c0-.22-.18-.4-.4-.4h-.19c-.22 0-.4.18-.4.4v1.19c0 .22.18.4.4.4a.4.4 0 0 1 .37.55l-.88 2.19c-.06.15-.21.25-.37.25h-1.12c-.22 0-.4-.18-.4-.4v-.19c0-.22-.18-.4-.4-.4h-.19c-.22 0-.4.18-.4.4v.19c0 .22-.18.4-.4.4h-.19c-.22 0-.4-.18-.4-.4v-.19c0-.22-.18-.4-.4-.4h-.19c-.22 0-.4.18-.4.4v.5c0 .06-.01.12-.04.18l-.91 1.83c-.03.06-.04.12-.04.18v1.24c0 .43-.17.84-.47 1.14l-.41.41a.4.4 0 0 1-.29.12h-.43c-.22 0-.4-.18-.4-.4v-2.19c0-.22-.18-.4-.4-.4h-.43a.4.4 0 0 1-.29-.12l-.53-.53c-.22-.22-.35-.53-.35-.85s.12-.62.35-.85m-3.35 5.85c0 .28-.22.5-.5.5c-.27 0-.5-.22-.48-.47v-1.37a.3.3 0 0 0-.09-.22l-.38-.38c-.34-.34-.53-.81-.53-1.29v-1.12a.3.3 0 0 0-.09-.22l-1.25-1.25c-.134-.134-.351-.283-.586-.444c-.499-.343-1.074-.737-1.074-1.146v-2.36c0-.192.165-.367.286-.495c.124-.133.202-.215.004-.215c-.19 0-.37.08-.5.21l-1.26 1.26c-.2.19-.53.06-.53-.22v-.13c0-.08.03-.16.09-.22l.24-.24c.42-.42.66-1 .66-1.6v-.37c0-.38.31-.69.69-.69h.62c.38 0 .69.31.69.69c0 .17.14.31.31.31h.1c.46 0 .9-.19 1.21-.53l.62-.67c.48-.51 1.15-.8 1.85-.8h1.6c.72 0 1.3.58 1.3 1.3c0 .45-.18.88-.5 1.2l-.41.41a.3.3 0 0 0-.09.22v.37c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-2c0-.28-.22-.5-.5-.5s-.5.22-.5.5v.19c0 .17-.14.31-.31.31h-.78c-.18 0-.32.14-.31.32l.02.35c.01.17-.13.32-.31.32c-.17 0-.31.14-.31.31v.19c0 .28.22.5.5.5s.5-.22.5-.5s.22-.5.5-.5s.5.22.5.5v.37c0 .08.03.16.09.22l.69.69c.12.12.12.32 0 .44l-.29.29c-.31.31-.74.49-1.18.49c-.17 0-.31.14-.31.31v.19c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-.19c0-.17-.14-.31-.31-.31h-.38c-.17 0-.31.14-.31.31v.56c0 .08.03.16.09.22l1.82 1.82c.06.06.14.09.22.09h.44c.28 0 .56.06.81.19l1.17.58c.28.13.45.41.45.72c0 .3-.18.58-.45.72l-.61.31c-.58.29-.94.87-.94 1.52zm11-3.98c0 .31.11.61.3.85l.21.25c.3.37.79.54 1.25.43a.31.31 0 0 0 .24-.3v-.37c0-.16.12-.29.27-.31l.15-.02c.31-.03.58.21.58.52c0 .24.17.46.41.51l.22.05c.19.04.37-.1.37-.3v-.84c0-.55-.45-1-1-1h-.86c-.09 0-.17.04-.23.1l-.37.41a.31.31 0 0 1-.54-.21c0-.17-.14-.31-.31-.31h-.38c-.17.02-.31.16-.31.33zm1.5 4.49c-.28 0-.5-.22-.5-.5v-.67c0-.46.37-.84.83-.84h1.61c.31 0 .56.25.56.56v.95c0 .28-.22.5-.5.5z\"/></g>","snow-capped-mountain":"<g fill=\"none\"><path fill=\"#8c5543\" d=\"M11.024 8.305c4.777 3.247 6.179-3.367 11.296 1.202l7.432 9.884l-.006.002h.006V21.5l-7.252 6L2.776 22v-2.61z\"/><path fill=\"#7d4533\" d=\"M22.838 10.196a5 5 0 0 0-.369-.08q.222.082.45.188zM3.491 22.431l1.009-.93a2.416 2.416 0 0 1-.206-3.182l6.138-7.978c.288 0 .533.005.75.015c-.602-.28-1.22-.654-1.75-1.015l-7.557 10.05l.006.002h-.006V22z\"/><path fill=\"#00d26a\" d=\"M29.752 21.4c-1.499.785-3.593 1.689-5.777 2.19c-3.75.859-7.016.734-13.047-1.532c-4.071-1.529-7.421-1.062-9.053-.552v7.448h27.877z\"/><path fill=\"#fff\" d=\"M9.909 9.95c.686.43 1.455.836 2.128 1.03c1.843.531 2.906.313 4.718-.844c1.754-1.118 3.363-1.69 5.959-.104l-4.263-5.67c-1.85-1.378-3.726-.85-4.73.486z\"/><path fill=\"#cdc4d6\" d=\"M10.473 10.286c-.42-.237-.828-.5-1.188-.75l3.891-5.173a3.3 3.3 0 0 1 5.275 0l.16.213a3.303 3.303 0 0 0-4.435.787z\"/></g>"};
+const TIPS=[];
+const PHRASES=[];
+const SONGS=[{"id":"railroad","era":"a1","year":1992,"when":"1992年（開園の日から）","icon":"locomotive","lang":"en","title":"Disneyland Railroad","kana":"ディズニーランド・レイルロウド","ja":"ディズニーランド鉄道","lit":"「ディズニーランドの鉄道」","nuance":"railroad は「鉄道」。rail（レール）と road（道）を合わせた言葉で、「レールの道」。パークのまわりをぐるっと一周する、本物の蒸気機関車が引く汽車のこと。","gram":"「鉄道」は、アメリカ英語では railroad、イギリス英語では railway（レイルウェイ）。パークの入口の町は「アメリカの町」なので、アメリカ英語の railroad を使っている。同じものでも、アメリカとイギリスで言葉がちがうことがある：地下鉄は subway（アメリカ）と underground（イギリス）、エレベーターは elevator と lift。","insong":"パークのまわりを走る汽車で、駅は4つ（メインストリートUSA、フロンティアランド、ファンタジーランド、ディスカバリーランド）。好きな駅で乗り降りできるので、歩きつかれたときの移動にも使える。とちゅうで、グランドキャニオンの景色を作ったジオラマを通りぬけたり、カリブの海賊の中をのぞいたりする。車内の案内は、フランス語と英語の両方で流れる。","story":"開園した1992年4月12日から走っている。蒸気機関車は4台あり、どれも、アメリカのカリフォルニアにある最初のディズニーランドの1号機関車をお手本に作られた。客車には、アメリカの町や名所の名前がついている。","tokyo":"東京ディズニーランドの「ウエスタンリバー鉄道」も蒸気機関車だが、駅は1つだけで、出発した駅にもどってくる。パリの汽車は、パークをぐるりと一周して、4つの駅に止まる。"},{"id":"bigthunder","era":"a2","year":1992,"when":"1992年（開園の日から）","icon":"mountain","lang":"en","title":"Big Thunder Mountain","kana":"","ja":"ビッグサンダー・マウンテン","lit":"「大きな雷の山」","nuance":"thunder は、雷（かみなり）の「ゴロゴロという音」。光る方の「いなずま」は lightning（ライトニング）という。雷のような音がとどろく、大きな岩山の名前。山を走りまわるのは、だれも運転していないのに走り出した、鉱山（金をほる山）の汽車、というお話。","insong":"ジェットコースター。古い鉱山の汽車に乗って、赤い岩山のまわりや、ほら穴の中をかけぬける。パリの山は、川の中の島の上にあって、出発するとすぐ、川の下のトンネルをくぐって島へわたる。","story":"開園の日（1992年）からある。山のふもとの町「サンダー・メサ」は、金が見つかってできた町、というお話。その鉱山の持ち主ラヴェンズウッドの一家の話は、近くのお屋敷「ファントム・マナー」にもつながっている。山の色と形は、アメリカのモニュメント・バレーの赤い岩をお手本にした。","tokyo":"東京ディズニーランドのビッグサンダー・マウンテン（1987年から）と、名前も乗りものも同じ。パリの山は川の中の島にあり、川の下のトンネルで島にわたるところがちがう。世界のディズニーのパークにある同じ乗りものの中で、パリのものがいちばん大きい。"},{"id":"phantommanor","era":"a2","year":1992,"when":"1992年（開園の日から）","icon":"ghost","lang":"en","wiki":["en:Phantom Manor","fr:Phantom Manor"],"title":"Phantom Manor","kana":"","ja":"ファントム・マナー","lit":"「ゆうれいのお屋敷」","nuance":"phantom は「ゆうれい」や「まぼろし」。ghost よりも、なぞめいた、こわいふんいきの言葉。manor は、広い土地を持つお金持ちの大きな家（お屋敷）。フランスの作家ガストン・ルルーの小説『オペラ座の怪人』は、英語で The Phantom of the Opera。このお屋敷のお話も、この小説をヒントにしている。","gram":"phantom の ph は「フ」の音で、ギリシャ語から来た言葉のつづり：phone、photo、elephant も同じ。フランス語でも photo（写真）は ph と書くが、「ゆうれい」は fantôme（ファントーム）と f で書く。","insong":"丘の上の古いお屋敷に入り、はじめは歩いて部屋を見てから、黒い乗りものに乗って中をめぐる。ゆうれいたちのパーティーや、外のこわれた町を通っていく。こわいのが苦手な人は、大人といっしょに。","story":"パリだけのお話がある。鉱山で金持ちになったラヴェンズウッドの娘メラニーが、結婚式の日に花むこを待ち続ける……というお話。2019年の大きな改装で、なぞの「ファントム」の正体が、メラニーの父親ヘンリーだとはっきりした。建物は、アメリカのネバダ州バージニアシティにある古い学校の建物を手本にしている。","tokyo":"東京ディズニーランドの「ホーンテッドマンション」と同じなかまだが、パリのほうがこわいふんいきで、お話も音楽もパリだけのもの。東京のお屋敷はファンタジーランドにあるが、パリのお屋敷は西部の町のフロンティアランドにある。"},{"id":"pirates","era":"a3","year":1992,"when":"1992年（開園の日から）","icon":"pirate-flag","lang":"en","title":"Pirates of the Caribbean","kana":"パイレッツ・オブ・ザ・カリビーアン","ja":"カリブの海賊","lit":"「カリブ海の海賊たち」","nuance":"pirate は「海賊」で、s がついて「海賊たち」。Caribbean は、中米の東にある「カリブ海」。昔、宝をつんだ船をおそう海賊が、カリブ海にたくさんいた。映画『パイレーツ・オブ・カリビアン』は、このアトラクションをもとに作られた。","gram":"海・川の名前には the をつける：the Caribbean（カリブ海）、the Pacific（太平洋）、the Thames（テムズ川）。山や湖の名前にはつけない：Mount Fuji、Lake Biwa。Caribbean の読み方は「カリビーアン」と「カリビアン」の2通りある。","insong":"ボートに乗って、海賊がおそった港町や、宝の洞くつをめぐる。とちゅうで、ボートが暗やみの中をすべり落ちるところがある。","story":"開園の日（1992年）から。パリの建物は、戦いの傷あとが残る砦（とりで）の形で、ほかのパークにはない場面もある（町の場面で、ふたりの剣士が戦う）。2017年の改装で、映画のジャック・スパロウ船長が登場するようになった。","tokyo":"東京ディズニーランドの「カリブの海賊」（1983年から）と同じなかま。ジャック・スパロウ船長は、東京には2007年から、パリには2017年から出てくる。"},{"id":"indiana","era":"a3","year":1993,"when":"1993年7月","icon":"roller-coaster","lang":"fr","wiki":["en:Indiana Jones and the Temple of Peril"],"title":"Indiana Jones et le Temple du Péril","kana":"インディアナ・ジョーンズ・エ・ル・タンプル・デュ・ペリル","ja":"インディ・ジョーンズと危険の神殿","parts":[["Indiana Jones","インディアナ・ジョーンズ（人の名前）"],["et","と"],["le","その（男性の名詞につく）"],["Temple","神殿"],["du","〜の（de＋le）"],["Péril","危険"]],"lit":"「インディアナ・ジョーンズと、危険の神殿」","nuance":"インディアナ・ジョーンズ（インディ）は、映画の主人公の考古学者で、世界中の遺跡をぼうけんする。péril は「大きな危険」。英語の peril（ペリル）も同じ意味で、同じ言葉から来ている。英語の名前は Indiana Jones and the Temple of Peril。","gram":"du は「de（〜の）」と「le（その）」がくっついた形：le Temple du Péril（危険の神殿）。de と le が並ぶと、いつも du になる。女性の名詞なら de la のまま（le Château de la Belle）、複数なら des（La Cabane des Robinson）。et は英語の and で、最後の t は読まないので「エ」。名前の順番は日本語と反対で、「神殿・の・危険」と後ろから説明する。","insong":"鉱山のトロッコの形のジェットコースターで、ジャングルの中の古い神殿のまわりを走る。とちゅうで、ぐるっと一回転（宙返り）する。","story":"1993年7月30日に始まった。ディズニーのパークで初めての、宙返りするジェットコースターだった。2000年から2004年までは、うしろ向きに走っていたこともある。2027年1月4日から、始まってからいちばん大きな改装で長く休む予定なので、旅の間（1月3日まで）が改装前に乗れる最後の時期になる。","tokyo":"東京ディズニーシーのインディ・ジョーンズの乗りもの（ジープのような車で神殿をめぐる）とは別のもの。東京ディズニーシーのジェットコースター「レイジングスピリッツ」は、このパリのコースターをお手本に作られていて、どちらも宙返りする。"},{"id":"cabane","era":"a3","year":1992,"when":"1992年（開園の日から）","icon":"deciduous-tree","lang":"fr","title":"La Cabane des Robinson","kana":"ラ・カバヌ・デ・ロバンソン","ja":"ロビンソン一家の木の小屋","parts":[["La","その（女性の名詞につく）"],["Cabane","小屋"],["des","〜の（de＋les）"],["Robinson","ロビンソン一家"]],"lit":"「ロビンソン一家の小屋」","nuance":"cabane は、木や板で作った「小屋」。英語の cabin（キャビン）と同じなかまの言葉。ロビンソンは、1960年のディズニー映画（英語の題は Swiss Family Robinson）で、船が難破して南の島にたどり着いた家族の名前。家族は、大きな木の上に家を作って暮らした。","gram":"des は「de（〜の）」と「les（その・複数）」がくっついた形。Robinson に s はついていないが、「ロビンソンさんたち（一家）」なので、複数の les を使う。フランス語では、家族の名字は複数でも s をつけないのがふつう：les Martin（マルタン一家）。フランス語では、無人島でくらす物語のことを、『ロビンソン・クルーソー』にちなんで robinsonnade（ロバンソナード）とよぶ。","insong":"乗りものではなく、歩いて登る大きな木の家。木の中の階段を上って、家族が難破船の部品を使って作った、寝室や台所などの部屋をのぞく。上からは、アドベンチャーランドが見わたせる。","story":"開園の日（1992年）から。木は本物ではなく、作りもの。足もとの島「アドベンチャー・アイル」には、ほら穴やつり橋があって、自由に探検できる。","tokyo":"東京ディズニーランドにも、同じ映画の木の家「スイスファミリー・ツリーハウス」があるが、2022年ごろから長く休んでいる。"},{"id":"chateau","era":"a4","year":1992,"when":"1992年（開園の日から）","icon":"castle","lang":"fr","wiki":["en:Le Château de la Belle au Bois Dormant"],"title":"Le Château de la Belle au Bois Dormant","kana":"ル・シャトー・ドゥ・ラ・ベル・オ・ボワ・ドルマン","ja":"眠れる森の美女の城","parts":[["Le","その"],["Château","城"],["de","〜の"],["la","その（女性）"],["Belle","美しい人"],["au","〜の中の（à＋le）"],["Bois","森"],["Dormant","眠っている"]],"lit":"「眠っている森の中の、美しい人の城」","nuance":"la Belle au Bois Dormant は、フランス語で「眠れる森の美女」のこと。くわしく言うと「眠っている森にいる美女」。フランスのシャルル・ペローが1697年に出した童話の題名。belle は「美しい」の女性の形で、ここでは「美しい女の人」という意味の名詞。英語では Sleeping Beauty Castle（眠れる美女の城）とよばれる。","gram":"au は「à（〜に・〜の中の）」と「le」がくっついた形：au bois（森の中の）。dormant は「眠っている」で、後ろから bois（森）を説明する。フランス語では、形容詞はたいてい名詞のあと：bois dormant（眠っている森）。château の â の「＾」は、昔あった s が消えたしるし。英語とくらべると、château は castle、forêt（森）は forest、fête（お祭り）は feast と、s があったところに「＾」がついている。","insong":"パークのまん中に立つお城。2階は「眠れる森の美女のギャラリー」で、物語をステンドグラスや、かべかけの織物（タペストリー）で見られる。地下には、ドラゴンのほら穴がある（次の「ドラゴンのすみか」）。1階には、クリスマスのかざりを1年中売っている店もある。","story":"1992年の開園のときに完成し、高さは50メートル。ヨーロッパには本物のお城がたくさんあるので、ほかのパークのお城をまねるのではなく、おとぎ話の本の中のような形を考えた。お手本にしたのは、中世の絵入りの本『ベリー公のいとも豪華なる時祷書』の絵や、フランスのモン・サン・ミシェル。ステンドグラスはロンドンで作られた。","tokyo":"東京ディズニーランドのお城は、『シンデレラ』のシンデレラ城（高さ51メートル）。パリのお城は『眠れる森の美女』のお城で、ピンクのかべと青い屋根、まわりの四角く刈りこんだ木が目じるし。"},{"id":"taniere","era":"a4","year":1992,"when":"1992年（開園の日から）","icon":"dragon","lang":"fr","title":"La Tanière du Dragon","kana":"ラ・タニエール・デュ・ドラゴン","ja":"ドラゴンのすみか","parts":[["La","その（女性）"],["Tanière","（動物の）すみか・巣穴"],["du","〜の（de＋le）"],["Dragon","ドラゴン"]],"lit":"「ドラゴンの巣穴」","nuance":"tanière は、キツネやクマなどの野生の動物がかくれてすむ「巣穴（すあな）」。お城の下の暗いほら穴で、大きなドラゴンが眠っている。英語では The Dragon’s Lair（ドラゴンの巣）。案内役のフラムのふるさと、ということにしたよ。","gram":"英語では「〜の」を Dragon’s（アポストロフィ＋s）で言えるが、フランス語には ’s の言い方がない。かならず de（〜の）を使って、持ち主を後ろに置く：la tanière du dragon（ドラゴンの巣）、le château de la Belle（美女の城）。dragon は男性の名詞なので le dragon、de＋le で du になる。tanière の è は、口を大きめにあけた「エ」の音のしるし。","insong":"乗りものではなく、お城の下へ歩いて入るほら穴。暗い中で大きなドラゴンが眠っていて、ときどき目をさまして、うなり声を上げたり、けむりをはいたりする。こわいのが苦手な人は、大人といっしょに。","story":"パリのお城だけにあるもので、1992年の開園の日から。ドラゴンは頭からしっぽまで20メートル以上あり、作られたときは、ディズニーがそれまでに作った動く人形（オーディオ・アニマトロニクス）の中でいちばん大きかった。2027年のはじめに、改装で少し休む予定と伝えられている（旅の間は開いている予定）。","tokyo":"東京にはない、パリのお城だけのもの。"},{"id":"peterpan","era":"a4","year":1992,"when":"1992年（開園の日から）","icon":"sailboat","lang":"en","wiki":["en:Peter Pan's Flight"],"title":"Peter Pan's Flight","kana":"ピーター・パンズ・フライト","ja":"ピーター・パン空の旅","lit":"「ピーター・パンの飛行」","nuance":"flight は「飛ぶこと・空の旅」。飛行機の「便（びん）」も flight という：flight number（便名）。ピーター・パンは、イギリスの作家ジェームズ・バリーが書いた、大人にならない男の子。ロンドンの子どもたちを、空飛ぶ船でネバーランドへ連れていく。","gram":"フランス語には ’s の言い方がないので、言うなら le vol de Peter Pan（ピーター・パンの飛行）と de を使う。flight は動詞 fly（飛ぶ）の名詞の形で、gh は読まない：night、light も同じ。","insong":"天井のレールからつり下がった、空飛ぶ海賊船に乗る。夜のロンドンの上を飛んで、ネバーランドへ向かう。足の下に、小さな町の明かりが見える。","story":"1992年の開園の日から。パリでいちばん人気のある乗りもののひとつで、待ち時間が長くなりやすい。ほかのパークのものより少し長く、1周は約3分。はじめに、夜のロンドンの上を少し長めに飛ぶ。","tokyo":"東京ディズニーランドの「ピーターパン空の旅」（1983年から）と同じ乗りもの。"},{"id":"blanche","era":"a4","year":1992,"when":"1992年（開園の日から）","icon":"red-apple","lang":"fr","title":"Blanche-Neige et les Sept Nains","kana":"ブランシュ・ネージュ・エ・レ・セット・ナン","ja":"白雪姫と七人のこびと","parts":[["Blanche-Neige","白雪姫"],["et","と"],["les","その（複数）"],["Sept","7人の"],["Nains","こびと（複数）"]],"lit":"「白雪姫と、7人のこびと」","nuance":"Blanche-Neige は「白い雪」。neige（雪）は女性の名詞なので、「白い」も女性の形 blanche（ブランシュ）になる（男性の形は blanc ブラン）。ドイツのグリム兄弟の童話で、ディズニーが1937年に、初めての長編アニメ映画にした。","gram":"フランス語では、形容詞はたいてい名詞のあとに来る：neige blanche（白い雪）。でも Blanche-Neige は名前なので、決まった形として「白い」が前に来ている。sept（7）の p は読まないので「セット」。nain（こびと）に s がついて、複数の nains。les は「その（複数）」で、男性・女性のどちらにも使う。","insong":"トロッコのような乗りものに乗って、白雪姫の物語の場面をめぐる。こびとたちの鉱山や、こわい魔女が出てくる森を通っていく。","story":"1992年の開園の日から。最後は、物語の登場人物たちがアーチの上から手をふって見送ってくれる、明るい終わり方になっている。鉱山の場面では、宝石を山づみにしたトロッコが、こちらに転がってくる。","tokyo":"東京ディズニーランドにも、同じ映画の乗りもの「白雪姫と七人のこびと」がある。東京は魔女の場面が多めで、パリは最後の明るい見送りの場面が特ちょう。"},{"id":"smallworld","era":"a4","year":1992,"when":"1992年（開園の日から）","icon":"globe-showing-europe-africa","lang":"en","title":"it's a small world","kana":"","ja":"イッツ・ア・スモールワールド","lit":"「それは、小さな世界」","nuance":"世界の国々の子どもたちの人形が、それぞれの言葉で同じ歌を歌う乗りもの。「世界は広いけれど、みんなつながっている小さな世界なんだ」という気持ちをこめた名前。わざと全部小文字で書くのも、この名前の特ちょう。","insong":"ボートに乗って、世界の国々の人形たちが歌う部屋をめぐる。パリには、ヨーロッパの部屋で人形がフランス語やドイツ語で歌うなど、パリだけの場面がある。","story":"1964年のニューヨーク万国博覧会のために作られたのが始まりで、パリには1992年の開園の日からある。パリの建物は、外の大きな時計の顔が、左半分は起きている太陽、右半分は眠っている月になっている。中は、アーチで区切った1つの大きな部屋になっている。","tokyo":"東京ディズニーランドの「イッツ・ア・スモールワールド」と同じなかま。東京は2018年のリニューアルで、ディズニー映画のキャラクターも人形の中に加わった。"},{"id":"dumbo","era":"a4","year":1992,"when":"1992年（開園の日から）","icon":"elephant","lang":"en","title":"Dumbo the Flying Elephant","kana":"ダンボ・ザ・フライイング・エレファント","ja":"空飛ぶダンボ","lit":"「空飛ぶ象のダンボ」","nuance":"大きな耳をつばさのようにして空を飛ぶ、子どもの象ダンボの乗りもの。dumbo は、もともと英語の dumb（まぬけな）から来た、からかうよび名。耳が大きいことをからかわれていたダンボが、その耳で空を飛んでみんなをおどろかせる、というのが映画（1941年）のお話。","gram":"「名前＋the＋説明」は、その人がどんな人かを後ろにつける言い方：Dumbo the Flying Elephant（空飛ぶ象のダンボ）、Winnie the Pooh（くまのプーさん）、Alexander the Great（アレクサンドロス大王）。","insong":"ダンボの形の乗りものに乗って、まわりながら空を飛ぶ。レバーで、上がったり下がったりする高さを自分で変えられる。小さい子もいっしょに乗れる、ゆったりした乗りもの。","story":"1992年の開園の日から。じつは、パリのために作った虹色のダンボ16台を、1990年にカリフォルニアのディズニーランドが先に使ったことがある。パリのまん中の柱の上には、赤と白のしまの気球がある。","tokyo":"東京ディズニーランドの「空飛ぶダンボ」と同じ乗りもの。"},{"id":"hyperspace","era":"a5","year":1995,"when":"1995年（2017年からこの名前）","icon":"rocket","lang":"en","wiki":["fr:Star Wars Hyperspace Mountain","en:Star Wars Hyperspace Mountain"],"title":"Star Wars Hyperspace Mountain","kana":"","ja":"スター・ウォーズ ハイパースペース・マウンテン","lit":"「スター・ウォーズ 超空間の山」","nuance":"hyperspace は、SF（空想科学）の言葉で、宇宙をものすごい速さで移動するための「ふつうの空間をこえた空間」。映画『スター・ウォーズ』の宇宙船が「ハイパースペース」にジャンプする場面にちなむ。mountain は、ドームの形の大きな建物を山に見立てた名前。","gram":"hyper-（こえた・とても）は、言葉の頭について意味をそえる部品（接頭語）：hyperactive（とても活発な）。同じなかまに super-（上の・こえた）、sub-（下の）がある：supermarket、subway。","insong":"暗い建物の中を走るジェットコースター。発車するといきなり加速し、宇宙の戦いの中を、さかさまにもなりながら飛ぶ。世界のスペース・マウンテンの中で、さかさまになるのはパリだけ。","story":"1995年に「スペース・マウンテン：ドゥ・ラ・テール・ア・ラ・リュンヌ（地球から月へ）」として始まった。フランスの作家ジュール・ヴェルヌの小説『月世界旅行（地球から月へ）』がもとで、大砲で月へ打ち出される、というお話だった。2017年から『スター・ウォーズ』のお話に変わった。2027年の終わりからは、ジュール・ヴェルヌのもとのお話にもどす工事が予定されている。","tokyo":"東京ディズニーランドのスペース・マウンテンは、2024年に一度しめて、2027年に「スペース・マウンテン：アースライズ」として新しくなる予定。パリのものは東京のものより大きく、発射やさかさまになるところがある。"},{"id":"nautilus","era":"a5","year":1994,"when":"1994年7月","icon":"anchor","lang":"fr","wiki":["en:Les Mystères du Nautilus","fr:Les Mystères du Nautilus"],"title":"Les Mystères du Nautilus","kana":"レ・ミステール・デュ・ノティリュス","ja":"ノーチラス号のなぞ","parts":[["Les","その（複数）"],["Mystères","なぞ（複数）"],["du","〜の（de＋le）"],["Nautilus","ノーチラス号"]],"lit":"「ノーチラス号の（いくつもの）なぞ」","nuance":"ノーチラス号は、フランスの作家ジュール・ヴェルヌの小説『海底二万里』（1870年）に出てくる、ネモ船長の潜水艦。mystère は英語の mystery（ミステリー）と同じで「なぞ・ふしぎ」。","gram":"les mystères は複数。フランス語の複数の s はふつう読まないので、mystère（単数）と mystères（複数）は同じ音になる。前の冠詞が le（ル）か les（レ）かで、単数か複数かがわかる。船の名前 Nautilus には le をつけ、de＋le で du になる。","insong":"乗りものではなく、歩いて見学する潜水艦の中。灯台の形の入口から、海の下のトンネルを通って船の中へ入り、ネモ船長の部屋や宝物の部屋、エンジンの部屋など、6つの部屋をめぐる。大きな窓から、海の生きものが見える。","story":"1994年7月4日に始まった。前は、窓の外から大きなイカがおそってくる場面があったが、2023年の改装で、イルカやクジラ、ウミガメなどが泳ぐ海の景色に変わった。外の池にうかぶノーチラス号は見た目だけの船で、実は、見学するのは木のかげにかくれた別の建物の中。","tokyo":"東京ディズニーシーには、同じ小説がもとの乗りもの「海底2万マイル」がある。東京は小さな潜水艇に乗って海の底へ行き、パリはネモ船長の潜水艦の中を歩いて見学する。"},{"id":"startours","era":"a5","year":2017,"when":"2017年3月（今の形）","icon":"flying-saucer","lang":"fr","title":"Star Tours : L'Aventure Continue","kana":"スター・トゥール・ラヴァンテュール・コンティニュ","ja":"スター・ツアーズ 冒険は続く","parts":[["Star Tours","スター・ツアーズ（宇宙旅行の会社の名前）"],["L'","その（la が短くなった形）"],["Aventure","冒険"],["Continue","続く"]],"lit":"「スター・ツアーズ：冒険は続く」","nuance":"前半は英語、後半はフランス語の名前。Star Tours は、映画『スター・ウォーズ』の世界にある宇宙旅行会社の名前で、tour（旅行）の複数。アメリカや東京では Star Tours: The Adventures Continue と全部英語だが、パリでは後ろ半分がフランス語になっている。","gram":"aventure（冒険）は母音で始まるので、la が l’ に短くなる：la aventure → l’aventure。英語の the は短くならない。continue は、動詞 continuer（続く）の「〜は続く」の形。英語は the adventures（複数）だが、フランス語は l’aventure（単数）なのもちがい。つづりも、英語の adventure とフランス語の aventure は d があるかないかだけ。","insong":"宇宙船の形の部屋に乗りこむ、体がゆれる「シミュレーター」の乗りもの。3Dのめがねをかけて、ロボットのC-3POとR2-D2が案内する宇宙の旅に出る。行き先の星は、乗るたびに組み合わせが変わる。","story":"1992年の開園の日から「スター・ツアーズ」があり、2017年3月26日に、今の新しい形に生まれ変わった。2024年には、行き先の星がさらに増えた。","tokyo":"東京ディズニーランドの「スター・ツアーズ：ザ・アドベンチャーズ・コンティニュー」（2013年から）と同じ乗りもの。東京は名前が全部英語、パリは後ろ半分がフランス語。"},{"id":"tower","era":"b1","year":2007,"when":"2007年12月","icon":"hotel","lang":"en","title":"The Twilight Zone Tower of Terror","kana":"ザ・トワイライト・ゾーン・タワー・オブ・テラー","ja":"トワイライトゾーン・タワー・オブ・テラー","lit":"「トワイライト・ゾーンの、恐怖の塔」","nuance":"『トワイライト・ゾーン』は、1959年からアメリカで放送された、ふしぎでこわい話のテレビ番組。twilight は日がしずんだあとの「うす明かり」で、zone は「地帯・ゾーン」。「ふつうの世界とふしぎな世界のあいだ」という意味をこめた名前。terror は「強い恐怖」。","gram":"Tower of Terror は T の音が2回くり返されて、言いやすく覚えやすい。同じ音で始まる言葉を並べるのを「頭韻（とういん）」という：Flight Force、Mickey Mouse、Coca-Cola も同じ。","insong":"古いハリウッドのホテルのエレベーターに乗ると、とつぜん落ちたり、上がったりをくり返す。パリでは、乗る前の案内のビデオも、エレベーターの中の声も、ふつうはフランス語。たのめば英語にしてもらえる。","story":"2007年にできた。1939年のハロウィンの夜、ホテルに雷が落ちて、エレベーターに乗っていた人が消えてしまった……というお話。パリの建物は、フランスの建物のきまりに合わせて、鉄ではなくコンクリートで作られた。","tokyo":"東京ディズニーシーの「タワー・オブ・テラー」も同じ落ちるエレベーターの乗りものだが、お話がちがう。東京は、ホテル・ハイタワーの持ち主ハリソン・ハイタワー三世と、呪いの像のお話。"},{"id":"ratatouille","era":"b2","year":2014,"when":"2014年7月","icon":"cheese-wedge","lang":"fr","wiki":["en:Remy's Ratatouille Adventure"],"title":"Ratatouille : L'Aventure Totalement Toquée de Rémy","kana":"ラタトゥイユ・ラヴァンテュール・トタルマン・トケ・ドゥ・レミ","ja":"ラタトゥイユ：レミーのとってもおかしな冒険","parts":[["Ratatouille","ラタトゥイユ（料理・映画の名前）"],["L'","その（la が短くなった形）"],["Aventure","冒険"],["Totalement","すっかり・完全に"],["Toquée","いかれた・夢中な"],["de","〜の"],["Rémy","レミー（名前）"]],"lit":"「ラタトゥイユ：レミーの、すっかりいかれた冒険」","nuance":"ratatouille（ラタトゥイユ）は、南フランスの野菜のにこみ料理。料理が大好きなネズミのレミーが、パリのレストランで料理をする映画（2007年）の題名にもなった。toqué（トケ）は「ちょっといかれた・夢中な」という、くだけた言葉。料理人の白い帽子 toque（トック）と音がにているのも、料理の映画らしい。","gram":"totalement は、形容詞 total（完全な）に -ment がついた副詞で「完全に」。英語の -ly と同じ：totally。toqué に e がついて toquée になっているのは、説明している aventure（冒険）が女性の名詞だから。フランス語では、形容詞も、名詞の男女・数に合わせて形が変わる：un garçon toqué（いかれた男の子）、une aventure toquée（いかれた冒険）。","insong":"ネズミの大きさになって、ネズミの形の乗りものに乗り、レストランの台所の中をにげまわる。レールのない乗りもので、ひとりでに動いて向きを変える。せりふは、フランス語と英語がまざっている。","story":"2014年にできた。まわりは、パリの町かどを再現した広場。乗りものを出ると、レミーのレストラン「ビストロ・シェ・レミー」の前に出る。アメリカのフロリダのエプコットにも、2021年に同じ乗りものができた。","tokyo":"東京にはない乗りもの。映画の日本の題名は『レミーのおいしいレストラン』。"},{"id":"avengers","era":"b3","year":2022,"when":"2022年7月","icon":"shield","lang":"en","title":"Avengers Assemble: Flight Force","kana":"アヴェンジャーズ・アセンブル・フライト・フォース","ja":"アベンジャーズ・アッセンブル：フライト・フォース","lit":"「アベンジャーズ、集まれ：飛行部隊」","nuance":"Avengers（アベンジャーズ）は、マーベルのヒーローたちのチームの名前。Avengers, assemble!（アベンジャーズ、集まれ！）は、まんがや映画で、ヒーローたちが集まって戦いを始めるときの、おなじみのかけ声。force は「力」のほかに「部隊（チーム）」の意味もある：air force（空軍）。","gram":"assemble は「集まる・組み立てる」で、名詞は assembly（集会・組み立て）。Flight Force も F の音のくり返し（頭韻）で、覚えやすい名前。","insong":"建物の中のジェットコースター。発車してから3秒たらずで時速90キロくらいまで加速し、さかさまになる場所が3つある。宇宙で、アイアンマンとキャプテン・マーベルといっしょに戦う、というお話。","story":"2002年から「ロックンローラー・コースター」だった乗りものを作りかえて、2022年7月20日、アベンジャーズ・キャンパスといっしょにできた。アイアンマンはフランス語、キャプテン・マーベルは英語で話す。","tokyo":"東京にはない乗りもの。"},{"id":"raiponce","era":"b4","year":2026,"when":"2026年3月","icon":"canoe","lang":"fr","title":"Raiponce Tangled Spin","kana":"レポンス・タングルド・スピン","ja":"ラプンツェル・タングルド・スピン","parts":[["Raiponce","ラプンツェル（フランス語の名前）"],["Tangled","もつれた（映画の英語の題名）"],["Spin","くるくる回ること"]],"lit":"「ラプンツェル（もつれた）くるくる回り」","nuance":"Raiponce（レポンス）は、ラプンツェルのフランス語の名前。前はフランス語、後ろは英語の、2つの言葉をまぜた名前。Tangled は映画『塔の上のラプンツェル』（2010年）の英語の題名で、「（長い髪が）もつれた」という意味。spin は「くるくる回る（こと）」。","gram":"tangled は、動詞 tangle（もつれさせる）の過去分詞で、「もつれた」という形容詞のように使う：tangled hair（もつれた髪）。ラプンツェル（Rapunzel）は、もとはドイツ語で、野菜として食べる草の名前。グリム童話で、お母さんが魔女の畑のこの草を食べたがったことから、生まれた娘の名前になった。この草のことを、フランス語では raiponce という。","insong":"ランタンでかざられたボートの形の乗りものに乗って、くるくる回る。コーヒーカップのような乗りもので、天井には、映画の夜空に上がるランタンのような明かりが光る。","story":"2026年3月29日、パークの名前が「ディズニー・アドベンチャー・ワールド」に変わった日に、新しい通り「アドベンチャー・ウェイ」にできた。英語でラプンツェルの声を演じたマンディ・ムーアが、新しい案内の声を録音した。","tokyo":"東京ディズニーシーの「ファンタジースプリングス」（2024年）には、同じ映画の別の乗りもの「ラプンツェルのランタンフェスティバル」がある。"},{"id":"frozen","era":"b5","year":2026,"when":"2026年3月","icon":"snowflake","lang":"en","title":"Frozen Ever After","kana":"フロウズン・エヴァー・アフター","ja":"フローズン・エバー・アフター","lit":"「（アナと雪の女王）その後もずっと」","nuance":"Frozen は「こおった」で、映画『アナと雪の女王』（2013年）の英語の題名。ever after は、おとぎ話の最後の決まり文句 and they lived happily ever after（そして、いつまでも幸せに暮らしました）から。「アナと雪の女王の、その後もずっと続く幸せ」という意味をこめた、しゃれた名前。","gram":"おとぎ話は Once upon a time（むかしむかし）で始まり、happily ever after（いつまでも幸せに）で終わるのが決まり。フランス語のおとぎ話の最後の決まり文句は Ils vécurent heureux（彼らは幸せに暮らしました）。","insong":"ボートに乗って、アレンデール王国や、エルサの氷の城の中をめぐる。とちゅうで、ボートがうしろ向きにすべり落ちるところがある。","story":"2026年3月29日、新しいエリア「ワールド・オブ・フローズン」といっしょにできた。同じ乗りものは、アメリカのエプコット（2016年）と香港（2023年）にもある。映画のあと、エルサが「夏の雪の日」をお祝いの日に決めた、というお話。","tokyo":"東京ディズニーシーの「アナとエルサのフローズンジャーニー」（2024年から）も同じ映画のボートの乗りものだが、お話の進み方がちがう。東京は映画の物語を順にたどり、パリは映画のあとのお祝いの日のお話。"}];
+const ITEMS=[{"kind":"history","ml":"ひとことで","fl":"くわしく","id":"h-euro","icon":"party-popper","lang":"en","wiki":["en:Disneyland Paris"],"name":"Euro Disneyland","kana":"ユーロ・ディズニーランド","ja":"パリのディズニーができるまで","mean":"1992年4月12日、パリの東およそ30キロのマルヌ・ラ・ヴァレに「ユーロ・ディズニーランド」として開園した。アメリカの外にできたディズニーのリゾートとしては、東京（1983年）の次の2つ目。","fact":"ヨーロッパのどこに作るか、スペインなど1000か所以上の候補から選んだ結果、フランスに決まった。はじめはお客さんが少なくて苦しんだが、1994年10月に名前を「ディズニーランド・パリ」に変え、1995年にスペース・マウンテンができると、人気が出てきた。今では、ヨーロッパでいちばんお客さんの多いテーマパーク。"},{"kind":"history","ml":"ひとことで","fl":"くわしく","id":"h-isigny","icon":"scroll","lang":"fr","wiki":["en:Isigny-sur-Mer"],"name":"d'Isigny","kana":"ディジニー","ja":"ディズニーの名前はフランスから","mean":"ディズニーという名字は、フランスのノルマンディー地方の町「イジニー・シュル・メール」の名前から来ている、と言われている。d’Isigny は「イジニーの（出身の）」という意味。","fact":"1066年、ノルマンディーのウィリアム公がイングランドを征服したとき、イジニー出身の一家がいっしょにイングランドへわたり、そのまま住みついた。名字の d’Isigny は、英語の中で D’Isney、Disney と形を変えていった。イングランドには、この一家にちなむ「ノートン・ディズニー」という村もある。ウォルト・ディズニーは、その子孫だと言われている。"},{"kind":"history","ml":"ひとことで","fl":"くわしく","id":"h-langs","icon":"speech-balloon","lang":"fr","name":"Bienvenue","kana":"ビヤンヴニュ","ja":"パークは2つの言葉","mean":"Bienvenue は「ようこそ」。bien（よく）＋ venue（来た）で、英語の welcome（well＋come）と同じ組み立て。パークの案内や看板は、フランス語と英語の2つで書かれたり、話されたりすることが多い。","fact":"汽車の車内の案内は、フランス語と英語の両方。タワー・オブ・テラーはふだんフランス語だが、たのめば英語にしてもらえる。レミーの乗りものはせりふがフランス語と英語のまぜこぜで、アベンジャーズの乗りものでは、アイアンマンがフランス語、キャプテン・マーベルが英語で話す。アトラクションの名前も、フランス語と英語がまざっている。耳をすませば、2つの言葉の練習になる。"},{"kind":"history","ml":"ひとことで","fl":"くわしく","id":"h-daw","icon":"globe-with-meridians","lang":"en","wiki":["en:Disney Adventure World"],"name":"Disney Adventure World","kana":"ディズニー・アドベンチャー・ワールド","ja":"もう1つのパーク（2026年に新しい名前）","mean":"お城のパークのとなりにある、2つ目のパーク。2002年3月16日に「ウォルト・ディズニー・スタジオ」として開園し、2026年3月29日に今の名前に変わった。","fact":"はじめは、映画づくりの舞台うらを見せるパークだった。2018年に、20億ユーロをかけて大きく作りかえる計画が発表され、アベンジャーズ・キャンパス（2022年）、ワールド・オブ・フローズンとアドベンチャー・ウェイ（2026年）が次々にできた。2つのパークは歩いてすぐの場所にあり、チケットによっては1日で両方に入れる。"},{"kind":"winter","ml":"ひとことで","fl":"くわしく","id":"w-noel","icon":"christmas-tree","lang":"fr","name":"Joyeux Noël","kana":"ジョワイユ・ノエル","ja":"ディズニーのクリスマス（2026年）","mean":"Joyeux Noël は「メリー・クリスマス」。2026年のクリスマスシーズンは、11月7日から2027年1月6日まで。今年はじめて、2つのパークの両方でクリスマスのお祝いがある。","fact":"お城のパークの入口の広場には、大きなクリスマスツリーが立つ。メインストリートUSAの店の中にはサンタクロースの新しい家ができて、サンタに会える。お城のそばでは、ミニーとサンタの奥さん（ミセス・クロース）の新しいクリスマスのミュージカルが始まった。パークの中には、クリスマスの食べものを売る小屋（シャレー）も出る。ショーの時間は日によって変わるので、パークのアプリで確かめよう。"},{"kind":"winter","ml":"ひとことで","fl":"くわしく","id":"w-parade","icon":"sparkles","lang":"en","name":"Mickey's Dazzling Christmas Parade","kana":"ミッキーズ・ダズリング・クリスマス・パレード","ja":"クリスマスのパレード","mean":"クリスマスの時期だけのパレード。dazzling は「まぶしいほどキラキラした」。光るフロート（パレードの車）に、ディズニーのプリンセスたちやサンタクロースも乗ってくる。","fact":"日がくれると、メインストリートUSAがパレードの光でいっぱいになる。パレードの最後には、合唱と光の映像のある「クリスマスツリーの点灯式」が行われる。2021年から続いている、クリスマスの時期のパレード。"},{"kind":"winter","ml":"ひとことで","fl":"くわしく","id":"w-frozen","icon":"snowman","lang":"en","name":"Arendelle","kana":"アレンデル","ja":"アレンデールのはじめてのクリスマス","mean":"2026年にできたワールド・オブ・フローズンでは、今年がはじめてのクリスマス。アレンデールの町に、クリスマスのかざりと大きなツリーが立つ。","fact":"アナとエルサは、新しい冬の衣装でアレンデールの湾に姿を見せる。オラフがクリスマスの聖歌隊といっしょに歌う、短いミュージカルの時間もある。ふだんの湾のショー「ア・セレブレーション・イン・アレンデール」は、冬の間はお休み。"},{"kind":"winter","ml":"ひとことで","fl":"くわしく","id":"w-nye","icon":"fireworks","lang":"fr","name":"Bonne année !","kana":"ボナネ","ja":"大みそかのパーク","mean":"Bonne année は「新年おめでとう（よい年を）」。12月31日は、2つのパークが、それぞれ大みそかのパーティーを開く。","fact":"お城のパークでは、DJのパーティーにディズニーの仲間たちも加わり、夜中の0時に、お城の上に特別な花火が上がる。アドベンチャー・ワールドでは、ワールド・オブ・フローズンの上で、ドローンと花火のショーがある（ドローンは天気がよいとき）。とても混むので、行くなら、チケットや帰りの電車の時間を前もって確かめておこう。"},{"kind":"access","ml":"ひとことで","fl":"くわしく","id":"a-rer","icon":"train","lang":"fr","wiki":["en:Marne-la-Vallée–Chessy station"],"name":"Marne-la-Vallée – Chessy","kana":"マルヌ・ラ・ヴァレ・シェシー","ja":"パリからの電車","mean":"パリの中心から、RER（エール・ウー・エール）のA線に乗って、終点の「マルヌ・ラ・ヴァレ＝シェシー」駅へ。40〜50分ほど。駅を出るとすぐ、2つのパークの入口がある。","fact":"RER は、パリと郊外を結ぶ急行の電車。A線はとちゅうで行き先が分かれるので、乗る前に、駅の電光板で行き先が Marne-la-Vallée（マルヌ・ラ・ヴァレ）の電車か確かめよう。2025年から、パリの地下鉄と同じきっぷ（メトロ・トラン・RER のきっぷ）1枚で行けるようになった。同じ駅には、フランスの各地へ行く高速鉄道 TGV も止まる。"},{"kind":"access","ml":"ひとことで","fl":"くわしく","id":"a-ticket","icon":"ticket","lang":"fr","name":"Billet","kana":"ビエ","ja":"チケットとアプリ","mean":"billet は「きっぷ・チケット」。パークのチケットは、行く日を決めて前もって買っておくと安心。スマホに入れたチケットのコードを、入口でかざして入る。","fact":"公式アプリ（Disneyland Paris）では、アトラクションの待ち時間、ショーやパレードの時間、休止中のアトラクションが見られる。待ち時間を短くできる、有料の「プレミア・アクセス」もある。休止の予定は急に変わることもあるので、行く前の日と当日にアプリで確かめよう。"},{"kind":"access","ml":"ひとことで","fl":"くわしく","id":"a-security","icon":"backpack","lang":"fr","name":"Contrôle de sécurité","kana":"コントロール・ドゥ・セキュリテ","ja":"荷物検査と持ちもの","mean":"contrôle de sécurité は「安全のための検査」。パークに入る前に、空港のような荷物検査がある。","fact":"かばんを開けて見せるように言われることもある。自撮り棒、ガラスのびん、外から持ってきたお酒、ナイフなどは、持ちこめないと案内されている。大きな荷物は、入口のコインロッカーにあずける。冬のパリは寒く、待ち列が外のことも多いので、手ぶくろやぼうしなど、あたたかい服で行こう。"},{"kind":"access","ml":"ひとことで","fl":"くわしく","id":"a-signs","icon":"placard","lang":"fr","name":"Sortie","kana":"ソルティ","ja":"パークで見かけるフランス語","mean":"Sortie は「出口」。パークの看板によく出てくるフランス語を知っておくと、迷わずに歩ける。","fact":"Entrée（アントレ）＝入口、Sortie（ソルティ）＝出口、Toilettes（トワレット）＝トイレ、File d’attente（フィル・ダタント）＝待ち列、Temps d’attente（タン・ダタント）＝待ち時間、Fermé（フェルメ）＝閉まっている、Ouvert（ウヴェール）＝開いている。看板は英語といっしょに書かれていることが多いので、2つをくらべて読むと覚えやすい。"},{"kind":"show","ml":"ひとことで","fl":"くわしく","id":"s-tales","icon":"magic-wand","lang":"en","name":"Disney Tales of Magic","kana":"ディズニー・テイルズ・オブ・マジック","ja":"お城の夜のショー","mean":"tale は「お話・物語」。夜、お城に映像を映して、ディズニーの物語を見せるショー。2025年から始まった。","fact":"映像はお城だけでなく、メインストリートUSAの建物にも広がる。パークがしまる少し前に行われることが多い。よく見える場所で見たいなら、早めに場所を取ろう。時間は日によって変わるので、アプリで確かめよう。"},{"kind":"show","ml":"ひとことで","fl":"くわしく","id":"s-cascade","icon":"fountain","lang":"en","name":"Disney Cascade of Lights","kana":"ディズニー・カスケード・オブ・ライツ","ja":"湖の夜のショー","mean":"cascade は「次々に流れ落ちる小さな滝」。アドベンチャー・ワールドの湖「アドベンチャー・ベイ」で行われる、水と光の夜のショー。2026年3月29日に始まった。","fact":"湖にうかべた船から、噴水や、水のスクリーンに映す映像、花火が出る。空を飛ぶドローンに加えて、世界ではじめての「水の上を走るドローン」も使われている。湖のまわりのどこからでも見られるように作られている。"},{"kind":"show","ml":"ひとことで","fl":"くわしく","id":"s-remy","icon":"fork-and-knife-with-plate","lang":"fr","name":"Bistrot Chez Rémy","kana":"ビストロ・シェ・レミ","ja":"ネズミの大きさで食べるレストラン","mean":"bistrot は気軽なレストラン、chez は「〜の家で・〜の店で」。「レミーの店のビストロ」という名前。レミーの乗りもののすぐ前にある。","fact":"店の中のお皿やびん、フォークがとても大きく作られていて、自分がネズミの大きさになったように感じる。映画と同じラタトゥイユも食べられる。フランスの有名なシェフ、ポール・ボキューズと協力して、2014年に開いた。人気があって予約が早くうまるので、行くならできるだけ早く予約しよう。"}];
+const ERAS=[{"id":"a1","years":"ディズニーランド・パーク","ja":"メインストリートUSA","icon":"station","color":"#B4472C","short":"パークの入口。100年ほど前のアメリカの町","desc":"パークに入ってすぐの通りで、100年ほど前のアメリカの小さな町をまねて作られている。正面のつきあたりにお城が見える。通りの両側のうらには、屋根のある通路「リバティ・アーケード」と「ディスカバリー・アーケード」があり、雨の日でもぬれずに歩ける。雨の多いパリならではのくふう。入口の上には汽車の駅があり、クリスマスの時期は、入口の広場に大きなツリーが立つ。"},{"id":"a2","years":"ディズニーランド・パーク","ja":"フロンティアランド","icon":"cactus","color":"#A35A12","short":"アメリカ西部の町「サンダー・メサ」","desc":"frontier は「開拓地（人が新しく切り開いていく土地）のさかい目」。1800年代のアメリカ西部で、金の鉱山で栄えた町「サンダー・メサ」がテーマ。大きな川の中の島にビッグサンダー・マウンテン、丘の上にファントム・マナーが立つ。この2つは、町をつくった金持ちのラヴェンズウッドの一家の物語でつながっている。"},{"id":"a3","years":"ディズニーランド・パーク","ja":"アドベンチャーランド","icon":"palm-tree","color":"#2E7D4F","short":"ジャングルと海賊の島","desc":"カリブ海、中東、アフリカ、インドなど、遠い国のぼうけんの世界。木がしげったジャングルの中に、ほら穴やつり橋のある島「アドベンチャー・アイル」や、古い神殿がある。中東の市場をイメージした「アドベンチャーランド・バザール」では、おみやげも買える。"},{"id":"a4","years":"ディズニーランド・パーク","ja":"ファンタジーランド","icon":"crown","color":"#C2407E","short":"お城と、ヨーロッパのおとぎ話","desc":"お城のうしろに広がる、おとぎ話の国。物語の多くはヨーロッパで生まれたので、町なみもヨーロッパの村のよう。アトラクションの名前にフランス語がいちばん多いのも、このエリア。ピーター・パンやアリスのあたりは、イギリス風の町なみになっている。"},{"id":"a5","years":"ディズニーランド・パーク","ja":"ディスカバリーランド","icon":"telescope","color":"#86650F","short":"昔の人が夢見た未来","desc":"ほかのディズニーのパークの「トゥモローランド（明日の国）」にあたるエリア。パリでは、ジュール・ヴェルヌやH・G・ウェルズ、レオナルド・ダ・ヴィンチなど、ヨーロッパの昔の人たちが夢見た未来がテーマ。だから、金色や銅色の、レトロな未来の町なみになっている。discovery は「発見」。"},{"id":"b1","years":"アドベンチャー・ワールド","ja":"ワールド・プレミア・プラザ","icon":"clapper-board","color":"#7A3FB0","short":"パークの入口。ハリウッドの映画の世界","desc":"world premiere は、映画の「世界ではじめての公開（ワールド・プレミア）」。アドベンチャー・ワールドの入口のエリアで、ハリウッドの通りをまねた「ハリウッド・ブールバード」や、ショーの劇場がある。いちばん目立つのは、高い塔のタワー・オブ・テラー。このパークは2002年3月16日に「ウォルト・ディズニー・スタジオ」として開園し、はじめは映画づくりの舞台うらがテーマだった。"},{"id":"b2","years":"アドベンチャー・ワールド","ja":"ワールド・オブ・ピクサー","icon":"teddy-bear","color":"#2368B8","short":"ピクサー映画の世界","desc":"ピクサーは『トイ・ストーリー』などを作ったアニメーションの会社。worlds（world の複数）とあるように、いくつもの映画の世界が集まっている：パリの町かどの『レミーのおいしいレストラン』、おもちゃの大きさになる『トイ・ストーリー』、『カーズ』、『ファインディング・ニモ』。2021年に今の名前になった。ニモの乗りもの「クラッシュ・コースター」は、2027年夏まで改装で休む予定。"},{"id":"b3","years":"アドベンチャー・ワールド","ja":"アベンジャーズ・キャンパス","icon":"high-voltage","color":"#B3261E","short":"マーベルのヒーローの基地","desc":"2022年7月20日にできた、マーベルのヒーローたちのエリア。campus は大学などの「しき地」のことで、ヒーローたちが集まって訓練する場所、という設定。スパイダーマンといっしょにクモの糸を打つ乗りもの「スパイダーマン W.E.B. アドベンチャー」もある。"},{"id":"b4","years":"アドベンチャー・ワールド","ja":"アドベンチャー・ウェイ","icon":"world-map","color":"#16807A","short":"湖へ続く新しい通り（2026年）","desc":"2026年3月29日、パークの名前が「ディズニー・アドベンチャー・ワールド」に変わった日にできた、新しい通り。way は「道」。庭のある通りをぬけると、大きな湖「アドベンチャー・ベイ」に出る。夜は湖で、水と光とドローンのショーがある（「ショー・パレード・食べもの」の「湖の夜のショー」）。"},{"id":"b5","years":"アドベンチャー・ワールド","ja":"ワールド・オブ・フローズン","icon":"snow-capped-mountain","color":"#3B6FA8","short":"アレンデール王国（2026年）","desc":"映画『アナと雪の女王』のアレンデール王国を、本物の大きさで作ったエリア。2026年3月29日にできた。高さ36メートルの山や、フィヨルド（深い入り江）のような湾、お城があり、お城の中ではアナとエルサに会える。今年は、ここではじめてのクリスマス。"}];
+const READ={"photoKey":"disney-read:photos","search":"Disneyland Paris","hello":"Bonjour !","helloLang":"fr","lang":"fr","video":false,"intro":"パリのディズニーには、フランス語の名前と英語の名前のアトラクションがまざっているんだ。名前の言葉のしくみと、アトラクションの物語を読んで、パークで看板を読んでみよう！","langs":["fr","en"],"partsLangs":["fr"],"words":{"main":"名前で読むフランス語・英語","count":"{n}のアトラクション・エリアごと","note":"エリアの名前をタップすると、そのエリアの説明が読めます。休止やショーの時間は変わることがあるので、行く前に公式アプリで確かめてください。","year":"年オープン","back":"アトラクションの一覧","parts":"名前を区切ると","h3":"どんな乗りもの","h4":"できた話","tokyo":"東京とくらべると","listen":"","nav":"ほかのアトラクション","prev":"前へ","next":"次へ","eraList":"このエリアのアトラクション"},"kinds":[{"k":"history","title":"パークの歴史・まめ知識","sub":"","label":"パークの歴史・まめ知識"},{"k":"winter","title":"冬・クリスマスの楽しみ","sub":"2026年のシーズン","label":"冬・クリスマス"},{"k":"access","title":"行き方・パークのきまり","sub":"行く前に読んでおこう","label":"行き方・きまり"},{"k":"show","title":"ショー・パレード・食べもの","sub":"","label":"ショー・食べもの"}]};
+const MASCOT={"body":"<path fill=\"#9B6BF2\" d=\"M12.783 6.96h5.14c.3 0 .54.24.54.54v.6a2.32 2.32 0 0 1-2.306 2.32h1.626c.38 0 .69.31.69.69v1.7c0 1.76-1.067 3.19-3.19 3.19h-2.5zm16.19 11.03c-.64-.63-1.51-.99-2.41-.99h-1.25c-.18 0-.32-.15-.32-.32v-.95c0-.4-.33-.73-.73-.73h-2.71c-.98 0-1.89.48-2.45 1.28L16.493 20h7.49l-.01 7h4.71c.72 0 1.31-.58 1.31-1.31v-5.26c0-.92-.37-1.79-1.02-2.44\"/><path fill=\"#fcd53f\" d=\"M3.993 7.64c0 .28.22.5.5.5s.5-.22.5-.5V6.262c0-.498 0-.809.507-.809h1.688c.64 0 1.093-.462 1.343-1.052l.43-1.01c.1-.23.452-.297.692-.297h1.98c.46 0 .586-.22.586-.5s-.149-.477-.586-.477h-1.98c-.64 0-1.31.246-1.56.836l-.43 1.02c-.09.23-.236.48-.476.48h-1.57c-.844 0-1.624.297-1.624 1.847zm10.368-4.628h2.455c.11 0 .213.088.173.188l-.999 1.4a.1.1 0 0 1-.081.042h-1.517c-.669 0-.836.86-.852 1.379c-.022.67-1.635.79-1.635 0c0-1.485.755-3.008 2.455-3.008\"/><path fill=\"#FF7DB8\" d=\"M15.188 14.578c-.22 1.235-1.228 2.801-2.278 3.791c-1.21 1.142-3.02 1.543-3.8 2.834c-1.007 1.665.38 3.861 2.423 3.547c3.03-.797 3.748-5.5 6.94-7.125c2.41-1.227 4.848-1.57 7.62 1.063c1.415 1.342 1.9 3.283 1.9 5.172c0 2.86-1.65 6.14-5.41 6.14h-2.94c-.44 0-.69-.306-.69-.656c.125-2.424 2.89-1.695 3.531-2.235s.51-1.558.51-2.52V22.5l-.494-1H21l-4.213 5.07l-4.564 2.833L8.5 28.5c-.27-.12-1.007.59-1.267.44l-.5.77c-.12.18-.32.29-.54.29h-2.66c-.43 0-.68-.47-.44-.82l1.548-2.313L4 22.5l.5-3.5l5.5-4l.877-2H6.553c-.84 0-1.71-.956-1.71-1.605c0-.149.156-.446.344-.446h4.258c.16 0 .242-.194.13-.308l-.27-.274c-.22-.22-.54-.312-.797-.312h-3.59c-.652 0-1.012-.475-1.012-.995V6.99c0-.43.281-.763.797-.842c.69-.104 1.195.134 1.688.555c.19.17.462.287.722.287h1.08c.659 0 .412-.6 1.018-1.053s1.25-.39 3.055-.39h4.57c.258 0 .445 0 .445.24l-.114.554c-.16.62-.884 1.089-1.304 1.089s-.832-.078-.902.203c0 0 .375.328.375.967c-.005 1.952.07 4.744-.149 5.978\"/><path fill=\"#C2306F\" d=\"M4.672 7.676a.41.41 0 1 1 .82 0v.867a.41.41 0 0 1-.82 0z\"/><path fill=\"#fcd53f\" d=\"M4.64 26.86h-.005c-.903-1.156-1.428-2.835-1.447-4.227c-.01-.72.036-1.566.226-2.266c.602-2.43 2.334-3.99 4.469-5.039c.937-.46 1.994-1.278 1.994-2.328h1.277c.371 0 .479.047.479.471c0 .425-.623 1.824-1.415 2.408c-.255.187-.622.39-1.046.623c-1.454.802-3.567 1.966-4.014 4.132c-.512 2.474.133 4.304.445 4.882zm17.203-6.32c.64.03 1.13.56 1.16 1.2v1.44c-.01-.16-.04-.31-.1-.45c-.13-.28-.38-.51-.66-.62a1.4 1.4 0 0 0-.41-.07h-.04c-.08 0-.15.01-.23.03s-.15.05-.22.08a1.1 1.1 0 0 0-.38.28a.1.1 0 0 0-.03.03c-.01.02-.03.04-.04.05l-.66.87l-1.75 2.32l-.66.87l-.11.15l-.16.2q-.66.81-1.5 1.44a8.35 8.35 0 0 1-4.86 1.64h-.09c-.33 0-.66-.02-1.01-.07q-.165-.022-.338-.055l-.192-.035c-.08-.02-.17-.04-.26-.06a3 3 0 0 1-.26-.07a7.3 7.3 0 0 1-1.82-.77l.82-1.26c.19.11.38.21.58.3c.29.13.55.22.81.29h.02c.07.02.12.03.17.04h.02l.05.01q.076.023.145.035l.025.005l.05.01c.13.03.26.05.36.06h.04c.24.03.5.05.78.05h.07c.31 0 .59-.02.85-.06a6.8 6.8 0 0 0 3.12-1.28c.45-.34.86-.74 1.22-1.18l.15-.18l.1-.13l.66-.87l1.75-2.32l.66-.87l.04-.05l.02-.02c.02-.03.05-.06.07-.08l.04-.05c.25-.27.54-.48.86-.62c.15-.07.31-.12.47-.16h.02c.16-.04.33-.06.51-.07z\"/>","acc":"","eyes":{"normal":"<ellipse cx=\"10.55\" cy=\"8.55\" rx=\".82\" ry=\"1.02\" fill=\"#2A1020\"/><circle cx=\"10.8\" cy=\"8.2\" r=\".3\" fill=\"#fff\"/>","happy":"<path d=\"M9.75 8.95q.8-1.2 1.6 0\" fill=\"none\" stroke=\"#2A1020\" stroke-width=\".55\" stroke-linecap=\"round\"/>","sad":"<ellipse cx=\"10.55\" cy=\"8.8\" rx=\".7\" ry=\".85\" fill=\"#2A1020\"/><path d=\"M9.6 7.35l1.5.5\" stroke=\"#7A1E48\" stroke-width=\".4\" stroke-linecap=\"round\"/><path d=\"M10.2 10.2c.3.45.45.75.45 1a.45.45 0 0 1-.9 0c0-.25.15-.55.45-1\" fill=\"#4fb3ff\"/>"},"head":"2 1.5 16 16"};
+const LANG={"id":"dl","label":"ディズニー","title":"ディズニーの名前でフランス語・英語","name":"Flamme","nameJa":"フラム","lang":"fr","credit":"イラスト：Fluent Emoji（Microsoft・MIT License）。案内役のフラムは、その中のドラゴンを、ピンクとむらさきにぬり直したものです。ディズニーのキャラクターの絵や、映画の歌の歌詞はのせていません（名前と、日本語での説明だけ。例文はこのアプリで作った文です）。この読みものは旅のために作ったもので、ディズニーの公式のものではありません。写真：ウィキペディア、ウィキメディア コモンズ。内容は2026年11月に調べたものです。"};
+const COURSES=[{"id":"fr","label":"フランス語","sub":"ココといっしょに 326語","head":"<svg viewBox=\"2 0.4 13 13\"><g fill=\"none\"><path fill=\"#ff6723\" d=\"M14.85 28.5h-.92l1.11-4.25h-1.5l-1.11 4.25h-1.2c-.66 0-1.19.53-1.19 1.19c0 .17.14.31.31.31h5.38c.17 0 .31-.14.31-.31c0-.66-.54-1.19-1.19-1.19\"/><path fill=\"#ff822d\" d=\"m5.03 10.25l-1.81-.77a.368.368 0 0 1-.09-.62l2.36-1.98L6 9zm12.9 18.25h.92c.65 0 1.19.53 1.19 1.19c0 .17-.14.31-.31.31h-5.38c-.17 0-.31-.14-.31-.31c0-.66.53-1.19 1.19-1.19h1.2l1.11-4.25h1.5z\"/><path fill=\"#6d4534\" d=\"M5 15v-3l4.36-2.24L13.957 12l.16.31A3.13 3.13 0 0 0 16.895 14c.61 0 1.105-.49 1.105-1.1l9.45 4.1a.81.81 0 0 0-.78.62C25.502 22.43 21.164 26 15.996 26C9.918 26 5 21.08 5 15\"/><path fill=\"#44911b\" d=\"M18 10.74V13a4 4 0 0 0 4 4h6.53c.2 0 .39-.13.44-.33s-.04-.39-.2-.49l-1.84-1.06a.505.505 0 0 1-.21-.66c.13-.26.45-.36.7-.21l1.56.9c.44.25.91.06 1-.44a.67.67 0 0 0-.32-.7l-2.72-1.57a.505.505 0 0 1-.21-.66c.13-.26.45-.36.7-.21l1.56.9c.44.25.91.06 1-.44a.67.67 0 0 0-.32-.7l-2.72-1.57a.505.505 0 0 1-.21-.66c.13-.26.45-.36.7-.21l1.85 1.07c.28.16.62-.09.54-.41C29.16 6.93 26.8 5 23.992 5A6.004 6.004 0 0 0 18 10.74\"/><path fill=\"#ffb02e\" d=\"m13.96 12l-2.069-4l-.391-2.5c-.5-.96-2.34-2-3.5-2c-2.5 0-3 1.84-3 3.5v5z\"/><path fill=\"#f8312f\" d=\"M13.03 4.01c-.49-.49-1.18-.67-1.82-.54c-.15.03-.29-.05-.35-.2A2.01 2.01 0 0 0 9 2c-.7 0-1.31.36-1.67.9c-.09.14-.26.2-.42.16Q6.685 3 6.46 3C5.64 3.02 5 3.72 5 4.54V7a2.996 2.996 0 0 1 5.66-1.38l1.227 2.373L13.04 6.84c.78-.78.78-2.04-.01-2.83\"/><path fill=\"#f8312f\" d=\"M7.25 10.25A2.25 2.25 0 1 0 5 8v1.26c0 .45-.26.87-.66 1.07l-.41.2c-.57.29-.93.87-.93 1.51v.93c0 .54.41 1 .95 1.03c.57.03 1.05-.43 1.05-1v-1.84c0-.5.41-.91.91-.91z\"/><path fill=\"#a56953\" d=\"M8.11 16c-.55 0-.96.51-.84 1.05c.93 3.98 4.51 6.95 8.77 6.95s7.83-2.97 8.76-6.95a.857.857 0 0 0-.84-1.05z\"/></g><g class=\"beret\" transform=\"rotate(-16 8.4 3.3)\"><ellipse cx=\"8.4\" cy=\"3.3\" rx=\"4.2\" ry=\"1.7\" fill=\"#262a4f\"/><path d=\"M5.2 2.9c.9-.9 2.4-1.3 4-1.2c1.1.1 2 .4 2.6.8c-1.6-.4-4.4-.3-6.6.4\" fill=\"#40467f\"/><path d=\"M8.2 1.8l.3-1.1h.7l-.2 1.1z\" fill=\"#262a4f\"/></g><circle cx=\"6.7\" cy=\"7.7\" r=\".72\" fill=\"#212121\"/><circle cx=\"6.95\" cy=\"7.45\" r=\".22\" fill=\"#fff\"/></svg>"},{"id":"uk","label":"イギリス英語","sub":"ロビンといっしょに 300語","head":"<svg viewBox=\"2 1.6 15 15\"><path fill=\"#8a5a3c\" d=\"M17.568 6.22c-.13-.42-.3-.82-.52-1.19h.62c1.29 0 2.33-1.04 2.33-2.33c0-.38-.32-.7-.7-.7h-7.46c-3.18 0-5.78 2.48-5.99 5.61l-1.29 11.18c-.38 3.31 2.2 6.21 5.53 6.21h13.75l-.003-.01h5.283c.4 0 .72-.32.72-.72v-9.15c0-.52-.55-.87-1.03-.65l-7.342 3.42L19.168 11h-.004z\"/><path fill=\"#6f4630\" d=\"M19.17 11l2.3 6.89l7.34-3.42c.48-.22 1.03.13 1.03.65v2.1l-8.6 4.1c-1.6-2.9-2.3-6.2-2.07-10.32z\"/><path fill=\"#f6eadb\" d=\"M4.95 20.2c1.2 2.1 3.6 3.1 6.2 2.9c1.7-.1 3.1-.9 4.1-2.1c.5 1.6.4 3.1-.4 4.2H10.09c-2.6 0-4.6-2-5.14-5z\"/><path fill=\"#ee6a2c\" d=\"M5.85 7.61c.7-1.75 2.5-2.85 4.55-2.85c2.6 0 4.25 2.15 4.3 4.95c.05 3.6-1.15 7.1-3.75 9.25c-1.95 1.6-4.75 1.6-6.39-.25z\"/><path fill=\"#4a3b33\" d=\"m6.388 7.22l-3.07 1.61c-.36.19-.43.68-.13.97l2.61 2.47z\"/><path fill=\"#9a6a4f\" d=\"M18.558 28.5h-1.78l1.2-6h-1.5l-1.2 6h-3.5l1.2-6h-1.5l-1.2 6h-1.8c-.73 0-1.33.52-1.47 1.21c-.04.15.09.29.24.29h12.53c.16 0 .28-.14.25-.29a1.51 1.51 0 0 0-1.47-1.21\"/><circle cx=\"10.1\" cy=\"9.1\" r=\".95\" fill=\"#212121\"/><circle cx=\"10.42\" cy=\"8.78\" r=\".3\" fill=\"#fff\"/></svg>"},{"id":"bt","label":"ビートルズ","sub":"ビートといっしょに 曲名で読む英語","head":"<svg viewBox=\"4 2.5 24 22\"><path fill=\"#14a085\" d=\"m18.722 3.76l-1.35 2.26c1.54.56 2.64 2.03 2.64 3.76v.26h-7.99v-.27c0-1.71 1.08-3.17 2.6-3.74l-1.32-2.28a.493.493 0 0 1 .18-.68c.24-.14.54-.06.68.18l1.47 2.55l.026-.003c.12-.009.233-.018.354-.018c.11 0 .22 0 .33.01l1.52-2.55c.15-.23.45-.31.69-.17c.23.15.31.45.17.69m-8.3 10.711a.744.744 0 0 0 .48-1.32L8.292 11c-.49-.4-.77-.99-.77-1.62v-2.2c0-.49-.19-.96-.54-1.31l-.67-.67a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06l.68.68c.07.07.1.15.1.25v2.2c0 1.08.48 2.09 1.31 2.77l2.61 2.14c.13.11.3.17.47.17m11.2 0a.744.744 0 0 1-.48-1.32l2.61-2.14c.48-.4.76-.99.76-1.61V7.2c0-.49.19-.96.54-1.31l.68-.68c.29-.29.77-.29 1.06 0s.29.77 0 1.06l-.68.68c-.07.07-.1.15-.1.25v2.2c0 1.08-.48 2.09-1.31 2.77l-2.61 2.14c-.14.1-.31.16-.47.16m-16.84 15.5c-.41 0-.75-.34-.75-.75v-3.05c0-.81.31-1.57.88-2.14l2.33-2.33c.29-.29.77-.29 1.06 0s.29.77 0 1.06l-2.33 2.33c-.29.29-.45.67-.45 1.08v3.05c.01.42-.33.75-.74.75m23.22-.75c0 .41-.34.75-.75.75s-.75-.33-.74-.75v-3.05c0-.41-.16-.79-.45-1.08l-2.33-2.33a.754.754 0 0 1 0-1.06c.29-.29.77-.29 1.06 0l2.33 2.33c.57.57.88 1.33.88 2.14zm1.25-11.81c-.22 0-.44-.1-.59-.29l-.91-1.18c-.24-.31-.6-.48-.99-.48h-3.65c-.41 0-.75-.34-.75-.75s.34-.75.75-.75h3.65c.85 0 1.65.39 2.17 1.06l.91 1.18c.25.33.19.8-.13 1.05c-.14.11-.3.16-.46.16m-26.96-.16c.14.11.3.16.46.16c.22 0 .44-.1.59-.29l.91-1.18c.24-.3.6-.48.99-.48h3.65c.41 0 .75-.34.75-.75s-.34-.75-.75-.75h-3.65a2.7 2.7 0 0 0-2.17 1.06l-.91 1.18c-.26.33-.2.8.13 1.05\"/><path fill=\"#0e8a55\" d=\"M22.012 10.97L16 10l-5.978.97v1.53h3v2.59H14v13.86h4V15.09h2.052V12.5h1.96z\"/><path fill=\"#00d26a\" d=\"M10.022 11H22l.002-1c0-1.22-.99-2.21-2.21-2.21h-7.56c-1.22 0-2.21.99-2.21 2.21zm3.75.99h-3.11c-3.11 0-5.64 2.52-5.64 5.63v2.35c0 5.17 3.92 9.47 8.95 9.99a.933.933 0 0 0 1.04-.93v-15.8c.01-.68-.55-1.24-1.24-1.24m7.6 0h-3.11c-.69 0-1.25.56-1.24 1.24v15.8c0 .56.48.99 1.04.93c5.03-.52 8.95-4.82 8.95-9.99v-2.35c0-3.11-2.53-5.63-5.64-5.63\"/><circle cx=\"11.6\" cy=\"16.6\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"20.4\" cy=\"16.6\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"12\" cy=\"17\" r=\"1.45\" fill=\"#212121\"/><circle cx=\"20.8\" cy=\"17\" r=\"1.45\" fill=\"#212121\"/><circle cx=\"12.45\" cy=\"16.45\" r=\".5\" fill=\"#fff\"/><circle cx=\"21.25\" cy=\"16.45\" r=\".5\" fill=\"#fff\"/><path d=\"M8.6 11.2C8.4 4.4 23.6 4.4 23.4 11.2\" fill=\"none\" stroke=\"#2b2b3a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"6.9\" y=\"9.3\" width=\"3.1\" height=\"4.4\" rx=\"1.3\" fill=\"#f8312f\"/><rect x=\"22\" y=\"9.3\" width=\"3.1\" height=\"4.4\" rx=\"1.3\" fill=\"#f8312f\"/><rect x=\"7.6\" y=\"10\" width=\"1\" height=\"3\" rx=\".5\" fill=\"#ff8a80\"/><rect x=\"22.7\" y=\"10\" width=\"1\" height=\"3\" rx=\".5\" fill=\"#ff8a80\"/></svg>"},{"id":"ed","label":"エド・シーラン","sub":"ジンジャーといっしょに 曲名で読む英語","head":"<svg viewBox=\"0 2.5 28 27\"><g transform=\"translate(0 1.5) scale(.86)\"><path fill=\"#ff822d\" d=\"M17.558 5.98A12 12 0 0 0 16.86 8h-2.58c-.17-.69-.41-1.386-.715-2.057l-3.534-.92l-3.466.913a10.9 10.9 0 0 0-.985 4.484v7.77c0 .45-.36.81-.81.81H2.63c-.41 0-.71.4-.6.8q.174.616.402 1.209l13.153 4.846l13.144-4.847q.227-.592.401-1.208c.11-.4-.19-.8-.61-.8h-2.14c-.45 0-.81-.36-.81-.81v-7.77a10.9 10.9 0 0 0-.962-4.428l-3.567-.969z\"/><path fill=\"#ff6723\" d=\"M10.19 3.98a8.64 8.64 0 0 1 2.64 4.4a10 10 0 0 0-5.76 4.36V10.4c0-2.47 1.06-4.79 2.87-6.42c.07-.06.18-.06.25 0m13.88 6.44v2.31a10 10 0 0 0-5.77-4.35a8.6 8.6 0 0 1 2.63-4.39c.07-.06.18-.06.25 0a8.57 8.57 0 0 1 2.89 6.43\"/><path fill=\"#ffdea7\" d=\"M28.73 20.99h-6.46c-1.75 0-3.46.55-4.88 1.57l-1.81 1.29l-1.81-1.29a8.37 8.37 0 0 0-4.88-1.57H2.42C4.43 26.26 9.53 30 15.5 30h.14c5.98-.01 11.08-3.75 13.09-9.01\"/><path fill=\"#212121\" d=\"M13.58 5.95c-.65-1.43-1.6-2.75-2.79-3.71c-.2-.16-.45-.24-.7-.24s-.5.08-.7.24c-1.21.97-2.18 2.26-2.83 3.71zm8.18-3.71c-.2-.16-.45-.24-.7-.24s-.5.08-.7.24c-1.2.97-2.16 2.31-2.81 3.76h7.07c-.66-1.47-1.63-2.78-2.86-3.76M15.58 25.63c.54.82 1.48 1.37 2.54 1.37c.27 0 .49-.22.49-.5s-.22-.5-.5-.5c-1.12 0-2.04-.91-2.04-2.04a.5.5 0 0 0-.052-.226a1 1 0 0 0 .172-.134l1.13-1.13a.865.865 0 0 0-.61-1.48h-2.26c-.78 0-1.17.93-.62 1.48l1.13 1.13q.076.075.165.13a.5.5 0 0 0-.055.23c0 1.12-.91 2.04-2.04 2.04c-.28 0-.5.22-.5.5s.22.5.5.5c1.06 0 2-.55 2.55-1.37\"/></g><g transform=\"translate(0 1.5) scale(.86)\"><ellipse cx=\"12\" cy=\"18.5\" rx=\"1.25\" ry=\"1.55\" fill=\"#212121\"/><ellipse cx=\"19\" cy=\"18.5\" rx=\"1.25\" ry=\"1.55\" fill=\"#212121\"/><circle cx=\"12.45\" cy=\"17.9\" r=\".45\" fill=\"#fff\"/><circle cx=\"19.45\" cy=\"17.9\" r=\".45\" fill=\"#fff\"/></g><g transform=\"translate(14 13) scale(.6)\"><path fill=\"#d3d3d3\" d=\"M26.585 2.056c.35-.15.75.01.9.36c.07.16.07.33.01.48c-.04.14-.05.28.01.41l.35.77l-.65.28l-.34-.78a.6.6 0 0 0-.3-.28a.66.66 0 0 1-.34-.34c-.15-.35.01-.75.36-.9m-.68 1.08a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.58.58 0 0 1-.01-.41c.04-.14.04-.31-.02-.47m-1.59.72a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.53.53 0 0 1-.01-.41a.64.64 0 0 0-.02-.47\"/><path fill=\"#C98234\" d=\"M16.525 23.076a3.1 3.1 0 0 1 2.49-2.77c.55-.11 1.09-.3 1.61-.56c.76-.38 1.07-1.31.69-2.07a1.546 1.546 0 0 0-2.07-.69c-1.29.65-2.85.4-3.88-.63a3.365 3.365 0 0 1-.02-4.73c.6-.61.63-1.59.03-2.2s-1.59-.61-2.19-.01c-.93.93-1.52 2.08-1.76 3.29c-.27 1.36-1.42 2.35-2.8 2.48c-1.66.15-3.27.86-4.53 2.13c-2.83 2.86-2.79 7.57.1 10.37c2.85 2.77 7.41 2.74 10.23-.08a7.3 7.3 0 0 0 2.1-4.53\"/><path fill=\"#F3C98B\" d=\"M15.385 18.046c-.31-.11-.6-.29-.85-.54a2.7 2.7 0 0 1-.39-.5a2.3 2.3 0 0 1-.32-.9c-.06-.39-.29-.72-.62-.91c-.14-.08-.3-.13-.46-.15c-.47-.05-.93.17-1.18.58c-.31.51-.87.84-1.52.87c-1.09.04-2.13.45-2.92 1.25l-.02.02c-.99 1.02-.97 2.65.03 3.65l2.25 2.25c.94.94.22 2.21.21 3.1c0 .16.03.33.09.48c.27.7 1.08 1.03 1.78.75c.75-.3 1.43-.74 2.01-1.33c.51-.51.91-1.09 1.21-1.73c.28-.62.4-1.29.52-1.97c.16-.89.6-1.71 1.32-2.39c.54-.59 1.12-.92 1.94-1.11c.17-.04.54-.18.69-.28c.26-.17.32-.38.25-.56c-.21-.6-.72-.42-1.11-.35c-.67.13-1.24.06-1.42.04c-.05-.01-.09-.01-.14-.02c-.25-.04-1.01-.13-1.35-.25\"/><path fill=\"#5C3A1B\" d=\"m9.365 24.766l-2.41-2.41c-.1-.1-.26-.1-.36 0l-1.07 1.05c-.1.1-.1.26 0 .36l2.41 2.41c.1.1.26.1.36 0l1.06-1.06c.11-.09.11-.25.01-.35\"/><path fill=\"#d3d3d3\" d=\"m12.205 17.966l1.53 1.53c.24.24.24.62 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0m-2.01 2.02l1.53 1.53c.23.23.23.61 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0\"/><path fill=\"#7A4E26\" d=\"M25.055 8.536L24.5 7l-1.325-.344l-9.53 9.53c-.25.25-.25.65 0 .89l.99.99c.25.25.65.25.89 0z\"/><path fill=\"#C98234\" d=\"m26.195 8.406l1.08-1.81c.12-.2.36-.29.58-.2c.57.22 1.24.1 1.68-.38c.54-.58.55-1.49.02-2.07c-.52-.57-1.26-.58-1.97-.26l-4.1 1.89c-.45.25-.53.86-.17 1.23l1.7 1.7c.34.33.9.29 1.18-.1\"/><circle cx=\"12.2\" cy=\"21.2\" r=\"2\" fill=\"#4A2A10\"/></g></svg>"},{"id":"dl","label":"ディズニー","sub":"フラムといっしょに 名前で読むフランス語・英語","head":"<svg viewBox=\"2 1.5 16 16\"><path fill=\"#9B6BF2\" d=\"M12.783 6.96h5.14c.3 0 .54.24.54.54v.6a2.32 2.32 0 0 1-2.306 2.32h1.626c.38 0 .69.31.69.69v1.7c0 1.76-1.067 3.19-3.19 3.19h-2.5zm16.19 11.03c-.64-.63-1.51-.99-2.41-.99h-1.25c-.18 0-.32-.15-.32-.32v-.95c0-.4-.33-.73-.73-.73h-2.71c-.98 0-1.89.48-2.45 1.28L16.493 20h7.49l-.01 7h4.71c.72 0 1.31-.58 1.31-1.31v-5.26c0-.92-.37-1.79-1.02-2.44\"/><path fill=\"#fcd53f\" d=\"M3.993 7.64c0 .28.22.5.5.5s.5-.22.5-.5V6.262c0-.498 0-.809.507-.809h1.688c.64 0 1.093-.462 1.343-1.052l.43-1.01c.1-.23.452-.297.692-.297h1.98c.46 0 .586-.22.586-.5s-.149-.477-.586-.477h-1.98c-.64 0-1.31.246-1.56.836l-.43 1.02c-.09.23-.236.48-.476.48h-1.57c-.844 0-1.624.297-1.624 1.847zm10.368-4.628h2.455c.11 0 .213.088.173.188l-.999 1.4a.1.1 0 0 1-.081.042h-1.517c-.669 0-.836.86-.852 1.379c-.022.67-1.635.79-1.635 0c0-1.485.755-3.008 2.455-3.008\"/><path fill=\"#FF7DB8\" d=\"M15.188 14.578c-.22 1.235-1.228 2.801-2.278 3.791c-1.21 1.142-3.02 1.543-3.8 2.834c-1.007 1.665.38 3.861 2.423 3.547c3.03-.797 3.748-5.5 6.94-7.125c2.41-1.227 4.848-1.57 7.62 1.063c1.415 1.342 1.9 3.283 1.9 5.172c0 2.86-1.65 6.14-5.41 6.14h-2.94c-.44 0-.69-.306-.69-.656c.125-2.424 2.89-1.695 3.531-2.235s.51-1.558.51-2.52V22.5l-.494-1H21l-4.213 5.07l-4.564 2.833L8.5 28.5c-.27-.12-1.007.59-1.267.44l-.5.77c-.12.18-.32.29-.54.29h-2.66c-.43 0-.68-.47-.44-.82l1.548-2.313L4 22.5l.5-3.5l5.5-4l.877-2H6.553c-.84 0-1.71-.956-1.71-1.605c0-.149.156-.446.344-.446h4.258c.16 0 .242-.194.13-.308l-.27-.274c-.22-.22-.54-.312-.797-.312h-3.59c-.652 0-1.012-.475-1.012-.995V6.99c0-.43.281-.763.797-.842c.69-.104 1.195.134 1.688.555c.19.17.462.287.722.287h1.08c.659 0 .412-.6 1.018-1.053s1.25-.39 3.055-.39h4.57c.258 0 .445 0 .445.24l-.114.554c-.16.62-.884 1.089-1.304 1.089s-.832-.078-.902.203c0 0 .375.328.375.967c-.005 1.952.07 4.744-.149 5.978\"/><path fill=\"#C2306F\" d=\"M4.672 7.676a.41.41 0 1 1 .82 0v.867a.41.41 0 0 1-.82 0z\"/><path fill=\"#fcd53f\" d=\"M4.64 26.86h-.005c-.903-1.156-1.428-2.835-1.447-4.227c-.01-.72.036-1.566.226-2.266c.602-2.43 2.334-3.99 4.469-5.039c.937-.46 1.994-1.278 1.994-2.328h1.277c.371 0 .479.047.479.471c0 .425-.623 1.824-1.415 2.408c-.255.187-.622.39-1.046.623c-1.454.802-3.567 1.966-4.014 4.132c-.512 2.474.133 4.304.445 4.882zm17.203-6.32c.64.03 1.13.56 1.16 1.2v1.44c-.01-.16-.04-.31-.1-.45c-.13-.28-.38-.51-.66-.62a1.4 1.4 0 0 0-.41-.07h-.04c-.08 0-.15.01-.23.03s-.15.05-.22.08a1.1 1.1 0 0 0-.38.28a.1.1 0 0 0-.03.03c-.01.02-.03.04-.04.05l-.66.87l-1.75 2.32l-.66.87l-.11.15l-.16.2q-.66.81-1.5 1.44a8.35 8.35 0 0 1-4.86 1.64h-.09c-.33 0-.66-.02-1.01-.07q-.165-.022-.338-.055l-.192-.035c-.08-.02-.17-.04-.26-.06a3 3 0 0 1-.26-.07a7.3 7.3 0 0 1-1.82-.77l.82-1.26c.19.11.38.21.58.3c.29.13.55.22.81.29h.02c.07.02.12.03.17.04h.02l.05.01q.076.023.145.035l.025.005l.05.01c.13.03.26.05.36.06h.04c.24.03.5.05.78.05h.07c.31 0 .59-.02.85-.06a6.8 6.8 0 0 0 3.12-1.28c.45-.34.86-.74 1.22-1.18l.15-.18l.1-.13l.66-.87l1.75-2.32l.66-.87l.04-.05l.02-.02c.02-.03.05-.06.07-.08l.04-.05c.25-.27.54-.48.86-.62c.15-.07.31-.12.47-.16h.02c.16-.04.33-.06.51-.07z\"/><ellipse cx=\"10.55\" cy=\"8.55\" rx=\".82\" ry=\"1.02\" fill=\"#2A1020\"/><circle cx=\"10.8\" cy=\"8.2\" r=\".3\" fill=\"#fff\"/></svg>"}];
+
+
+/* 名前で読む外国語 — 読みもの（レッスン・クイズ・記録はない）。ビートルズ・エド・シーラン・ディズニーで共通
+   ビートルズ・エド・シーラン：主役は曲名の一文。歌詞はのせない。曲の中身は日本語で説明するだけ。曲は公式 YouTube で聴く
+   ディズニー：主役はアトラクション名（フランス語と英語がまざる）。動画はない
+   コースごとの言葉（あいさつ・一覧の見出し）は READ、写真の保存場所は READ.photoKey
+   画面の中の言葉（「曲の一覧」「曲を聴く」など）は W。ふだんは曲の言葉で、READ.words で変える
+   名前の言葉は、名前ごとの lang（ないときは READ.lang、それもなければ英語）。HTML の lang に使うだけ
+   読み上げ（音声）はない（ユーザーの希望で 2026-11-23 に外した） */
+
+/* ---------- basics ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const SBYID=Object.fromEntries(SONGS.map(s=>[s.id,s]));
+const IBYID=Object.fromEntries(ITEMS.map(x=>[x.id,x]));
+const EBYID=Object.fromEntries(ERAS.map(e=>[e.id,e]));
+/* 画面の中の言葉。{n} は数 */
+const W=Object.assign({main:'曲名で読む英語',count:'{n}曲・発売順',note:'時代の名前をタップすると、その時代の説明が読めます。歌詞はのせていません。曲は、それぞれの「曲を聴く」から公式の動画で聴けます。',
+  year:'年',back:'曲の一覧',parts:'曲名を区切ると',h3:'曲の中では',h4:'生まれた話',tokyo:'',listen:'曲を聴く',listenSub:'（YouTube・公式の動画）',
+  nav:'ほかの曲',prev:'前の曲',next:'次の曲',eraList:'この時代の曲'},READ.words||{});
+/* 名前の言葉（HTML の lang）。ディズニーは名前ごとに lang を持つ */
+const LG=x=>(x&&x.lang)||READ.lang||'en';
+
+let uid=0;
+function icon(name,cls){
+  let b=ICONS[name]||'';
+  if(b.indexOf('id="')>=0){const s='_'+(++uid);b=b.replace(/id="([^"]+)"/g,'id="$1'+s+'"').replace(/url\(#([^)]+)\)/g,'url(#$1'+s+')').replace(/href="#([^"]+)"/g,'href="#$1'+s+'"');}
+  return `<svg class="ic${cls?' '+cls:''}" viewBox="0 0 32 32" aria-hidden="true">${b}</svg>`;
+}
+/* 案内役（ビートルズはヘッドホンの甲虫ビート、エド・シーランはギターを持ったキツネのジンジャー、ディズニーはピンクのドラゴンのフラム）。見た目の部品は、ことばのマスコットと同じクラス名 */
+function coco(mood,cls){return `<span class="coco ${cls||''}" aria-hidden="true"><svg viewBox="0 0 32 32">${MASCOT.body}${MASCOT.acc||''}${MASCOT.eyes[mood]||MASCOT.eyes.normal}</svg></span>`;}
+const UI={
+  chev:'<path d="M9.5 5.5 16 12l-6.5 6.5"/>',
+  back:'<path d="M14.5 5.5 8 12l6.5 6.5"/>',
+  down:'<path d="M6.5 9.5 12 15l5.5-5.5"/>',
+  tag:'<path d="M3.8 12.3V4.6a.8.8 0 0 1 .8-.8h7.7l8.4 8.4a1.4 1.4 0 0 1 0 2l-6.1 6.1a1.4 1.4 0 0 1-2 0z"/><circle cx="8.3" cy="8.3" r="1.5"/>',
+  bulb:'<path d="M9.3 17.5h5.4M10.3 20.8h3.4"/><path d="M12 3.2a6 6 0 0 0-3.7 10.7c.7.6 1 1.3 1 2.1v1.5h5.4V16c0-.8.3-1.5 1-2.1A6 6 0 0 0 12 3.2z"/>',
+  book:'<path d="M6.6 3.5H19v14H6.8A1.8 1.8 0 0 0 5 19.3V5.1a1.6 1.6 0 0 1 1.6-1.6z"/><path d="M5 19.3A1.8 1.8 0 0 0 6.8 21H19v-3.5"/><path d="M9 8h6"/>',
+  chat:'<path d="M5.2 4.8h13.6a2 2 0 0 1 2 2v8.1a2 2 0 0 1-2 2h-7.1l-4.6 3.4v-3.4H5.2a2 2 0 0 1-2-2V6.8a2 2 0 0 1 2-2z"/>',
+  note:'<path d="M9 18V5.5l10-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>',
+  pin:'<path d="M12 21s-6.6-5.7-6.6-11.1a6.6 6.6 0 0 1 13.2 0C18.6 15.3 12 21 12 21z"/><circle cx="12" cy="9.9" r="2.4"/>',
+  play:'<rect x="2.8" y="5" width="18.4" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/>',
+  image:'<rect x="3.5" y="4.5" width="17" height="15" rx="2.2"/><circle cx="9" cy="9.6" r="1.7"/><path d="M4 17.6l5.1-4.9 3.6 3.4 2.6-2.4 4.7 4.3"/>',
+};
+const uiIcon=(n,cls)=>`<svg class="ui${cls?' '+cls:''}" viewBox="0 0 24 24" aria-hidden="true">${UI[n]||''}</svg>`;
+const hkRow=(cls,ic,label,body)=>`<div class="hk ${cls}"><span class="k">${uiIcon(ic)}${label}</span>${body}</div>`;
+
+/* ---------- 旅のしおりとのつながり ---------- */
+/* 旅のしおりの中では、しおりが小さな橋わたし（サーバー呼び出し・コースの切りかえ）をくれる。単体で開いたときは null */
+const HOST=(()=>{try{return window.COCO_HOST||null;}catch(e){return null;}})();
+if(HOST)document.documentElement.classList.add('embed');
+function gas(fn,...args){
+  if(HOST)return Promise.resolve().then(()=>HOST.call(fn,args));
+  return Promise.reject(new Error('offline'));
+}
+/* しおりが入れてくれる、開いた人（メンバー）の情報と、メンバーが入れた写真の一覧 */
+const BOOT=window.BOOT||{};
+const UID=typeof BOOT.id==='string'&&BOOT.id?BOOT.id:null;
+function toast(text){
+  const el=document.createElement('div');el.className='toast';el.setAttribute('role','status');el.textContent=text;
+  document.body.appendChild(el);setTimeout(()=>el.remove(),2800);
+}
+
+/* ---------- 写真（ウィキペディアの記事の代表の写真。自由に使える画像だけが返ってくる） ----------
+   ブラウザから直接聞き、取れないときは、しおりのサーバー経由。結果はこの端末に14日間とっておく */
+const PHOTO_KEY=READ.photoKey;
+let PH=(()=>{try{const o=JSON.parse(localStorage.getItem(PHOTO_KEY)||'null');return o&&o.v===1&&o.map?o:null;}catch(e){return null;}})();
+const BADIMG=/\.svg|(^|[\/_\-(])(map|maps|location|locator|flag|logo|emblem|coat[_-]of[_-]arms)([_\-.)]|$)/i;
+const wikiUrl=(lang,title)=>'https://'+lang+'.wikipedia.org/wiki/'+encodeURIComponent(String(title).replace(/ /g,'_'));
+async function wikiDirect(lang,part){
+  const q=new URLSearchParams({action:'query',format:'json',origin:'*',redirects:'1',prop:'pageimages',piprop:'thumbnail',pithumbsize:'960',pilimit:'50',titles:part.join('|')});
+  const res=await fetch('https://'+lang+'.wikipedia.org/w/api.php?'+q.toString());
+  if(!res.ok)throw new Error('HTTP '+res.status);
+  const j=await res.json(),qq=(j&&j.query)||{},fwd={},byTitle={},out={};
+  (qq.normalized||[]).forEach(n=>{fwd[n.from]=n.to;});
+  (qq.redirects||[]).forEach(r=>{fwd[r.from]=r.to;});
+  Object.keys(qq.pages||{}).forEach(k=>{const pg=qq.pages[k];if(pg&&pg.title)byTitle[pg.title]=pg;});
+  part.forEach(t=>{let x=t;for(let n=0;n<4&&fwd[x];n++)x=fwd[x];const pg=byTitle[x];if(pg&&pg.thumbnail&&pg.thumbnail.source)out[t]={src:pg.thumbnail.source,title:pg.title};});
+  return out;
+}
+async function wikiThumbs(lang,titles){
+  const out={};
+  for(let i=0;i<titles.length;i+=15){
+    const part=titles.slice(i,i+15);let r=null;
+    try{r=await wikiDirect(lang,part);}catch(e){r=null;}
+    if(HOST&&(!r||!Object.keys(r).length)){try{const s=await gas('wikiThumbs',lang,part);if(s&&typeof s==='object')r=s;}catch(e){}}
+    if(r)Object.assign(out,r);
+  }
+  return out;
+}
+let photoBusy=false;
+/* 14日たったら探し直す。電波がないあいだは、古くても今あるものを使う */
+async function loadPhotos(force){
+  if(photoBusy||(!force&&PH&&Date.now()-PH.at<14*864e5)||navigator.onLine===false)return;
+  photoBusy=true;
+  const all=SONGS.concat(ITEMS),map={};
+  try{
+    const wants={};
+    all.forEach(x=>(x.wiki||[]).forEach(w=>{const m=/^(\w+):(.+)$/.exec(w);if(m)(wants[m[1]]=wants[m[1]]||new Set()).add(m[2]);}));
+    const got={};
+    for(const lang of Object.keys(wants))got[lang]=await wikiThumbs(lang,[...wants[lang]]);
+    all.forEach(x=>{
+      for(const w of x.wiki||[]){
+        const m=/^(\w+):(.+)$/.exec(w);if(!m)continue;
+        const r=got[m[1]]&&got[m[1]][m[2]];
+        if(r&&!BADIMG.test(r.src)){map[x.id]={src:r.src,title:r.title,lang:m[1]};break;}
+      }
+    });
+    // 今回見つからなかったもの（電波がとぎれたときなど）は、前に見つけた写真を残す
+    if(PH)all.forEach(x=>{if(!map[x.id]&&PH.map[x.id])map[x.id]=PH.map[x.id];});
+    PH={v:1,at:Date.now(),map};
+    try{localStorage.setItem(PHOTO_KEY,JSON.stringify(PH));}catch(e){}
+    render();
+  }catch(e){}
+  photoBusy=false;
+}
+/* メンバーが入れた写真（「写真を入れる」。しおりのスプレッドシート「〇〇の写真」に保存して、メンバーみんなの画面に出す）
+   kind：pick＝候補から選んだ（コモンズ）、manual＝URLを貼った、upload＝スマホから送った（しおりの持ち主の Google ドライブ） */
+const TCH_KEY=READ.photoKey.replace(/:photos$/,':photoChoice');
+let TCH=(()=>{if(BOOT.tipPhotos&&typeof BOOT.tipPhotos==='object')return BOOT.tipPhotos;try{const o=JSON.parse(localStorage.getItem(TCH_KEY)||'null');return o&&typeof o==='object'?o:{};}catch(e){return {};}})();
+let tchAt=BOOT.tipPhotos?Date.now():0,tchBusy=false;
+function keepTCH(){try{localStorage.setItem(TCH_KEY,JSON.stringify(TCH));}catch(e){}}
+if(BOOT.tipPhotos)keepTCH();
+/* ほかの人が入れた写真を取り直す（20秒に1回まで） */
+function loadPhotoChoices(){
+  if(!HOST||!UID||tchBusy||Date.now()-tchAt<20000)return;
+  tchBusy=true;
+  gas('tipPhotos').then(m=>{
+    tchBusy=false;tchAt=Date.now();
+    if(m&&typeof m==='object'&&JSON.stringify(m)!==JSON.stringify(TCH)){TCH=m;keepTCH();if(!PICK&&!$('#layer').innerHTML)render();}
+  },()=>{tchBusy=false;});
+}
+/* オフライン版の「飛行機の準備」から呼ばれる：写真の一覧を新しくして、使う写真の住所を返す */
+window.offlinePhotos=async()=>{
+  for(let i=0;i<120&&photoBusy;i++)await new Promise(r=>setTimeout(r,500));
+  await loadPhotos(true);
+  return SONGS.concat(ITEMS).map(photoOf).filter(Boolean).map(p=>p.src);
+};
+const mine=x=>{const c=TCH[x.id];return c&&c.kind!=='none'&&/^https:\/\//i.test(c.src||'')?c:null;};
+const wikiOf=x=>PH&&PH.map[x.id]||null;
+function photoOf(x){
+  const c=mine(x);
+  if(c)return {src:c.src,cap:c.kind==='upload'?'メンバーが送った写真':c.kind==='pick'?'メンバーが選んだ写真（Wikimedia Commons）':'メンバーが貼った画像',href:c.kind==='pick'&&/^https:\/\//i.test(c.page||'')?c.page:''};
+  const w=wikiOf(x);
+  return w?{src:w.src,cap:'Wikipedia「'+w.title+'」',href:wikiUrl(w.lang,w.title)}:null;
+}
+/* 「写真を入れる」は、ウィキペディアの写真がないものだけ（メンバーが入れた写真は、あとから変えられる）。しおりの中で開いたときだけ */
+const canAdd=x=>!!(HOST&&UID)&&(!!mine(x)||((!x.wiki||!x.wiki.length||!!PH)&&!wikiOf(x)));
+function thumb(x){
+  const ph=photoOf(x);
+  return ph?`<span class="bth ph"><img src="${esc(ph.src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.remove('ph')">${icon(x.icon)}</span>`:`<span class="bth">${icon(x.icon)}</span>`;
+}
+function photoStage(x,label){
+  const ph=photoOf(x);
+  const add=canAdd(x)?`<button class="tpchg" data-act="photo" data-id="${esc(x.id)}">${uiIcon('image')}${mine(x)?'写真を変える':'写真を入れる'}</button>`:'';
+  const emoji=`<div class="bstage"><span class="tag">${esc(label)}</span><span class="bpic">${icon(x.icon)}</span>${add}</div>`;
+  if(!ph)return emoji;
+  const cred=ph.href?`<a href="${esc(ph.href)}" target="_blank" rel="noopener">${esc(ph.cap)}</a>`:esc(ph.cap);
+  return `<div class="bphoto"><figure class="tphoto"><img src="${esc(ph.src)}" alt="${esc(x.ja)}" referrerpolicy="no-referrer" onerror="this.closest('.bphoto').classList.add('noimg')"><span class="tag">${esc(label)}</span>${add}</figure><div class="bfb">${emoji}</div><p class="tpcred">写真：${cred}</p></div>`;
+}
+
+/* ---------- 写真を入れる（美術館の「写真を選ぶ」と同じ：名前で検索した写真・画像のURL。それに、スマホの写真を送る） ---------- */
+const IMG_INFO={prop:'imageinfo',iiprop:'url|mime|size',iiurlwidth:'960'};
+async function mwApi(host,params){
+  const q=new URLSearchParams(Object.assign({action:'query',format:'json',origin:'*'},params));
+  const res=await fetch('https://'+host+'/w/api.php?'+q.toString());
+  if(!res.ok)throw new Error('写真の検索に失敗しました（'+res.status+'）');
+  const j=await res.json();
+  const pages=j&&j.query&&j.query.pages?Object.keys(j.query.pages).map(k=>j.query.pages[k]):[];
+  return pages.sort((a,b)=>(a.index||0)-(b.index||0));
+}
+const XOF=id=>SBYID[id]||IBYID[id]||null;
+function article(x){const m=/^(\w+):(.+)$/.exec((x.wiki||[])[0]||'');return m?{lang:m[1],title:m[2]}:{lang:'',title:''};}
+/* 検索する名前：英語・フランス語の名前に、コースの言葉（Disneyland Paris など。READ.search）を足す */
+const searchName=x=>(String(x.title||x.name).replace(/[（(].*?[）)]/g,'')+' '+(READ.search||'')).trim();
+function pickPhotos(lists){
+  const out=[],seen=new Set();
+  lists.forEach(([pages,max])=>{
+    let n=0;
+    (pages||[]).slice(0,60).forEach(pg=>{
+      if(n>=max)return;
+      const ii=pg.imageinfo&&pg.imageinfo[0];
+      // 写真（JPEG・WebP）だけ。PNG・SVG は地図や図が多いので外す
+      if(!ii||!ii.thumburl||!/^image\/(jpeg|webp)$/.test(ii.mime||''))return;
+      if((ii.width||0)<400||(ii.height||0)<250)return;
+      if(/logo|icon|flag|map|plan|diagram|signature|coat[ _]of[ _]arms|seal|symbol|locator/i.test(pg.title||''))return;
+      if(seen.has(ii.thumburl))return;
+      seen.add(ii.thumburl);n++;
+      out.push({url:ii.thumburl,small:ii.thumburl.replace(/\/\d+px-/,'/330px-'),page:ii.descriptionurl||'',title:String(pg.title||'').replace(/^[^:]+:/,'')});
+    });
+  });
+  return out;
+}
+async function candsDirect(x){
+  const a=article(x),host=a.lang?a.lang+'.wikipedia.org':'';
+  const jobs=[
+    host?mwApi(host,Object.assign({generator:'images',titles:a.title,redirects:'1',gimlimit:'40'},IMG_INFO)):Promise.resolve(null),
+    mwApi('commons.wikimedia.org',Object.assign({generator:'search',gsrsearch:searchName(x)+' filetype:bitmap',gsrnamespace:'6',gsrlimit:'20'},IMG_INFO)),
+  ];
+  const res=await Promise.allSettled(jobs);
+  if(res.every(r=>r.status==='rejected'))throw res[1].reason;
+  const v=i=>res[i].status==='fulfilled'?res[i].value:null;
+  return pickPhotos([[v(0),10],[v(1),10]]);
+}
+async function photoCands(x){
+  let list=null,err=null;
+  try{list=await candsDirect(x);}catch(e){err=e;}
+  if(HOST&&(!list||!list.length)){
+    const a=article(x);
+    try{const s=await gas('tipPhotoCands',a.lang,a.title,searchName(x));if(Array.isArray(s))list=s;}catch(e){if(!list)throw e;}
+  }
+  if(!list)throw err||new Error('通信エラー');
+  return list.filter(c=>c&&/^https:\/\//.test(c.url||'')).slice(0,16);
+}
+let PICK=null;
+function photoPicker(id){
+  const x=XOF(id);if(!x||!HOST||!UID)return;
+  const c=mine(x);
+  PICK={id,item:!!IBYID[id],list:[]};
+  const name=x.ja||x.title;
+  openModal(`<h2>${c?'写真を変える':'写真を入れる'}</h2><p>「${esc(name)}」の写真を入れます。候補から選ぶか、画像のURLを貼るか、スマホの写真を送ってください。入れた写真は、旅のメンバーみんなの画面に出ます。</p>
+  <div class="pgrid" id="pp-grid"><p class="pphint">写真を探しています…</p></div>
+  <div class="ppurl"><label for="pp-url">画像のURLを貼る</label><div class="ppurl-row"><input id="pp-url" type="url" inputmode="url" autocomplete="off" placeholder="https://…（画像を長押し→「画像アドレスをコピー」）" value="${c&&c.kind==='manual'?esc(c.src):''}"><button class="b3" data-act="pp-use">使う</button></div></div>
+  <div class="ppup"><button class="b3 ghost wide" data-act="pp-file">${uiIcon('image')}スマホの写真を送る</button><input id="pp-file" type="file" accept="image/*" hidden></div>
+  <div class="ppact"><button class="b3 ghost" data-act="pp-back">戻る</button><span class="sp"></span>${c?'<button class="linkbtn" data-act="pp-clear">入れた写真をはずす</button>':''}</div>`);
+  const fi=$('#pp-file');
+  if(fi)fi.addEventListener('change',()=>{const f=fi.files&&fi.files[0];if(f)uploadPhoto(id,f);});
+  const me=PICK;
+  photoCands(x).then(list=>{
+    if(PICK!==me)return;
+    PICK.list=list;
+    const grid=$('#pp-grid');if(!grid)return;
+    grid.innerHTML=list.length
+      ?list.map((p,i)=>`<button class="pcand${c&&p.url===c.src?' on':''}" data-act="pp-pick" data-pi="${i}"${i>=8?' hidden':''} title="${esc(p.title)}"><img src="${esc(p.small)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')+(list.length>8?`<button class="linkbtn pmore" data-act="pp-more">もっと見る（あと${list.length-8}枚）</button>`:'')
+      :'<p class="pphint">候補の写真が見つかりませんでした。画像のURLを貼るか、スマホの写真を送ってください。</p>';
+    grid.querySelectorAll('.pcand img').forEach(img=>img.addEventListener('error',()=>{const b=img.closest('.pcand');if(b)b.remove();}));
+  },e=>{
+    if(PICK!==me)return;
+    const grid=$('#pp-grid');if(grid)grid.innerHTML=`<p class="pphint">写真を探せませんでした：${esc((e&&e.message)||'通信エラー')}</p>`;
+  });
+}
+/* 写真の画面をとじて、もとの画面（読みもののカード、または曲・名前のページ）にもどる */
+function pickerDone(msg){
+  const p=PICK;PICK=null;
+  render();
+  if(p&&p.item)itemModal(p.id);else closeModal();
+  if(msg)toast(msg);
+}
+/* 決める：v＝{kind:'pick'|'manual', src, page, title}。null なら入れた写真をはずす */
+function setPhoto(id,v){
+  const x=XOF(id);if(!x||!HOST||!UID)return;
+  if(navigator.onLine===false){toast('電波がないので、いまは変えられません');return;}
+  const prev=TCH[id];
+  if(v)TCH[id]={src:v.src,kind:v.kind,page:v.page||'',title:v.title||''};else delete TCH[id];
+  keepTCH();
+  gas('setTipPhoto',UID,id,v,'「'+(x.ja||x.title)+'」（'+LANG.label+'）の写真を変更').then(m=>{
+    if(m&&typeof m==='object'){TCH=m;tchAt=Date.now();keepTCH();if(!PICK)render();}
+  },e=>{
+    if(prev)TCH[id]=prev;else delete TCH[id];
+    keepTCH();if(!PICK)render();
+    toast('写真を保存できませんでした：'+((e&&e.message)||'通信エラー'));
+  });
+}
+/* スマホの写真を、長い辺 1600px までの JPEG にして送る */
+async function shrink(file){
+  const url=URL.createObjectURL(file);
+  try{
+    const img=await new Promise((ok,ng)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=()=>ng(new Error('この写真は読みこめませんでした'));im.src=url;});
+    const k=Math.min(1,1600/Math.max(img.naturalWidth||1,img.naturalHeight||1));
+    const w=Math.max(1,Math.round(img.naturalWidth*k)),h=Math.max(1,Math.round(img.naturalHeight*k));
+    const cv=document.createElement('canvas');cv.width=w;cv.height=h;
+    const g=cv.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,w,h);g.drawImage(img,0,0,w,h);
+    const data=cv.toDataURL('image/jpeg',0.85);
+    return data.slice(data.indexOf(',')+1);
+  }finally{URL.revokeObjectURL(url);}
+}
+function uploadPhoto(id,file){
+  const x=XOF(id);if(!x||!HOST||!UID)return;
+  if(navigator.onLine===false){toast('電波がないので、いまは送れません');return;}
+  if(!/^image\//.test(file.type||'image/')){toast('写真のファイルを選んでください');return;}
+  const me=PICK||{id,item:!!IBYID[id],list:[]};
+  me.busy=true;PICK=me;
+  openModal(`<h2>写真を送っています…</h2><p class="pphint">少し時間がかかることがあります。この画面のままお待ちください。</p>`);
+  shrink(file)
+    .then(b64=>gas('uploadPhoto',UID,id,b64,'「'+(x.ja||x.title)+'」（'+LANG.label+'）の写真を送った'))
+    .then(m=>{if(m&&typeof m==='object'){TCH=m;tchAt=Date.now();keepTCH();}pickerDone('写真を入れました');},
+      e=>{pickerDone('');toast('写真を送れませんでした：'+((e&&e.message)||'通信エラー'));});
+}
+
+/* ---------- 画面 ---------- */
+let view='home',cur=null;
+function render(){
+  if(view==='song'&&SBYID[cur])renderSong(SBYID[cur]);
+  else renderHome();
+  loadPhotoChoices();
+  // しおりには「ふつうの画面」と伝える（下のタブを出したまま）
+  if(HOST&&HOST.view){try{HOST.view('today');}catch(e){}}
+}
+function topbar(){
+  const headSvg=`<span class="head" aria-hidden="true"><svg viewBox="${MASCOT.head}">${MASCOT.body}${MASCOT.acc||''}${MASCOT.eyes.normal}</svg></span>`;
+  const many=HOST&&Array.isArray(HOST.courses)&&HOST.courses.length>1;
+  return `<header class="topbar">${many
+    ?`<button class="logo lbtn" data-act="course" aria-label="ことばを切りかえる（いまは${esc(LANG.label)}）">${headSvg}<span class="lchip">${esc(LANG.label)}${uiIcon('down')}</span></button>`
+    :`<div class="logo">${headSvg}${esc(LANG.label)}</div>`}</header>`;
+}
+const songRow=s=>`<button class="tap row" data-act="song" data-id="${s.id}">${thumb(s)}<span class="rt2"><b class="en" lang="${esc(LG(s))}">${esc(s.title)}</b><small>${esc(s.ja)}・${s.year}${esc(W.year)}</small></span>${uiIcon('chev','chev')}</button>`;
+const itemRow=x=>`<button class="tap row" data-act="item" data-id="${x.id}">${thumb(x)}<span class="rt2"><b>${esc(x.ja)}</b><small lang="${esc(LG(x))}">${esc(x.name)}</small></span>${uiIcon('chev','chev')}</button>`;
+function renderHome(){
+  loadPhotos();
+  const tl=ERAS.map(e=>{
+    const songs=SONGS.filter(s=>s.era===e.id);
+    return `<section class="bera" style="--ec:${esc(e.color)}"><button class="tap tle" data-act="era" data-id="${e.id}"><span class="tld">${icon(e.icon)}</span><span class="tlb"><span class="tly">${esc(e.years)}</span><b>${esc(e.ja)}</b><small>${esc(e.short)}</small></span>${uiIcon('chev','chev')}</button>
+      <div class="list grp bsongs">${songs.map(songRow).join('')}</div></section>`;
+  }).join('');
+  const sec=(kind,title,sub)=>`<section class="sec-h"><h2>${title}</h2><span>${sub}</span></section><div class="list grp">${ITEMS.filter(x=>x.kind===kind).map(itemRow).join('')}</div>`;
+  $('#view').innerHTML=topbar()+
+  `<div class="hero">${coco('normal','idle')}<div class="bubble"><span class="fr" lang="${esc(READ.helloLang||'en')}">${esc(READ.hello)}</span> ${esc(READ.intro)}</div></div>
+  <section class="sec-h"><h2>${esc(W.main)}</h2><span>${esc(W.count.replace('{n}',SONGS.length))}</span></section>
+  <p class="credit bnote">${esc(W.note)}</p>
+  <div class="btl">${tl}</div>
+  ${READ.kinds.map(k=>sec(k.k,esc(k.title),esc(k.sub))).join("")}
+  <p class="credit">${esc(LANG.credit)}</p>`;
+}
+function renderSong(s){
+  const i=SONGS.indexOf(s),prev=SONGS[i-1],next=SONGS[i+1],e=EBYID[s.era];
+  const l=LG(s);
+  /* 単語カードは、フランス語の名前だけ（READ.partsLangs）。中学英語レベルの単語の説明はのせない */
+  const parts=(s.parts||[]).map(([en,ja])=>`<span class="bpart"><b lang="${esc(l)}">${esc(en)}</b><small>${esc(ja)}</small></span>`).join('');
+  $('#view').innerHTML=
+  `<div><button class="back" data-act="home">${uiIcon('back')}${esc(W.back)}</button></div>
+  <article class="wcard bsong">
+    ${photoStage(s,s.when)}
+    <div class="iinfo">
+      <span class="bsera" style="--ec:${esc(e.color)}"><i></i>${esc(e.years)}・${esc(e.ja)}</span>
+      <div class="tiph"><h1 class="bline" lang="${esc(l)}">${esc(s.title)}</h1></div>
+      <div class="tipsub"><span class="tja">${esc(s.ja)}</span>${s.kana&&s.kana!==s.ja?`<span class="kana">${esc(s.kana)}</span>`:''}</div>
+      ${parts?`<div class="bparts" aria-label="${esc(W.parts)}">${parts}</div>`:''}
+      <p class="blit">${esc(s.lit)}</p>
+      <div class="hooks">
+        ${hkRow('mn','tag','意味とニュアンス',`<p>${esc(s.nuance)}</p>`)}
+        ${s.gram?hkRow('gm','book','文法・しくみ',`<p>${esc(s.gram)}</p>`):''}
+        ${hkRow('fun','note',esc(W.h3),`<p>${esc(s.insong)}</p>`)}
+        ${hkRow('st','bulb',esc(W.h4),`<p>${esc(s.story)}</p>`)}
+        ${s.tokyo&&W.tokyo?hkRow('tk','pin',esc(W.tokyo),`<p>${esc(s.tokyo)}</p>`):''}
+      </div>
+      ${s.yt&&W.listen?`<a class="b3 ghost wide ytl" href="https://www.youtube.com/watch?v=${esc(s.yt)}" target="_blank" rel="noopener">${uiIcon('play')}${esc(W.listen)}<small>${esc(W.listenSub)}</small></a>`:''}
+    </div>
+  </article>
+  <nav class="bnav" aria-label="${esc(W.nav)}">${prev?`<button class="tap bnv" data-act="song" data-id="${prev.id}"><small>${uiIcon('back')}${esc(W.prev)}</small><b lang="${esc(LG(prev))}">${esc(prev.title)}</b></button>`:'<span></span>'}${next?`<button class="tap bnv nx" data-act="song" data-id="${next.id}"><small>${esc(W.next)}${uiIcon('chev')}</small><b lang="${esc(LG(next))}">${esc(next.title)}</b></button>`:'<span></span>'}</nav>`;
+}
+function itemModal(id){
+  const x=IBYID[id];if(!x)return;
+  const label=(READ.kinds.find(k=>k.k===x.kind)||{}).label||'';
+  openModal(`<div class="wcard tipcard">${photoStage(x,label)}
+    <div class="iinfo"><div class="tiph"><span class="tpn" lang="${esc(LG(x))}">${esc(x.name)}</span></div>
+    <div class="tipsub"><span class="tja">${esc(x.ja)}</span>${x.kana?`<span class="kana">${esc(x.kana)}</span>`:''}</div>
+    <div class="hooks">${hkRow('mn','tag',esc(x.ml),`<p>${esc(x.mean)}</p>`)}${hkRow('fun','bulb',esc(x.fl),`<p>${esc(x.fact)}</p>`)}</div></div></div>
+    <button class="b3 ghost wide" data-act="modal-close">とじる</button>`);
+}
+function eraModal(id){
+  const e=EBYID[id];if(!e)return;
+  const songs=SONGS.filter(s=>s.era===id);
+  openModal(`<div class="erah" style="--ec:${esc(e.color)}"><span class="tld">${icon(e.icon)}</span><div><span class="tly">${esc(e.years)}</span><h2>${esc(e.ja)}</h2></div></div>
+  <p class="erad">${esc(e.desc)}</p>
+  ${songs.length?`<section class="sec-h" style="margin:0"><h2>${esc(W.eraList)}</h2></section><div class="list grp erawl">${songs.map(songRow).join('')}</div>`:''}
+  <button class="b3 ghost wide" data-act="modal-close">とじる</button>`);
+}
+function courseAsk(){
+  const ids=HOST&&Array.isArray(HOST.courses)?HOST.courses:[];
+  const list=COURSES.filter(c=>ids.includes(c.id));
+  openModal(`<h2>ことばを選ぶ</h2><div class="list">${list.map(c=>`<button class="tap row crow" data-act="course-pick" data-id="${esc(c.id)}"${c.id===LANG.id?' aria-current="true"':''}><span class="ri">${c.head}</span><span class="rt2"><b>${esc(c.label)}</b><small>${esc(c.sub)}</small></span>${c.id===LANG.id?'<span class="cur">いまここ</span>':uiIcon('chev','chev')}</button>`).join('')}</div><button class="b3 ghost wide" data-act="modal-close">とじる</button>`);
+}
+function openModal(html){$('#layer').innerHTML=`<div class="modal" data-act="modal-bg"><div class="msheet" role="dialog" aria-modal="true">${html}</div></div>`;const b=$('#layer button');if(b)b.focus({preventScroll:true});}
+function closeModal(){$('#layer').innerHTML='';if(PICK&&!PICK.busy)PICK=null;}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-act]');if(!t)return;
+  const a=t.dataset.act;
+  if(a==='modal-bg'){if(e.target===t)closeModal();return;}
+  if(a==='song'){closeModal();view='song';cur=t.dataset.id;render();window.scrollTo(0,0);}
+  else if(a==='home'){view='home';cur=null;render();window.scrollTo(0,0);}
+  else if(a==='item'){itemModal(t.dataset.id);}
+  else if(a==='era'){eraModal(t.dataset.id);}
+  else if(a==='modal-close'){closeModal();}
+  else if(a==='course'){courseAsk();}
+  else if(a==='course-pick'){closeModal();const id=t.dataset.id;if(id&&id!==LANG.id&&HOST&&HOST.pick)HOST.pick(id);}
+  else if(a==='photo'){photoPicker(t.dataset.id);}
+  else if(a==='pp-pick'){const p=PICK&&PICK.list[+t.dataset.pi];if(!p)return;setPhoto(PICK.id,{kind:'pick',src:p.url,page:p.page,title:p.title});pickerDone('写真を入れました');}
+  else if(a==='pp-more'){document.querySelectorAll('#pp-grid .pcand[hidden]').forEach(x=>{x.hidden=false;});t.remove();}
+  else if(a==='pp-use'){if(!PICK)return;const u=(($('#pp-url')||{}).value||'').trim();if(!/^https:\/\/\S+$/i.test(u)){toast('https:// から始まる画像のURLを貼ってください');return;}setPhoto(PICK.id,{kind:'manual',src:u});pickerDone('写真を入れました');}
+  else if(a==='pp-file'){const f=$('#pp-file');if(f)f.click();}
+  else if(a==='pp-clear'){if(!PICK)return;setPhoto(PICK.id,null);pickerDone('入れた写真をはずしました');}
+  else if(a==='pp-back'){pickerDone('');}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#layer').innerHTML)closeModal();});
+
+/* ---------- start ---------- */
+render();
+</script>
+</body></html>

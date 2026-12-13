@@ -1,0 +1,1220 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><script>try{window.COCO_HOST=parent.__cocoHosts["ed"];window.BOOT=JSON.parse(window.COCO_HOST.bootJSON);}catch(e){}</script></head><body><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>エド・シーランの曲名で英語</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
+<style>
+/* Layout: phone-first study app. Three tabs (きょう / 単語帳 / きろく) over a fixed tab bar; lessons take the whole screen with a fixed answer bar.
+   One showpiece: word cards printed on French school-notebook paper (Seyès ruling + red margin) with the picture as a sticker.
+   Rule: only things you can press get the raised lip; everything else is a flat surface. */
+:root{
+  --bg:#F4F5FA; --surface:#FFFFFF; --surface-2:#EDEFF6; --ink:#211D3A; --ink-2:#4A4664; --muted:#77738F; --line:#E3E5EF; --line-2:#CED1E2;
+  --primary:#5B3FE0; --primary-d:#4129B8; --primary-ink:#FFFFFF; --primary-soft:#ECE8FF;
+  --ok:#1AA35E; --ok-d:#11804A; --ok-soft:#DDF5E8; --ok-ink:#0C6338;
+  --ng:#E14F33; --ng-d:#B83A20; --ng-soft:#FFE5DE; --ng-ink:#9E2F17;
+  --flame:#FF8A1F; --flame-d:#C85F00; --flame-soft:#FFF0DE;
+  --gold:#F2B01E; --gold-soft:#FFF4D2; --gold-ink:#8A5B00;
+  --m:#2C62E8; --m-soft:#E4ECFF; --f:#D62E76; --f-soft:#FFE4EF;
+  --unit:#5B3FE0; --unit-ink:#FFFFFF; --unit-btn:#FFFFFF; --unit-btn-ink:#5B3FE0;
+  --on:#FFFFFF; --scrim:rgba(20,14,46,.48);
+  --lift:0 1px 0 rgba(33,29,58,.04),0 14px 32px -20px rgba(45,32,120,.38);
+  --r-s:8px; --r-m:12px; --r-l:16px;
+  --t-xs:12px; --t-s:13.5px; --t-m:15px; --t-l:18px; --t-xl:22px; --t-xxl:28px;
+  --f-fr:"Fredoka","Arial Rounded MT Bold","Helvetica Neue",Arial,sans-serif;
+  --f-body:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#14121D; --surface:#1E1B2A; --surface-2:#282438; --ink:#F1EFF8; --ink-2:#CAC6DD; --muted:#9C97B5; --line:#2F2B42; --line-2:#433E5C;
+    --primary:#A08CFF; --primary-d:#6A52E0; --primary-ink:#140F2B; --primary-soft:#2B2450;
+    --ok:#43D08C; --ok-d:#239E62; --ok-soft:#163626; --ok-ink:#8DF0BE;
+    --ng:#FF7B5E; --ng-d:#D0563B; --ng-soft:#3E211A; --ng-ink:#FFB6A4;
+    --flame:#FFA341; --flame-d:#FFB766; --flame-soft:#3A2914;
+    --gold:#FFCB52; --gold-soft:#372D14; --gold-ink:#FFCB52;
+    --m:#86AAFF; --m-soft:#1C2849; --f:#FF7DB3; --f-soft:#42192D;
+    --unit:#4532B5; --unit-ink:#FFFFFF; --unit-btn:#FFFFFF; --unit-btn-ink:#4532B5;
+    --on:#14121D; --scrim:rgba(0,0,0,.6);
+    --lift:0 1px 0 rgba(0,0,0,.3),0 16px 34px -20px rgba(0,0,0,.8);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#14121D; --surface:#1E1B2A; --surface-2:#282438; --ink:#F1EFF8; --ink-2:#CAC6DD; --muted:#9C97B5; --line:#2F2B42; --line-2:#433E5C;
+  --primary:#A08CFF; --primary-d:#6A52E0; --primary-ink:#140F2B; --primary-soft:#2B2450;
+  --ok:#43D08C; --ok-d:#239E62; --ok-soft:#163626; --ok-ink:#8DF0BE;
+  --ng:#FF7B5E; --ng-d:#D0563B; --ng-soft:#3E211A; --ng-ink:#FFB6A4;
+  --flame:#FFA341; --flame-d:#FFB766; --flame-soft:#3A2914;
+  --gold:#FFCB52; --gold-soft:#372D14; --gold-ink:#FFCB52;
+  --m:#86AAFF; --m-soft:#1C2849; --f:#FF7DB3; --f-soft:#42192D;
+    --unit:#4532B5; --unit-ink:#FFFFFF; --unit-btn:#FFFFFF; --unit-btn-ink:#4532B5;
+  --on:#14121D; --scrim:rgba(0,0,0,.6);
+  --lift:0 1px 0 rgba(0,0,0,.3),0 16px 34px -20px rgba(0,0,0,.8);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--f-body); font-size:var(--t-m); font-weight:500; line-height:1.6;
+  -webkit-font-smoothing:antialiased; -webkit-tap-highlight-color:transparent;
+  padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:12px 0;
+}
+button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none}
+:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#view{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:20px;padding-bottom:calc(108px + env(safe-area-inset-bottom,0px))}
+svg.ic{display:block;width:100%;height:100%}
+.ui{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:800}
+p{margin:0}
+
+/* ---------- pressables: the only things with a raised lip ---------- */
+.b3{appearance:none;border:0;border-radius:var(--r-m);min-height:52px;padding:10px 18px;font-weight:800;font-size:var(--t-m);letter-spacing:.06em;cursor:pointer;
+  background:var(--c,var(--primary));color:var(--ci,var(--primary-ink));box-shadow:0 2px 0 var(--cd,var(--primary-d)),0 6px 14px -10px var(--cd,var(--primary-d));transform:translateY(0);transition:transform .07s,box-shadow .07s}
+.b3:active:not(:disabled){transform:translateY(2px);box-shadow:0 0 0 var(--cd,var(--primary-d))}
+.b3:disabled{--c:var(--surface-2);--ci:var(--muted);--cd:var(--line-2);cursor:default;box-shadow:none}
+.b3.ok{--c:var(--ok);--cd:var(--ok-d);--ci:var(--on)}
+.b3.ng{--c:var(--ng);--cd:var(--ng-d);--ci:var(--on)}
+.b3.ghost{--c:var(--surface);--ci:var(--ink);--cd:var(--line-2);box-shadow:0 0 0 1px var(--line-2) inset,0 2px 0 var(--line-2)}
+.b3.ghost:active:not(:disabled){box-shadow:0 0 0 1px var(--line-2) inset}
+.b3.inv{--c:var(--unit-btn);--ci:var(--unit-btn-ink);--cd:rgba(20,10,70,.3)}
+.b3.wide{width:100%}
+.b3 small{display:block;font-size:var(--t-xs);font-weight:700;letter-spacing:.02em;opacity:.85}
+.tap{appearance:none;cursor:pointer;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);box-shadow:0 2px 0 var(--line);transition:transform .07s,box-shadow .07s,background .12s}
+.tap:active:not(:disabled){transform:translateY(2px);box-shadow:0 0 0 var(--line)}
+.tap:disabled{cursor:default}
+/* flat surfaces: information only */
+.panel{background:var(--surface);border-radius:var(--r-l)}
+
+/* ---------- french words ---------- */
+.hw{font-family:var(--f-fr);font-weight:600;letter-spacing:.005em;overflow-wrap:anywhere;min-width:0}
+.hw .art{font-weight:500;opacity:.72}
+.g-m{color:var(--m)} .g-f{color:var(--f)}
+.kana{font-size:var(--t-s);color:var(--muted);letter-spacing:.08em;font-weight:700}
+.gp{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-xs);font-weight:700;line-height:1;padding:6px 10px 6px 8px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
+.gp i{font-family:var(--f-fr);font-style:normal;font-weight:600;font-size:12px;opacity:.8}
+.gp.m{background:var(--m-soft);color:var(--m)} .gp.f{background:var(--f-soft);color:var(--f)}
+.gp .dot{width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+
+/* ---------- mascot ---------- */
+.coco{display:inline-block;flex:none;width:var(--s,72px);height:var(--s,72px)}
+.coco svg{display:block;width:100%;height:100%;overflow:visible}
+.coco.idle svg{animation:bob 3.2s ease-in-out infinite;transform-origin:50% 100%}
+.coco.hop svg{animation:hop .9s cubic-bezier(.3,.7,.3,1) 2;transform-origin:50% 100%}
+.coco.sad svg{transform:rotate(-6deg);transform-origin:50% 100%}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px) rotate(-2deg)}}
+@keyframes hop{0%{transform:translateY(0) scale(1,1)}20%{transform:translateY(0) scale(1.08,.9)}50%{transform:translateY(-18%) scale(.95,1.06)}80%{transform:translateY(0) scale(1.05,.94)}100%{transform:translateY(0) scale(1,1)}}
+.bubble{position:relative;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-m);padding:10px 14px;font-weight:700;line-height:1.55;min-width:0}
+.bubble::before{content:"";position:absolute;left:-7px;top:22px;width:12px;height:12px;background:var(--surface);border-left:1px solid var(--line-2);border-bottom:1px solid var(--line-2);transform:rotate(45deg);border-radius:0 0 0 2px}
+.bubble .fr{font-family:var(--f-fr);font-weight:600;color:var(--primary)}
+.speak{display:flex;align-items:flex-start;gap:14px}
+
+/* ---------- top bar ---------- */
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px}
+.logo{display:flex;align-items:center;gap:8px;font-family:var(--f-fr);font-weight:700;font-size:24px;letter-spacing:.01em;line-height:1}
+.logo .head{width:38px;height:38px;border-radius:10px;background:var(--primary-soft);display:grid;place-items:center;overflow:hidden}
+.logo .head svg{width:34px;height:34px;margin-top:4px}
+.stats{display:flex;gap:6px}
+.stat{display:inline-flex;align-items:center;gap:5px;padding:6px 11px 6px 7px;border-radius:999px;background:var(--surface);font-family:var(--f-fr);font-weight:600;font-size:16px;line-height:1;font-variant-numeric:tabular-nums}
+.stat .si{width:20px;height:20px}
+.stat.fire{color:var(--flame-d)} .stat.fire.off{color:var(--muted)} .stat.fire.off .si{filter:grayscale(1);opacity:.5}
+.stat.gold{color:var(--gold-ink)}
+
+/* ---------- home ---------- */
+.hero{display:flex;align-items:flex-end;gap:10px;margin-top:-4px}
+.hero .coco{--s:88px}
+.hero .bubble{flex:1;margin-bottom:20px;font-size:var(--t-m)}
+.unit{position:relative;background:var(--unit);color:var(--unit-ink);border-radius:var(--r-l);padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.unit::after{content:"";position:absolute;right:-38px;top:-48px;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.08);pointer-events:none}
+.unit-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:var(--t-s);font-weight:700;opacity:.86;font-variant-numeric:tabular-nums}
+.unit-name{display:flex;align-items:center;gap:12px;font-size:var(--t-xxl);line-height:1.2}
+.unit-name .ui-ic{width:52px;height:52px;border-radius:12px;background:rgba(255,255,255,.18);display:grid;place-items:center;flex:none}
+.unit-name .ui-ic svg{width:36px;height:36px}
+.unit-bar{height:10px;border-radius:999px;background:rgba(255,255,255,.22);overflow:hidden}
+.unit-bar i{display:block;height:100%;border-radius:999px;background:var(--unit-btn)}
+.unit .b3{margin-top:4px;min-height:56px;font-size:var(--t-l)}
+.unit .sub{font-size:var(--t-xs);font-weight:700;opacity:.8;text-align:center;margin-top:-4px}
+.goal{padding:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 14px;align-items:center}
+.ring{position:relative;width:var(--rs,64px);height:var(--rs,64px);flex:none}
+.ring svg{display:block;width:100%;height:100%;transform:rotate(-90deg)}
+.ring .rt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font-family:var(--f-fr);font-weight:600;font-variant-numeric:tabular-nums}
+.ring .rt b{font-weight:600;font-size:calc(var(--rs,64px) * .34)}
+.ring .rt .si{width:46%;height:46%}
+.goal h2{font-size:var(--t-m)}
+.goal p{font-size:var(--t-s);color:var(--muted);font-weight:700;margin-top:2px}
+.goal p b{color:var(--ink);font-weight:800}
+.week{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;padding-top:12px;border-top:1px solid var(--line)}
+.wd{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:var(--t-xs);font-weight:700;color:var(--muted)}
+.wd .dc{width:32px;height:32px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center}
+.wd .dc .si{width:20px;height:20px}
+.wd.met .dc{background:var(--flame-soft)}
+.wd.today{color:var(--ink)}
+.wd.today .dc{box-shadow:0 0 0 2.5px var(--flame)}
+.wd.today:not(.met) .dc{box-shadow:0 0 0 2.5px var(--line-2);background:var(--surface)}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:-8px}
+.sec-h h2{font-size:var(--t-l)}
+.sec-h span{font-size:var(--t-xs);color:var(--muted);font-weight:700}
+.list{display:flex;flex-direction:column;gap:10px}
+.row{width:100%;display:flex;align-items:center;gap:12px;padding:12px 14px;min-height:64px}
+.row .ri{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;flex:none;background:var(--primary-soft);color:var(--primary)}
+.row .ri svg{width:24px;height:24px}
+.row .rt2{flex:1;min-width:0}
+.row b{display:block;font-size:var(--t-m);font-weight:800;line-height:1.35}
+.row small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700}
+.row .rn{font-family:var(--f-fr);font-weight:600;font-size:var(--t-l);color:var(--ng);font-variant-numeric:tabular-nums}
+.row .chev{width:18px;height:18px;color:var(--muted);flex:none}
+.row:disabled{opacity:.5}
+.row:disabled .rn{color:var(--muted)}
+
+/* ---------- words tab ---------- */
+.bar{height:10px;border-radius:999px;background:var(--surface-2);overflow:hidden;display:flex}
+.bar i{display:block;height:100%;background:var(--ok);border-radius:999px}
+.bar.sm{height:6px}
+.overall{padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.overall .on{display:flex;align-items:baseline;gap:8px;font-weight:700;color:var(--muted);font-size:var(--t-s);flex-wrap:wrap}
+.overall .on b{font-family:var(--f-fr);font-size:38px;line-height:1;color:var(--ink);font-weight:600}
+.overall .on .seen{margin-left:auto}
+.back{appearance:none;display:inline-flex;align-items:center;gap:2px;border:0;background:none;padding:8px 6px 8px 0;font-weight:800;color:var(--ink-2);cursor:pointer;font-size:var(--t-s)}
+.back svg{width:20px;height:20px}
+.chead{display:flex;align-items:center;gap:14px;margin-top:-8px}
+.chead .chi{width:60px;height:60px;flex:none;border-radius:14px;background:var(--surface);display:grid;place-items:center}
+.chead .chi svg{width:44px;height:44px}
+.chead h1{font-size:var(--t-xl)}
+.chead p{font-size:var(--t-s);color:var(--muted);font-weight:700}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.row2 .b3{font-size:var(--t-s);letter-spacing:.03em;padding:10px 10px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:var(--t-xs);color:var(--muted);font-weight:700;margin-bottom:-8px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:9px;height:9px;border-radius:50%;background:var(--surface);box-shadow:inset 0 0 0 2px var(--line-2)}
+.legend i.ok{background:var(--ok);box-shadow:none} .legend i.ng{background:var(--ng);box-shadow:none}
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.wt{display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 6px 10px;text-align:center;position:relative;min-width:0}
+.wt .wi{width:46px;height:46px;margin-bottom:2px}
+.wt .hw{font-size:var(--t-m);line-height:1.2}
+.wt small{font-size:11px;color:var(--muted);font-weight:700;line-height:1.3}
+.wt .sd{position:absolute;top:8px;right:8px;width:9px;height:9px;border-radius:50%;background:var(--surface);box-shadow:inset 0 0 0 2px var(--line-2)}
+.wt .sd.ok{background:var(--ok);box-shadow:none} .wt .sd.ng{background:var(--ng);box-shadow:none}
+.wt.unseen .wi{filter:grayscale(1);opacity:.35}
+
+/* ---------- me tab ---------- */
+.sgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sbox{display:flex;align-items:center;gap:12px;padding:16px}
+.sbox:nth-child(odd){border-right:1px solid var(--line)}
+.sbox:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.sbox .sbi{width:30px;height:30px;flex:none}
+.sbox b{display:block;font-family:var(--f-fr);font-weight:600;font-size:26px;line-height:1.05;font-variant-numeric:tabular-nums}
+.sbox small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;padding:14px 6px 12px;min-width:0;border-radius:var(--r-m)}
+.badge .bi{width:56px;height:56px;border-radius:50%;background:var(--gold-soft);display:grid;place-items:center;box-shadow:0 0 0 3px var(--gold),0 0 0 6px var(--gold-soft)}
+.badge .bi .ic{width:60%;height:60%}
+.badge b{font-size:12.5px;font-weight:800;line-height:1.3;margin-top:6px}
+.badge small{font-size:10.5px;color:var(--muted);font-weight:700;line-height:1.4}
+.badge.lock .bi{background:var(--surface-2);box-shadow:none}
+.badge.lock .bi .ic{filter:grayscale(1);opacity:.3}
+.badge.lock b{color:var(--muted)}
+.settings{padding:2px 16px}
+.set{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0;flex-wrap:wrap}
+.set+.set{border-top:1px solid var(--line)}
+.set>span{font-weight:800;font-size:var(--t-s);flex:1 1 11em;min-width:0}
+.set>span small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700;margin-top:1px}
+.seg{display:inline-flex;gap:3px;padding:3px;border-radius:10px;background:var(--surface-2)}
+.seg button{appearance:none;border:0;background:transparent;border-radius:7px;padding:6px 12px;min-height:34px;font-family:var(--f-fr),var(--f-body);font-weight:600;font-size:var(--t-s);cursor:pointer;color:var(--muted)}
+.seg button[aria-checked="true"]{background:var(--surface);color:var(--primary);box-shadow:0 1px 0 var(--line-2),0 1px 3px rgba(0,0,0,.06)}
+.sw{appearance:none;border:0;background:var(--line-2);width:50px;height:30px;border-radius:999px;position:relative;cursor:pointer;flex:none;transition:background .2s}
+.sw::after{content:"";position:absolute;top:4px;left:4px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .2s}
+.sw[aria-checked="true"]{background:var(--ok)}
+.sw[aria-checked="true"]::after{transform:translateX(20px)}
+.linkbtn{appearance:none;background:none;border:0;padding:2px 0;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:var(--t-s);font-weight:700}
+.linkbtn.armed{color:var(--ng)}
+.credit{font-size:11.5px;color:var(--muted);line-height:1.6}
+.sic{display:inline-block;width:18px;height:18px;flex:none;vertical-align:-4px}
+.syncwarn{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border-radius:var(--r-m);background:var(--gold-soft);color:var(--ink)}
+.syncwarn .sic{width:26px;height:26px;color:var(--gold-ink)}
+.syncwarn b{display:block;font-size:var(--t-s);font-weight:800;line-height:1.4}
+.syncwarn small{display:block;font-size:var(--t-xs);color:var(--ink-2);font-weight:700;line-height:1.55}
+.syncfoot{display:flex;align-items:center;justify-content:center;gap:6px;font-size:var(--t-xs);font-weight:700;color:var(--muted);min-height:18px}
+.syncst{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-s);font-weight:800;color:var(--muted);white-space:nowrap}
+.syncst.cloud{color:var(--ok-ink)} .syncst.local,.syncst.error{color:var(--ng-ink)}
+
+/* ---------- tab bar ---------- */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);box-shadow:0 -1px 0 var(--line);
+  padding:6px max(16px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.tabbar .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:6px}
+.tabbar button{appearance:none;border:0;background:none;border-radius:14px;padding:4px 4px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.04em}
+.tabbar .ti{width:52px;height:30px;border-radius:999px;display:grid;place-items:center;transition:background .15s}
+.tabbar .ti svg{width:24px;height:24px}
+.tabbar button[aria-current="page"]{color:var(--primary)}
+.tabbar button[aria-current="page"] .ti{background:var(--primary-soft)}
+.tabbar button[aria-current="page"] .ui{stroke-width:2.4}
+
+/* ---------- lesson ---------- */
+.lhead{display:flex;align-items:center;gap:12px}
+.xbtn{appearance:none;border:0;background:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;cursor:pointer;color:var(--muted);flex:none;margin-left:-8px}
+.xbtn svg{width:26px;height:26px}
+.lbar{flex:1;height:12px;border-radius:999px;background:var(--surface-2);overflow:hidden;min-width:0}
+.lbar i{display:block;height:100%;width:0;border-radius:999px;background:var(--ok);position:relative;transition:width .45s cubic-bezier(.3,.8,.3,1)}
+.combo{display:inline-flex;align-items:center;gap:3px;font-family:var(--f-fr);font-weight:600;color:var(--flame-d);font-size:16px;flex:none;min-width:44px;justify-content:flex-end}
+.combo .si{width:20px;height:20px}
+.prompt{font-size:var(--t-xl);font-weight:800;line-height:1.35;margin-bottom:-4px}
+.qspeak{display:flex;align-items:center;gap:12px}
+.qspeak .coco{--s:80px}
+.qspeak .bubble{flex:1;padding:12px 12px 12px 16px;display:flex;align-items:center;gap:10px;min-width:0}
+.qspeak .bubble::before{top:auto;bottom:24px}
+.qspeak .qw{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.qspeak .hw{font-size:clamp(26px,8vw,34px);line-height:1.15}
+.qspeak .hw.long{font-size:clamp(21px,6.4vw,27px)}
+.qspeak .hw.xl{font-size:clamp(18px,5.4vw,23px)}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;min-height:62px;padding:8px 14px;font-size:var(--t-m);font-weight:800;min-width:0}
+.opt .k{width:24px;height:24px;border-radius:6px;border:1px solid var(--line-2);display:grid;place-items:center;font-family:var(--f-fr);font-size:13px;font-weight:600;color:var(--muted);flex:none}
+.opt .oi{width:36px;height:36px;flex:none}
+.opt .ot{min-width:0;overflow-wrap:anywhere}
+.opt.sel{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary),0 2px 0 var(--primary);background:var(--primary-soft);color:var(--primary)}
+.opt.sel .k{border-color:var(--primary);color:var(--primary)}
+.opt.right{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok),0 2px 0 var(--ok);background:var(--ok-soft);color:var(--ok-ink)}
+.opt.wrong{border-color:var(--ng);box-shadow:inset 0 0 0 1px var(--ng),0 2px 0 var(--ng);background:var(--ng-soft);color:var(--ng-ink)}
+.opt.right .k{border-color:var(--ok);color:var(--ok-ink)} .opt.wrong .k{border-color:var(--ng);color:var(--ng-ink)}
+.opt.dim{opacity:.45}
+.pics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pics .opt{flex-direction:column;justify-content:center;padding:14px 8px 12px;gap:8px;position:relative}
+.pics .opt .oi{width:min(76px,21vw);height:min(76px,21vw)}
+.pics .opt .k{position:absolute;top:8px;left:8px;width:24px;height:24px}
+.pics .opt .ot{font-size:var(--t-s);line-height:1.35;min-height:1.35em;text-align:center}
+
+/* the showpiece: the picture side of the word card, themed per language (LANG.paper)
+   shop (France): a café shop front — striped awning over a window, the picture displayed inside
+   post (Britain): an airmail postcard — the picture is the stamp, with today's postmark */
+:root{--awn:#C8323F;--awn-2:#FFFAF2;--wall:#F6EEDF;--wall-2:#FBF7EE;--frame:#2F5D4A;--glass:rgba(255,255,255,.35);--am-red:#D52B3A;--am-blue:#1F3F9E;--pm:rgba(30,40,95,.58);--post:#FFFDF7;--stamp:#E4EEFA}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--awn:#B23642;--awn-2:#E9DFCD;--wall:#2B2633;--wall-2:#2F2A38;--frame:#5E9C7F;--glass:rgba(255,255,255,.04);--am-red:#E0566A;--am-blue:#6F8BEA;--pm:rgba(214,220,255,.42);--post:#221F31;--stamp:#DCE7F5}}
+:root[data-theme="dark"]{--awn:#B23642;--awn-2:#E9DFCD;--wall:#2B2633;--wall-2:#2F2A38;--frame:#5E9C7F;--glass:rgba(255,255,255,.04);--am-red:#E0566A;--am-blue:#6F8BEA;--pm:rgba(214,220,255,.42);--post:#221F31;--stamp:#DCE7F5}
+.shop{position:relative;background:linear-gradient(var(--wall),var(--wall-2))}
+.shop::before{content:"";position:absolute;left:0;right:0;top:0;height:46px;z-index:1;pointer-events:none;
+  background:repeating-linear-gradient(90deg,var(--awn) 0 22px,var(--awn-2) 22px 44px);
+  -webkit-mask:radial-gradient(11px at 50% 0,#000 98%,#0000) 0 35px/22px 22px repeat-x,linear-gradient(#000 0 0) 0 0/100% 35px no-repeat;
+  mask:radial-gradient(11px at 50% 0,#000 98%,#0000) 0 35px/22px 22px repeat-x,linear-gradient(#000 0 0) 0 0/100% 35px no-repeat;
+  filter:drop-shadow(0 3px 2px rgba(0,0,0,.18))}
+.shop::after{content:"";position:absolute;inset:58px 22px 0;border:4px solid var(--frame);border-bottom:0;border-radius:10px 10px 0 0;z-index:0;pointer-events:none;
+  background:linear-gradient(125deg,var(--glass),transparent 45%)}
+.stage.shop .tag{left:auto;right:30px;top:66px;background:var(--frame);color:#fff;box-shadow:none;z-index:2}
+.stage.shop .pic{margin-top:40px}
+.post{position:relative;background:var(--post)}
+.post::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;border:7px solid transparent;
+  border-image:repeating-linear-gradient(-45deg,var(--am-red) 0 9px,transparent 9px 14px,var(--am-blue) 14px 23px,transparent 23px 28px) 7}
+.stage.post .tag{left:18px;top:17px;z-index:3}
+.stage .pic.stamp{width:auto;height:auto;filter:drop-shadow(0 7px 9px rgba(40,28,110,.22))}
+.stamp .st{--r:4.5px;--g:11px;display:block;width:clamp(112px,33vw,140px);aspect-ratio:5/6;padding:6px;background:#fff;
+  -webkit-mask:radial-gradient(var(--r) at var(--r) var(--r),#0000 96%,#000) calc(-1*var(--r)) calc(-1*var(--r))/var(--g) var(--g) round,linear-gradient(#000 0 0) content-box;
+  mask:radial-gradient(var(--r) at var(--r) var(--r),#0000 96%,#000) calc(-1*var(--r)) calc(-1*var(--r))/var(--g) var(--g) round,linear-gradient(#000 0 0) content-box}
+.stamp .sti{position:relative;display:grid;place-items:center;height:100%;padding:8px 8px 18px;background:var(--stamp);border-radius:2px}
+.stage .stamp .sti svg{width:84%;height:auto;filter:none}
+.stamp .val{position:absolute;left:7px;bottom:4px;font-family:var(--f-fr);font-weight:700;font-size:13px;line-height:1;color:#C8202F}
+.pm{position:absolute;z-index:3;right:max(8px,6%);top:20px;width:112px;height:60px;color:var(--pm);transform:rotate(-9deg);pointer-events:none}
+.pm text{font-family:var(--f-fr);font-weight:600;fill:currentColor}
+@media (prefers-color-scheme: light){.pm{mix-blend-mode:multiply}}
+.wcard{background:var(--surface);border-radius:var(--r-l);overflow:hidden;box-shadow:var(--lift)}
+.stage{position:relative;height:clamp(180px,54vw,240px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stage .pic{width:clamp(108px,34vw,150px);height:clamp(108px,34vw,150px);flex:none;position:relative;z-index:1;transform:rotate(-4deg);animation:stick .55s cubic-bezier(.3,1.5,.5,1)}
+.stage .pic svg{display:block;width:100%;height:100%;filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff) drop-shadow(0 8px 10px rgba(40,28,110,.22))}
+.face.back .stage .pic{animation:none}
+.stage .tag{position:absolute;left:16px;top:12px;font-size:var(--t-xs);font-weight:800;padding:4px 10px;border-radius:999px;background:var(--surface);color:var(--ink-2);box-shadow:0 1px 0 var(--line)}
+.stage .tag.m{color:var(--m)} .stage .tag.f{color:var(--f)}
+.iinfo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line)}
+.hwrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hwrow .hw{min-width:0}
+.iinfo .hw{font-size:clamp(30px,9vw,40px);line-height:1.12}
+.iinfo .hw.long{font-size:clamp(24px,7vw,31px)} .iinfo .hw.xl{font-size:clamp(20px,5.8vw,26px)}
+.irow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.mean{font-size:var(--t-xxl);font-weight:800;line-height:1.3}
+.fem{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:var(--t-s);font-weight:700}
+.fem .k{font-size:var(--t-xs);color:var(--muted)}
+.fem .hw{font-size:19px;color:var(--alt,var(--f))}
+.memo{font-size:var(--t-s);line-height:1.7;background:var(--surface-2);border-radius:var(--r-s);padding:9px 12px;font-weight:700;color:var(--ink-2)}
+.memo .k{font-size:var(--t-xs);color:var(--muted);margin-right:8px}
+/* 覚えるためのフック（つながり・まめ知識・ひとこと・使ってみよう） */
+.hooks{display:flex;flex-direction:column;background:var(--surface-2);border-radius:var(--r-m);padding:2px 14px;text-align:left}
+.hk{display:flex;flex-direction:column;gap:3px;padding:10px 0;min-width:0}
+.hk+.hk{border-top:1px solid var(--line-2)}
+.hk .k{display:flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--hkc,var(--muted));line-height:1.3}
+.hk .k .ui{width:15px;height:15px;flex:none;stroke-width:2.3}
+.hk p{font-size:var(--t-s);line-height:1.7;font-weight:700;color:var(--ink-2);overflow-wrap:anywhere}
+.hk.ln{--hkc:var(--primary)} .hk.fun{--hkc:var(--flame-d)} .hk.ex{--hkc:var(--ok-ink)} .hk.mn{--hkc:var(--primary)}
+.exrow{display:flex;align-items:center;gap:10px}
+.ext{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.ext .exf{font-family:var(--f-fr);font-weight:600;font-size:17px;line-height:1.35;color:var(--ink);overflow-wrap:anywhere}
+.ext .kana{font-size:var(--t-xs);letter-spacing:.04em;line-height:1.5}
+.ext .exj{font-size:var(--t-s);font-weight:700;color:var(--ink-2);line-height:1.5}
+.cardhooks{margin-top:14px;animation:slideUp .35s cubic-bezier(.3,1.1,.5,1) both}
+.cardhooks:empty{display:none}
+.fb .ft small.fbh{display:flex;gap:5px;margin-top:4px;font-size:var(--t-xs);line-height:1.55;font-weight:700;color:var(--ink-2)}
+.fb .ft small.fbh .ui{width:15px;height:15px;flex:none;margin-top:2px;color:var(--flame-d)}
+/* 文法・フレーズ */
+.pchead{display:flex;align-items:center;gap:8px;padding:10px 16px;background:var(--primary-soft);color:var(--primary);font-weight:800;font-size:var(--t-s);line-height:1.3}
+.pchead .pci{width:24px;height:24px;flex:none;display:grid;place-items:center}
+.pchead .pci svg{width:100%;height:100%}
+.pchead .pcu{margin-left:auto;font-size:var(--t-xs);color:var(--muted);font-weight:700;text-align:right}
+.phr{font-family:var(--f-fr);font-weight:600;font-size:clamp(23px,6.8vw,30px);line-height:1.25;overflow-wrap:anywhere;min-width:0}
+.pmean{font-size:var(--t-xl);font-weight:800;line-height:1.4}
+.gloss{display:flex;flex-wrap:wrap;gap:6px}
+.gl{display:inline-flex;flex-direction:column;align-items:flex-start;gap:1px;padding:5px 10px 6px;border-radius:6px;background:var(--surface-2);line-height:1.3;min-width:0}
+.gl b{font-family:var(--f-fr);font-weight:600;font-size:15px;color:var(--ink)}
+.gl small{font-size:11px;font-weight:700;color:var(--muted)}
+.gcard .iinfo{gap:10px}
+.gcard .gt{font-size:var(--t-l);font-weight:800;line-height:1.45}
+.gx{font-size:var(--t-s);line-height:1.75;font-weight:600;color:var(--ink-2)}
+.gtab{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden}
+.gr{display:flex;align-items:center;gap:10px;padding:8px 10px 8px 12px}
+.gr+.gr{border-top:1px solid var(--line)}
+.grt{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px}
+.grf{font-family:var(--f-fr);font-weight:600;font-size:17px;color:var(--ink);overflow-wrap:anywhere}
+.grt .kana{font-size:var(--t-xs);letter-spacing:.04em}
+.grj{flex-basis:100%;font-size:var(--t-xs);font-weight:700;color:var(--ink-2);line-height:1.5}
+.qja{font-size:var(--t-l);font-weight:800;line-height:1.45}
+.oans{min-height:66px;display:flex;flex-wrap:wrap;align-content:flex-start;align-items:center;gap:8px;padding:12px 2px 14px;border-bottom:1.5px solid var(--line-2)}
+.oans .ohint{color:var(--muted);font-size:var(--t-s);font-weight:700}
+.oend{font-family:var(--f-fr);font-weight:600;font-size:18px;color:var(--muted)}
+.obank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding-top:4px}
+.otile{appearance:none;border:1px solid var(--line-2);background:var(--surface);border-radius:8px;box-shadow:0 2px 0 var(--line);padding:7px 12px;min-height:44px;font-family:var(--f-fr);font-weight:600;font-size:17px;line-height:1.2;color:var(--ink);cursor:pointer;transition:transform .07s,box-shadow .07s}
+.otile:active:not(:disabled){transform:translateY(2px);box-shadow:0 0 0 var(--line)}
+.otile:disabled{cursor:default}
+.otile.used{background:var(--surface-2);border-color:var(--surface-2);color:transparent;box-shadow:none}
+.otile.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok-ink);box-shadow:0 2px 0 var(--ok)}
+.otile.ng{border-color:var(--ng);background:var(--ng-soft);color:var(--ng-ink);box-shadow:0 2px 0 var(--ng)}
+.psent{font-family:var(--f-fr);font-weight:600;font-size:21px;line-height:1.8;text-align:center;padding:4px 2px;overflow-wrap:anywhere}
+.blank{display:inline-block;min-width:3.2em;border-bottom:2px solid var(--line-2);color:var(--muted);text-align:center;padding:0 4px;line-height:1.35}
+.blank.on{border-color:var(--primary);color:var(--primary)}
+.blank.ok{border-color:var(--ok);color:var(--ok-ink)} .blank.ng{border-color:var(--ng);color:var(--ng-ink)}
+.opts.plist .opt{min-height:56px}
+.opts.plist .ot{font-family:var(--f-fr);font-weight:600;font-size:17px;line-height:1.35}
+.unit-g{font-size:var(--t-s);font-weight:700;opacity:.9;margin-top:-4px}
+.urow .ri.ic{background:var(--surface-2)}
+.urow .ri.ic svg{width:28px;height:28px}
+.urow .ust{font-family:var(--f-fr);font-weight:600;color:var(--ink-2);font-size:var(--t-m);flex:none;font-variant-numeric:tabular-nums;white-space:nowrap}
+.urow .ust small{display:inline;font-size:var(--t-xs);color:var(--muted)}
+.urow .ust .star svg{width:20px;height:20px;fill:var(--gold);display:block}
+.prow{display:flex;align-items:center;gap:6px;padding:4px 12px 4px 4px;border-radius:var(--r-m)}
+.prow-main{appearance:none;border:0;background:none;flex:1;min-width:0;display:flex;align-items:center;gap:10px;text-align:left;padding:8px 6px;cursor:pointer;color:inherit;font:inherit}
+.prow .sd{width:9px;height:9px;border-radius:50%;flex:none;background:var(--surface);box-shadow:inset 0 0 0 2px var(--line-2)}
+.prow .sd.ok{background:var(--ok);box-shadow:none} .prow .sd.ng{background:var(--ng);box-shadow:none}
+.prt{display:flex;flex-direction:column;min-width:0;gap:1px}
+.prf{font-family:var(--f-fr);font-weight:600;font-size:16.5px;line-height:1.35;color:var(--ink);overflow-wrap:anywhere}
+.prt .kana{font-size:11.5px;letter-spacing:.04em}
+.prj{font-size:var(--t-xs);font-weight:700;color:var(--ink-2);line-height:1.5}
+.prow.unseen .prf{color:var(--ink-2)}
+@media (max-width:439px){.etabs .in[style*="--n:5"] .ti{display:none}}
+/* 旅のまめ知識 */
+.tipcard{width:100%;text-align:left}
+.tipcard .stage{height:clamp(150px,44vw,200px)}
+.tipcard .stage .pic{width:clamp(96px,28vw,124px);height:clamp(96px,28vw,124px)}
+.tipcard .iinfo{gap:10px}
+.tiph{display:flex;align-items:center;gap:8px}
+.tiph .tpn{font-family:var(--f-fr);font-weight:600;font-size:clamp(22px,6.4vw,28px);line-height:1.2;overflow-wrap:anywhere;min-width:0}
+.tipsub{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.tipsub .tja{font-size:var(--t-l);font-weight:800;line-height:1.4}
+.tiphd{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:-6px}
+.tiphd h2{font-size:var(--t-m);display:flex;align-items:center;gap:6px}
+.tiphd .new{font-family:var(--f-fr);font-size:12px;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--flame);border-radius:999px;padding:1px 8px;line-height:1.6}
+.tiphd .cnt{font-size:var(--t-xs);font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.done-tip{animation:popIn .5s .35s backwards}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:12px;text-align:left;min-height:118px}
+.tt .tti{width:44px;height:44px;flex:none}
+.tt b{font-size:var(--t-s);font-weight:800;line-height:1.35}
+.tt small{font-family:var(--f-fr);font-size:12px;color:var(--muted);font-weight:500;line-height:1.3;overflow-wrap:anywhere}
+.tt .tti.ph{width:100%;height:auto;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:var(--surface-2);display:grid;place-items:center}
+.tt .tti.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tt .tti.ph svg{display:none;width:44px;height:44px}
+.tt .tti.ph.noimg img{display:none} .tt .tti.ph.noimg svg{display:block}
+.tipstage .tpfb{display:none}
+.tipstage.noimg .tphoto,.tipstage.noimg .tpcred{display:none}
+.tipstage.noimg .tpfb{display:block}
+.tphoto{position:relative;margin:0;height:clamp(180px,56vw,250px);overflow:hidden;background:var(--surface-2)}
+.tphoto img{display:block;width:100%;height:100%;object-fit:cover}
+.tphoto .tag{position:absolute;left:12px;top:12px;font-size:var(--t-xs);font-weight:800;padding:4px 10px;border-radius:999px;background:var(--surface);color:var(--ink-2);box-shadow:0 1px 0 var(--line)}
+.tpcred{font-size:11px;color:var(--muted);text-align:right;padding:5px 14px 0;line-height:1.4}
+.tpcred a{color:inherit}
+.tt.lock{background:var(--surface-2);box-shadow:none;border-color:transparent;cursor:default}
+.tt.lock .tti{color:var(--muted);display:grid;place-items:center;border-radius:12px;background:var(--surface)}
+.tt.lock .tti .ui{width:22px;height:22px}
+.tt.lock b,.tt.lock small{color:var(--muted)}
+.say{appearance:none;flex:none;width:46px;height:46px;padding:0;border-radius:50%;border:0;background:var(--primary);color:var(--primary-ink);display:inline-grid;place-items:center;cursor:pointer;box-shadow:0 2px 0 var(--primary-d);transition:transform .07s,box-shadow .07s}
+.say svg{width:24px;height:24px}
+.say:active{transform:translateY(2px);box-shadow:0 0 0 var(--primary-d)}
+.say.on .w{animation:wave .9s ease-in-out infinite}.say.on .w2{animation-delay:.2s}
+.say.sm{width:34px;height:34px;box-shadow:0 1px 0 var(--primary-d)} .say.sm svg{width:18px;height:18px}
+.say.lg{width:64px;height:64px;box-shadow:0 3px 0 var(--primary-d)} .say.lg svg{width:32px;height:32px}
+@keyframes wave{0%,100%{opacity:1}50%{opacity:.25}}
+/* match */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match .col{display:grid;gap:10px;align-content:start}
+.mt{min-height:58px;padding:8px 10px;font-weight:800;font-size:var(--t-m);line-height:1.3;display:flex;align-items:center;justify-content:center;text-align:center;gap:8px;min-width:0;transition:transform .07s,opacity .3s}
+.mt .hw{font-size:18px}
+.mt.sel{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary),0 2px 0 var(--primary);background:var(--primary-soft)}
+.mt.got{border-color:var(--ok);background:var(--ok-soft);box-shadow:inset 0 0 0 1px var(--ok),0 2px 0 var(--ok);opacity:.4}
+.mt.bad{border-color:var(--ng);background:var(--ng-soft);box-shadow:inset 0 0 0 1px var(--ng),0 2px 0 var(--ng);animation:shake .4s}
+/* flip card */
+.scene{perspective:1400px}
+.fcard{display:grid;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.75,.2,1);cursor:pointer}
+.fcard.flipped{transform:rotateY(180deg);cursor:default}
+.face{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:var(--r-l);overflow:hidden;min-width:0;box-shadow:var(--lift);background-color:var(--surface)}
+.face.back{transform:rotateY(180deg);display:block}
+/* iPhone の Safari は、中に重なり順（z-index）のある部品があると backface-visibility を無視して
+   うら側に表の面が鏡写しで透けるため、回転の途中で見えない方の面をはっきり隠す */
+.face{transform-style:flat;transition:visibility 0s .12s}
+.fcard.flipped .face.front,.fcard:not(.flipped) .face.back{visibility:hidden}
+.face.front{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;min-height:340px;padding:28px 18px 22px;-webkit-user-select:none;user-select:none}
+.face.front.shop{padding:86px 34px 26px}
+.face.front.post{padding:40px 22px 24px}
+.face.front .pm{top:16px;right:12px;width:96px;height:52px}
+.face.front .hw,.face.front .kana,.face.front .gp,.face.front .say,.face.front .hint{position:relative;z-index:2}
+.face.front .hw{font-size:clamp(38px,11vw,54px);line-height:1.1}
+.face.front .hw.long{font-size:clamp(28px,8.4vw,40px)} .face.front .hw.xl{font-size:clamp(23px,6.6vw,32px)}
+.face.front .say{margin-top:8px}
+.face.front .hint{font-size:var(--t-xs);color:var(--muted);font-weight:700;margin-top:4px}
+/* answer bar */
+.lfoot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--bg);box-shadow:0 -1px 0 var(--line);
+  padding:14px max(16px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));transition:background .2s}
+.lfoot .in{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.lfoot .btns{display:grid;grid-template-columns:1fr;gap:10px}
+.lfoot .btns.two{grid-template-columns:1fr 1fr}
+.lfoot.ok{background:var(--ok-soft);box-shadow:none}
+.lfoot.ng{background:var(--ng-soft);box-shadow:none}
+.fb{display:flex;align-items:center;gap:12px;animation:slideUp .28s cubic-bezier(.3,1.2,.5,1) both}
+.fb .coco{--s:56px}
+.fb .ft{min-width:0;display:flex;flex-direction:column;gap:1px}
+.fb .ft b{font-size:var(--t-xl);font-weight:800;line-height:1.3}
+.fb .ft .fr{font-family:var(--f-fr);font-weight:600}
+.lfoot.ok .ft{color:var(--ok-ink)} .lfoot.ng .ft{color:var(--ng-ink)}
+.fb .ft small{font-size:var(--t-s);font-weight:700;color:var(--ink)}
+.fb .ft small .hw{font-size:var(--t-m)}
+.lesson-pad{height:150px}
+/* finish */
+.finish{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;padding-top:28px}
+.finish .coco{--s:128px}
+.finish h1{font-size:var(--t-xxl)}
+.finish .sub{margin-top:-10px;font-family:var(--f-fr);font-weight:500;font-size:var(--t-l);color:var(--muted)}
+.results{width:100%;display:grid;grid-template-columns:repeat(3,1fr);padding:14px 4px}
+.results div{display:flex;flex-direction:column;align-items:center;gap:2px;animation:popIn .45s backwards}
+.results div+div{border-left:1px solid var(--line)}
+.results div:nth-child(2){animation-delay:.1s} .results div:nth-child(3){animation-delay:.2s}
+.results b{font-family:var(--f-fr);font-weight:600;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--c)}
+.results b small{font-family:var(--f-body);font-size:var(--t-xs);font-weight:800;margin-left:1px}
+.results span{font-size:var(--t-xs);font-weight:700;color:var(--muted)}
+.streakbox{width:100%;padding:20px 16px 16px;display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--flame-soft)}
+.streakbox .bigf{width:72px;height:72px;animation:flicker 1.6s ease-in-out infinite}
+.streakbox .sn{font-family:var(--f-fr);font-size:48px;font-weight:600;line-height:1;color:var(--flame-d)}
+.streakbox .sl{font-weight:800;color:var(--flame-d)}
+.streakbox .week{width:100%;max-width:330px;border-top-color:rgba(255,138,31,.18);margin-top:8px}
+.streakbox .wd:not(.met) .dc{background:var(--surface)}
+.goalline{width:100%;padding:14px 16px;display:flex;align-items:center;gap:14px;text-align:left}
+.goalline b{display:block;font-size:var(--t-m);font-weight:800}
+.goalline small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700}
+.newb{width:100%;display:flex;flex-direction:column;gap:10px}
+.newb h2{font-size:var(--t-m);text-align:left}
+.nb{display:flex;align-items:center;gap:12px;padding:12px 14px;text-align:left;background:var(--gold-soft);border-radius:var(--r-m);animation:popIn .55s backwards}
+.nb .bi{width:46px;height:46px;flex:none}
+.nb b{display:block;font-size:var(--t-m);font-weight:800} .nb small{display:block;font-size:var(--t-xs);color:var(--ink-2);font-weight:700}
+/* modal & toast */
+.modal{position:fixed;inset:0;z-index:40;background:var(--scrim);display:flex;align-items:flex-end;justify-content:center;animation:fade .2s}
+.msheet{background:var(--bg);width:100%;max-width:560px;border-radius:20px 20px 0 0;max-height:92vh;overflow:auto;
+  padding:20px max(16px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:14px;animation:slideUp .3s cubic-bezier(.3,1.1,.5,1)}
+.msheet h2{font-size:var(--t-l)}
+.msheet>p{color:var(--muted);font-weight:700;font-size:var(--t-s)}
+.toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:45;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:800;font-size:var(--t-s);display:flex;align-items:center;gap:8px;max-width:calc(100% - 32px);animation:slideDown .3s}
+.toast .ti{width:24px;height:24px;flex:none}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}
+@keyframes popIn{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes stick{0%{transform:rotate(-14deg) scale(.6);opacity:0}100%{transform:rotate(-4deg) scale(1);opacity:1}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+@keyframes slideUp{from{transform:translateY(24px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes slideDown{from{transform:translate(-50%,-16px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes flicker{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(1.06,1.1) rotate(-3deg)}60%{transform:scale(.97,1.03) rotate(2deg)}}
+/* ---------- inside 旅のしおり (html.embed): the trip app owns the bottom tab bar, so our tabs sit at the top ---------- */
+html.embed body{padding-block:8px 0}
+html.embed #tabbar{display:none}
+html.embed #view{padding-bottom:32px}
+.etabs{position:sticky;top:0;z-index:15;margin:-12px calc(-1 * max(16px,env(safe-area-inset-left,0px))) -10px;padding:8px max(16px,env(safe-area-inset-left,0px));background:var(--bg)}
+.etabs .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:4px;padding:4px;border-radius:12px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.etabs button{appearance:none;border:0;background:none;border-radius:9px;min-height:40px;padding:6px 2px;display:flex;align-items:center;justify-content:center;gap:4px;cursor:pointer;font-size:12.5px;font-weight:800;color:var(--muted);letter-spacing:.03em;white-space:nowrap;min-width:0}
+.etabs .ti{width:20px;height:20px;flex:none}
+.etabs button[aria-current="page"]{background:var(--primary-soft);color:var(--primary)}
+.etabs button[aria-current="page"] .ui{stroke-width:2.4}
+/* course switch: the logo becomes a button when the trip app offers more than one language */
+.lbtn{appearance:none;border:0;background:none;padding:0;color:inherit;font:inherit;cursor:pointer;display:flex;align-items:center;gap:8px;min-width:0}
+.lchip{display:inline-flex;align-items:center;gap:2px;padding:6px 6px 6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line-2);box-shadow:0 2px 0 var(--line);font-family:var(--f-body);font-size:var(--t-m);font-weight:800;letter-spacing:.02em;line-height:1.2;white-space:nowrap;transition:transform .07s,box-shadow .07s}
+.lchip .ui{width:20px;height:20px;color:var(--muted)}
+.lbtn:active .lchip{transform:translateY(2px);box-shadow:0 0 0 var(--line)}
+.crow .ri{background:var(--surface-2);overflow:hidden;width:48px;height:48px;border-radius:12px}
+.crow .ri svg{width:40px;height:40px;margin-top:6px}
+.crow[aria-current]{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary),0 2px 0 var(--primary)}
+.crow .cur{font-size:var(--t-xs);font-weight:800;color:var(--primary);white-space:nowrap}
+/* みんな: flat list of the trip members */
+.team{padding:2px 16px}
+.tm{display:flex;align-items:center;gap:12px;padding:13px 0}
+.tm+.tm{border-top:1px solid var(--line)}
+.tm .av{width:42px;height:42px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;font-size:var(--t-m);flex:none;line-height:1}
+.tm .tmn{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.tm .tmn b{display:flex;align-items:center;gap:6px;font-size:var(--t-m);font-weight:800;line-height:1.35;min-width:0}
+.tm .tmn b span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.tm .you{font-size:11px;font-weight:800;line-height:1.6;color:var(--primary);background:var(--primary-soft);border-radius:999px;padding:0 8px;flex:none}
+.tm .tmn small{font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.4}
+.tm .tmn .bar{margin-top:3px}
+.tm.none .av{filter:grayscale(.6);opacity:.55}
+.tm .tmc{display:flex;flex-direction:column;align-items:flex-end;gap:3px;flex:none;min-width:64px;line-height:1}
+.tm .tmc small{font-size:11px;font-weight:800;color:var(--muted)}
+.tm .tmc b{font-family:var(--f-fr);font-weight:600;font-size:26px;color:var(--ink);font-variant-numeric:tabular-nums}
+.tm .tmc b i{font-style:normal;font-family:var(--f-body);font-size:var(--t-xs);font-weight:800;margin-left:2px}
+.tm.none .tmc b{color:var(--muted)}
+/* まとまった一覧：1つの枠の中に、線で区切った行を並べる（行ごとの箱はやめる） */
+.list.grp{gap:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);box-shadow:0 2px 0 var(--line);overflow:hidden}
+.list.grp>.tap,.list.grp>.panel{border:0;border-radius:0;box-shadow:none;background:transparent}
+.list.grp>*+*{border-top:1px solid var(--line)!important}
+.list.grp>.tap:active:not(:disabled){transform:none;background:var(--surface-2)}
+.cats .row{min-height:58px;padding:10px 14px}
+.cats .cti{width:32px;height:32px;flex:none}
+.cats .rt2{display:flex;flex-direction:column;gap:7px}
+.cats .rt2 .bar{max-width:240px}
+.cats .cn{flex:none;font-size:var(--t-s);color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cats .cn .star{display:inline-flex;align-items:center;gap:4px;color:var(--gold-ink)}
+.cats .cn .star svg{width:14px;height:14px;fill:currentColor;stroke:none}
+.cats .mastered .bar i{background:var(--gold)}
+/* 完全に覚えた（もう出さない） */
+.lfoot .btns.mst{grid-template-columns:auto 1fr}
+.lfoot .btns.mst .b3.ghost{padding:8px 14px;font-size:var(--t-s);letter-spacing:.02em}
+.mstlink{appearance:none;border:0;background:none;align-self:center;font:inherit;font-size:var(--t-s);font-weight:700;color:var(--ink-2);text-decoration:underline;text-underline-offset:3px;padding:2px 6px;margin-bottom:-4px;cursor:pointer}
+.wt .sd.done,.legend i.done{background:var(--gold);box-shadow:0 0 0 2px var(--gold-soft)}
+.wrec{font-size:var(--t-s);color:var(--muted);font-weight:700;margin-top:-6px}
+.wrec b{color:var(--ink)}
+/* 思い出すレッスン：書いて答える・日本語→外国語のカード */
+.bubble.tq{align-items:center;gap:12px}
+.tq .tqi{width:44px;height:44px;flex:none}
+.tq .tqt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+.tq .qja{font-size:var(--t-xl)}
+.tbox{margin-top:2px}
+.tin{width:100%;font-family:var(--f-fr);font-weight:600;font-size:24px;line-height:1.2;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-m);padding:14px 16px;box-shadow:0 2px 0 var(--line);-webkit-appearance:none;appearance:none}
+.tin:focus{outline:none;border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary),0 2px 0 var(--primary)}
+.tin::placeholder{color:var(--muted);font-family:var(--f-body);font-weight:700;font-size:var(--t-m)}
+.tbox.ok .tin{border-color:var(--ok);background:var(--ok-soft);color:var(--ok-ink);box-shadow:inset 0 0 0 1px var(--ok)}
+.tbox.ng .tin{border-color:var(--ng);background:var(--ng-soft);color:var(--ng-ink);box-shadow:inset 0 0 0 1px var(--ng);text-decoration:line-through;text-decoration-thickness:2px}
+.tin:disabled{opacity:1;-webkit-text-fill-color:currentColor}
+.tnote{font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.6}
+.face.front.rface{gap:12px}
+.rface .rpic{width:clamp(96px,30vw,124px);height:clamp(96px,30vw,124px);position:relative;z-index:2;transform:rotate(-4deg);filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff) drop-shadow(0 8px 10px rgba(40,28,110,.22))}
+.rface .rpic svg{display:block;width:100%;height:100%}
+.rface .rja{position:relative;z-index:2;font-size:var(--t-xxl);font-weight:800;line-height:1.3;color:var(--ink)}
+.face.front.rface .gp{position:relative;z-index:2}
+.unit .b3 small{font-size:var(--t-xs);font-weight:700;opacity:.8;letter-spacing:.02em}
+.unit-alt{appearance:none;border:0;background:none;color:var(--unit-ink);opacity:.92;font:inherit;font-size:var(--t-s);font-weight:700;text-decoration:underline;text-underline-offset:3px;padding:4px 0 0;cursor:pointer;align-self:center}
+/* みんなで早押し：1台をテーブルに置いて、2〜4人で囲む */
+.bz-red{--sc:#E5484D;--sd:#B3303A;--si:#FFFFFF}
+.bz-blue{--sc:#2F6FEB;--sd:#1F4FB5;--si:#FFFFFF}
+.bz-green{--sc:#1E9E5A;--sd:#127243;--si:#FFFFFF}
+.bz-yellow{--sc:#F4B41E;--sd:#B98300;--si:#3B2A00}
+html.bzon,html.bzon body{overflow:hidden;overscroll-behavior:none}
+.bz{position:fixed;inset:0;z-index:30;background:var(--bg);display:flex;flex-direction:column;
+  padding:max(10px,env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px));
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+.bzh{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
+.bzh.top{transform:rotate(180deg)}
+.bzqa{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:4px 2px;overflow:hidden}
+.bzrow{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:10px}
+.bzb{appearance:none;border:0;border-radius:18px;min-height:clamp(78px,13vh,112px);padding:10px 14px 12px;background:var(--sc);color:var(--si);box-shadow:0 5px 0 var(--sd);
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:2px;font:inherit;text-align:left;cursor:pointer;position:relative;min-width:0;
+  touch-action:manipulation;transition:transform .06s,box-shadow .06s,opacity .15s,filter .15s}
+.bzb:active{transform:translateY(4px);box-shadow:0 1px 0 var(--sd)}
+.bzb .bzn{font-weight:800;font-size:var(--t-m);line-height:1.25;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bzb .bzs{font-weight:800;font-size:var(--t-s);line-height:1}
+.bzb .bzs b{font-family:var(--f-fr);font-size:32px;font-weight:600;margin-right:2px;letter-spacing:-.01em}
+.bzb .bzk{position:absolute;right:12px;bottom:12px;font-size:var(--t-xs);font-weight:800;opacity:.85;letter-spacing:.08em}
+.bzb.dim{opacity:.38;filter:saturate(.6)}
+.bzb.lock{background:var(--surface-2);color:var(--muted);box-shadow:0 5px 0 var(--line-2)}
+.bzb.on{box-shadow:0 0 0 3px var(--bg),0 0 0 7px var(--sc),0 5px 0 var(--sd);animation:bzpulse .9s ease-in-out infinite alternate}
+.bzb.win{box-shadow:0 0 0 3px var(--bg),0 0 0 7px var(--gold),0 5px 0 var(--sd)}
+@keyframes bzpulse{to{filter:brightness(1.12)}}
+.bzmid{position:relative;height:0;margin:9px 4px;border-top:2px dashed var(--line-2)}
+.bzquit{appearance:none;border:0;position:absolute;left:50%;top:0;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--surface);color:var(--muted);
+  box-shadow:0 0 0 1px var(--line-2),0 2px 0 var(--line-2);display:grid;place-items:center;cursor:pointer;z-index:2}
+.bzquit svg{width:20px;height:20px}
+.bz.side .bzquit{left:auto;right:max(10px,env(safe-area-inset-right,0px));top:max(10px,env(safe-area-inset-top,0px));transform:none}
+.bzno{font-size:var(--t-xs);font-weight:800;color:var(--muted);letter-spacing:.06em}
+.bzbig{font-size:var(--t-xl);font-weight:800;color:var(--ink-2)}
+.bzword{font-family:var(--f-fr);font-weight:600;line-height:1.15;color:var(--ink);overflow-wrap:anywhere;min-height:1.2em;max-width:100%}
+.bzword.mini{font-size:24px;color:var(--ink-2);min-height:0}
+.bzword.s1{font-size:48px}.bzword.s2{font-size:40px}.bzword.s3{font-size:32px}.bzword.s4{font-size:25px}
+.bzword .caret{display:inline-block;width:3px;height:.85em;margin-left:4px;border-radius:2px;background:var(--primary);vertical-align:-.06em;animation:bzblink 1s steps(1) infinite}
+@keyframes bzblink{50%{opacity:0}}
+.bzbar{width:min(240px,78%);height:6px;border-radius:999px;background:var(--surface-2);overflow:hidden;flex:none}
+.bzbar i{display:block;height:100%;border-radius:inherit;background:var(--muted);transform-origin:left center;animation:bzt var(--d) linear forwards}
+.bzbar.t i{background:var(--ng)}
+@keyframes bzt{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.bzhint{font-size:var(--t-xs);font-weight:700;color:var(--muted)}
+.bzwho{font-weight:800;font-size:var(--t-m);color:var(--ink)}
+.bzwho.c{color:var(--sd)}
+.bz-yellow.bzwho.c{color:#9A6B00}
+.bzch{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:420px}
+.bzch .tap{min-height:50px;padding:8px 10px;font:inherit;font-weight:800;font-size:var(--t-m);line-height:1.3;color:var(--ink);display:flex;align-items:center;justify-content:center;text-align:center}
+.bzmark{width:56px;height:56px;line-height:0;flex:none}
+.bzmark svg{width:100%;height:100%}
+.bzmark.ok{color:var(--ok)}.bzmark.ng{color:var(--ng)}
+.bzans .hw{font-size:34px}
+.bzja{font-size:var(--t-l);font-weight:800;color:var(--ink-2)}
+@media (max-height:620px){.bzword.s1{font-size:40px}.bzword.s2{font-size:34px}.bzmark{width:42px;height:42px}.bzword.mini{display:none}.bzans .hw{font-size:28px}.bzb{min-height:72px}.bzb .bzs b{font-size:26px}.bzch .tap{min-height:44px}}
+/* 早押し：遊ぶ前の設定・結果 */
+.bzhd{display:flex;align-items:center;gap:6px}
+.bzhd h1{font-size:var(--t-l)}
+.bzpanel{padding:4px 16px}
+.bzseats{display:flex;gap:14px;align-items:center;padding:12px 0 14px;border-top:1px solid var(--line)}
+.bzmap{flex:none;width:86px;height:124px;border-radius:16px;border:2px solid var(--line-2);background:var(--surface-2);display:flex;flex-direction:column;justify-content:space-between;padding:7px 6px}
+.bzmap .r{display:flex;justify-content:space-around;gap:2px}
+.bzmap .bzdot{width:22px;height:22px;font-size:10px}
+.bzdot{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--sc);color:var(--si);font-size:11px;font-weight:800;flex:none}
+.bzsl{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.bzseat{display:flex;align-items:center;gap:8px;min-width:0}
+.bzseat .bzpos{font-size:var(--t-xs);font-weight:800;color:var(--ink-2);width:5.2em;flex:none;line-height:1.3}
+.bzsel{flex:1;min-width:0;font:inherit;font-size:16px;font-weight:700;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-s);padding:7px 8px;appearance:auto}
+.bzrules{margin:0;padding-left:1.2em;font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.7}
+.bzrank{display:flex;flex-direction:column}
+.bzr{display:flex;align-items:center;gap:12px;padding:12px 16px}
+.bzr+.bzr{border-top:1px solid var(--line)}
+.bzr .no{width:2.2em;font-family:var(--f-fr);font-weight:600;font-size:var(--t-l);color:var(--muted);flex:none}
+.bzr.top .no{color:var(--gold-ink)}
+.bzr .nm{flex:1;min-width:0;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bzr .pt{font-family:var(--f-fr);font-weight:600;font-size:var(--t-xl)}
+.bzr .pt small{font-family:var(--f-body);font-size:var(--t-xs);font-weight:800;margin-left:2px;color:var(--muted)}
+.bzwin{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.bzwin .coco{--s:96px}
+.bzwin h2{font-size:var(--t-xl)}
+.bzwin p{font-weight:800;color:var(--ink-2)}
+.bzlog .bzl{display:flex;align-items:center;gap:10px;padding:10px 14px}
+.bzlog .bzl+.bzl{border-top:1px solid var(--line)}
+.bzlog .bzl .hw{font-size:var(--t-l)}
+.bzlog .bzl .ja{flex:1;min-width:0;font-weight:700;font-size:var(--t-s);color:var(--ink-2)}
+.bzlog .bzl .bzdot{width:22px;height:22px;font-size:10px}
+.bzlog .bzl .bzdot.none{background:var(--surface-2);color:var(--muted)}
+/* 旅のまめ知識：写真を選ぶ */
+.tphoto .tpchg{position:absolute;right:10px;bottom:10px;appearance:none;border:0;display:inline-flex;align-items:center;gap:5px;padding:6px 11px 6px 9px;border-radius:999px;background:rgba(20,16,40,.62);color:#fff;font:inherit;font-size:var(--t-xs);font-weight:700;line-height:1.2;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.tphoto .tpchg .ui{width:15px;height:15px}
+.tipstage>.tpcred .linkbtn{font-size:var(--t-xs)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pcand{appearance:none;border:0;padding:0;border-radius:var(--r-s);overflow:hidden;aspect-ratio:4/3;background:var(--surface-2);cursor:pointer;position:relative}
+.pcand img{display:block;width:100%;height:100%;object-fit:cover}
+.pcand.on{box-shadow:0 0 0 3px var(--primary)}
+.pcand:active{opacity:.75}
+.pmore{grid-column:1/-1;justify-self:center;padding:6px 0}
+.pphint{grid-column:1/-1;font-size:var(--t-s);color:var(--muted);font-weight:700;padding:18px 0;text-align:center}
+.ppurl{display:flex;flex-direction:column;gap:6px}
+.ppurl label{font-size:var(--t-xs);font-weight:800;color:var(--ink-2)}
+.ppurl-row{display:flex;gap:8px}
+.ppurl input{flex:1;min-width:0;font:inherit;font-size:16px;font-weight:500;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-s);padding:10px 12px}
+.ppurl input:focus{outline:2px solid var(--primary);outline-offset:0;border-color:transparent}
+.ppurl .b3{min-height:46px;padding:8px 16px}
+.ppact{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ppact .b3{min-height:46px;padding:8px 18px}
+.ppact .sp{flex:1}
+/* language theme (from the build) */
+/* エド・シーランの曲名で英語：色（緑＝アルバム「×」）。画面の部品は reader/reader.css
+   文字に使う緑は --pt（白い地で読みやすい、こい緑） */
+:root{--primary:#1C7F45;--primary-d:#125E31;--primary-ink:#FFFFFF;--primary-soft:#E2F4E8;--pt:#17703C}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--primary:#5FD08C;--primary-d:#2E9E5B;--primary-ink:#0B2416;--primary-soft:#173A26;--pt:#6FDB9A}}
+:root[data-theme="dark"]{--primary:#5FD08C;--primary-d:#2E9E5B;--primary-ink:#0B2416;--primary-soft:#173A26;--pt:#6FDB9A}
+/* 曲名で読む英語（読みもの）の画面の部品。ビートルズ・エド・シーランで共通
+   色（--primary など）と、文字に使う色 --pt は、コースごとの css（beatles/beatles.css・ed/ed.css）で決める */
+.bubble .fr,.crow .cur{color:var(--pt)}
+.hk.mn{--hkc:var(--pt)} .hk.gm{--hkc:var(--m)} .hk.st{--hkc:var(--ok-ink)} .hk.tk{--hkc:var(--primary-d)}
+#view{display:flex;flex-direction:column;gap:18px;padding-bottom:28px}
+.bnote{margin-top:-6px}
+
+/* 一覧の小さな絵（写真があれば写真） */
+.bth{position:relative;width:52px;height:52px;flex:none;border-radius:12px;background:var(--primary-soft);display:grid;place-items:center;overflow:hidden}
+.bth svg{width:34px;height:34px}
+.bth img{display:none}
+.bth.ph img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bth.ph svg{visibility:hidden}
+.row .rt2 b{display:block;line-height:1.35}
+.row .rt2 b.en{font-family:var(--f-fr);font-weight:600;font-size:var(--t-m)}
+.row .rt2 small{display:block;font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.5}
+.row .chev{width:18px;height:18px;color:var(--muted);flex:none}
+
+/* 曲の一覧＝年表（時代ごと） */
+.btl{display:flex;flex-direction:column;gap:14px}
+.bera{display:flex;flex-direction:column;gap:8px}
+.tle{position:relative;display:flex;align-items:center;gap:12px;padding:6px 4px;width:100%;text-align:left;background:none;border:0;box-shadow:none}
+.tld{position:relative;z-index:1;width:44px;height:44px;flex:none;border-radius:50%;background:var(--surface);box-shadow:0 0 0 3px var(--ec),0 0 0 6px var(--bg);display:grid;place-items:center}
+.tld svg{width:26px;height:26px}
+.tlb{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.tly{font-size:11.5px;font-weight:800;color:var(--ec);letter-spacing:.02em}
+.tlb b{font-size:var(--t-m);font-weight:800;line-height:1.35}
+.tlb>small{font-size:var(--t-xs);color:var(--muted);font-weight:700;line-height:1.5}
+.tle .chev{width:18px;height:18px;color:var(--muted);flex:none}
+.bsongs{border-left:3px solid var(--ec)!important}
+.erah{display:flex;align-items:center;gap:14px}
+.erah .tld{width:54px;height:54px;box-shadow:0 0 0 3px var(--ec),0 0 0 6px var(--bg)}
+.erah .tld svg{width:34px;height:34px}
+.erah h2{font-size:var(--t-xl)}
+.erah .tly{font-size:var(--t-xs)}
+.erad{font-size:var(--t-s);line-height:1.85;font-weight:700;color:var(--ink-2);background:var(--surface);border-radius:var(--r-m);padding:12px 14px}
+
+/* 曲・場所の絵（写真がないとき） */
+.bstage{position:relative;height:clamp(150px,44vw,200px);display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 55%,var(--primary-soft) 0 38%,transparent 39%),repeating-linear-gradient(-45deg,var(--surface-2) 0 10px,var(--surface) 10px 20px)}
+.bstage .tag,.bphoto .tag{position:absolute;left:14px;top:12px;font-size:var(--t-xs);font-weight:800;padding:4px 10px;border-radius:999px;background:var(--surface);color:var(--ink-2);box-shadow:0 1px 0 var(--line)}
+.bpic{width:clamp(90px,26vw,116px);height:clamp(90px,26vw,116px)}
+.bpic svg{display:block;width:100%;height:100%}
+.bphoto .bfb{display:none}
+.bphoto.noimg .tphoto,.bphoto.noimg .tpcred{display:none}
+.bphoto.noimg .bfb{display:block}
+
+/* 曲の読みもの */
+.bsong .iinfo{gap:10px}
+.bsera{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-xs);font-weight:800;color:var(--ink-2)}
+.bsera i{width:9px;height:9px;border-radius:50%;background:var(--ec)}
+.bline{font-family:var(--f-fr);font-weight:600;font-size:clamp(26px,7.6vw,36px);line-height:1.15;letter-spacing:.005em;overflow-wrap:anywhere;min-width:0;flex:1}
+.tiph{display:flex;align-items:center;gap:10px}
+.kana{font-size:var(--t-s);color:var(--muted);font-weight:700}
+.bparts{display:flex;flex-wrap:wrap;gap:6px}
+.bpart{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 12px 5px;border-radius:10px;background:var(--primary-soft);min-width:52px}
+.bpart b{font-family:var(--f-fr);font-weight:600;font-size:var(--t-l);line-height:1.2;color:var(--ink)}
+.bpart small{font-size:11px;font-weight:800;color:var(--pt);line-height:1.4;white-space:nowrap}
+.blit{font-size:var(--t-l);font-weight:800;line-height:1.5}
+.ytl{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:4px;text-decoration:none;min-height:50px}
+.ytl .ui{width:22px;height:22px;flex:none}
+.ytl small{font-size:var(--t-xs);font-weight:700;letter-spacing:0}
+.back .ui{width:18px;height:18px}
+
+/* 前の曲・次の曲 */
+.bnav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bnv{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 14px;min-height:62px;text-align:left}
+.bnv.nx{align-items:flex-end;text-align:right}
+.bnv small{display:flex;align-items:center;gap:2px;font-size:var(--t-xs);font-weight:800;color:var(--muted)}
+.bnv small .ui{width:14px;height:14px}
+.bnv b{font-family:var(--f-fr);font-weight:600;font-size:var(--t-s);line-height:1.3}
+/* 写真を入れる（メンバーが入れた写真。しおりの中で開いたときだけボタンが出る） */
+.bstage .tpchg{position:absolute;right:10px;bottom:10px;appearance:none;border:0;display:inline-flex;align-items:center;gap:5px;padding:6px 11px 6px 9px;border-radius:999px;background:rgba(20,16,40,.62);color:#fff;font:inherit;font-size:var(--t-xs);font-weight:700;line-height:1.2;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.bstage .tpchg .ui{width:15px;height:15px}
+.ppup .b3{min-height:46px;display:flex;align-items:center;justify-content:center;gap:8px}
+.ppup .b3 .ui{width:18px;height:18px}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+
+<main id="view" aria-live="off"></main>
+<div id="layer"></div>
+<p class="sr" aria-live="polite" id="live"></p>
+
+<script>
+const RAW={};
+const ICONS={"a-button-blood-type":"<g fill=\"none\"><path fill=\"#f92f60\" d=\"M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z\"/><path fill=\"#fff\" d=\"M17.537 8.778a1.75 1.75 0 0 0-3.248.018L9.107 21.918a1.75 1.75 0 1 0 3.255 1.286l.704-1.782a.13.13 0 0 1 .116-.08h5.613c.05 0 .097.032.116.079l.734 1.8a1.75 1.75 0 1 0 3.241-1.32zm-.155 8.893a.125.125 0 0 1-.116.172h-2.603a.125.125 0 0 1-.116-.171l1.28-3.244a.125.125 0 0 1 .233-.001z\"/></g>","brick":"<g fill=\"none\"><path fill=\"#d3d3d3\" d=\"M2 5a3 3 0 0 1 3-3h22a3 3 0 0 1 3 3v22a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\"/><path fill=\"#ff6723\" d=\"M2 15h12a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1H2zm0 8v-6h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1zm13 7v-4a1 1 0 0 0-1-1H2v2a3 3 0 0 0 3 3zm15-5H18a1 1 0 0 0-1 1v4h10a3 3 0 0 0 3-3zm0-8v6h-4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1zm0-8H18a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h12zm-5-7v4a1 1 0 0 0 1 1h4V5a3 3 0 0 0-3-3zM9 2v4a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V2zM7 2H5a3 3 0 0 0-3 3v2h4a1 1 0 0 0 1-1zm3 15a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1z\"/></g>","heart-with-arrow":"<g fill=\"none\"><path fill=\"#ff822d\" d=\"M5.155 5.155a1 1 0 0 1 1.414 0l6.16 6.16a1 1 0 1 1-1.414 1.414l-6.16-6.16a1 1 0 0 1 0-1.414\"/><path fill=\"#f92f60\" d=\"M20.602 7.092c-2.64.46-4.66 3.57-4.66 3.57s-2.02-3.11-4.66-3.57c-6.51-1.14-9.2 4.56-8.11 8.81c1.93 7.56 12.77 14.17 12.77 14.17s10.83-6.61 12.77-14.17c1.09-4.25-1.6-9.95-8.11-8.81\"/><path fill=\"#635994\" d=\"m3.512 7.562l-1.49-4.85c-.12-.42.27-.81.69-.69l4.85 1.49c.39.12.52.62.23.91l-3.37 3.36c-.29.29-.79.17-.91-.22m22.43 19.47l-5-5.12l-.02 3.15c0 .57.22 1.11.61 1.52l2.84 2.91l.02.02c.27.27.64.43 1.05.43c.83 0 1.5-.67 1.5-1.5c0-.65-.42-1.2-1-1.41m-4.01-6.09l5.12 5a1.498 1.498 0 0 0 2.91-.5c0-.41-.16-.78-.43-1.05l-.02-.02l-2.91-2.84a2.2 2.2 0 0 0-1.52-.61z\"/><path fill=\"#ff822d\" d=\"M17.255 17.255a1 1 0 0 1 1.414 0l8.06 8.06a1 1 0 1 1-1.414 1.414l-8.06-8.06a1 1 0 0 1 0-1.414\"/></g>","microphone":"<g fill=\"none\"><path fill=\"#533566\" d=\"M22.525 17.94a7.47 7.47 0 1 0 0-14.94a7.47 7.47 0 0 0 0 14.94\"/><path fill=\"#9b9b9b\" d=\"M2.644 29.21c-.83-.88-.86-2.25-.08-3.17l12.54-14.7l6.11 6.48l-15.41 11.66c-.96.73-2.33.61-3.16-.27\"/><path fill=\"#bebebe\" d=\"m18.996 4.005l9.94 10.55c.66.7.63 1.8-.07 2.45c-.7.66-1.79.63-2.45-.07l-9.94-10.55c-.66-.7-.63-1.79.07-2.45s1.79-.63 2.45.07M15.415 18.53a1.47 1.47 0 1 1-2.94 0a1.47 1.47 0 0 1 2.94 0\"/></g>","man-dancing":"<g fill=\"none\"><path fill=\"#433b6b\" d=\"M21.557 26.987v1.376c0 .141.09.266.23.314l1.457.5a.422.422 0 0 1-.138.823h-2.692a.19.19 0 0 1-.167-.103l-.233-.464a.282.282 0 0 0-.535.102l-.025.294a.185.185 0 0 1-.186.17h-.98a.21.21 0 0 1-.192-.22l.18-2.792zm-9.93.013v1.37c0 .141.09.265.23.313l1.476.498c.172.057.288.22.288.398a.424.424 0 0 1-.428.421h-2.727a.19.19 0 0 1-.168-.102l-.237-.462a.29.29 0 0 0-.256-.157a.284.284 0 0 0-.286.259l-.026.293a.186.186 0 0 1-.188.169h-.989a.21.21 0 0 1-.194-.22L8.303 27z\"/><path fill=\"#0092e7\" d=\"m19.686 6.773l-.274 1.536l-4.69 1.062a1.17 1.17 0 0 0 .515 2.282l5.45-1.235a1.17 1.17 0 0 0 .892-.935l.447-2.521z\"/><path fill=\"#ffc83d\" d=\"M22.367 3.379a.28.28 0 0 0-.314.214l.003-.016l-1.1-.17l.169-1.094a.28.28 0 0 0-.243-.31a.275.275 0 0 0-.308.223l-.262 1.694l-.228-.291a.26.26 0 0 0-.361-.045a.26.26 0 0 0-.045.361l.22.282c.164.183.164.461.164.461l-.155.87l2.306.33l.375-2.125l.01-.067a.277.277 0 0 0-.231-.317m-11.12 12.434l-2.272.568l.133.52q.015.062.038.121l.176.644l.02.063c.08.253.21.664.38.82c.218.198.79.163 1.2.022c0 0 .506-.182.794-.531c.221-.262-.057-.538-.057-.538s.035-.144.14-.5c.091-.302-.16-.517-.414-.65l-.008-.031z\"/><path fill=\"#007acf\" d=\"M16.905 20.268L19.4 22.39a.42.42 0 0 1 .112.487c-.474 1.072-2.049 4.869-2.049 4.869s1.306 1.12 4.095.614l.662-6.085a1.9 1.9 0 0 0-.397-1.376l-2.986-3.752z\"/><path fill=\"#00a6ed\" d=\"M16.755 9.14a1.47 1.47 0 0 0-2.036.443a1.473 1.473 0 0 0 .378 1.994l2.087 2.039l.903 3.521s1.565.285 3.284-1.037a.4.4 0 0 0 .128-.47l-.88-2.17c-.173-.42-.496-1.035-.816-1.608a5.95 5.95 0 0 0-2.337-2.314c-.381-.218-.695-.388-.71-.397\"/><path fill=\"#0092e7\" d=\"M13.102 18.439a2.9 2.9 0 0 1-.118-1.29h5.849l-.03.382a2.925 2.925 0 0 1-2.008 2.776l-2.748 2.727c-.41.406-.72.905-.903 1.453l-1.392 4.149S9.444 28.98 8 27.153l2.334-3.076c.89-1.175 1.6-2.471 2.11-3.854z\"/><path fill=\"#ff6723\" d=\"M18.33 11.551a2.92 2.92 0 0 0-2.894-2.273c-1.55.023-1.826 1.277-1.874 2.827a2.9 2.9 0 0 0 .163 1.063l.003.003q.1.29.26.55a3.5 3.5 0 0 1 .252 2.257l-.166.75a3 3 0 0 0-.087.422h4.849l.045-.583a13.7 13.7 0 0 0-.551-5.016\"/><path fill=\"#00a6ed\" d=\"M14.053 9.58a1.173 1.173 0 0 1 1.368 1.822a5 5 0 0 1 .53 1.02c.222.573.34 1.181.35 1.796c.003.384-.004.82-.03 1.114l-.28 3.076a.25.25 0 0 1-.2.22c-1.683.337-2.82-.207-3.216-.444a.25.25 0 0 1-.119-.272l.448-1.946a4.8 4.8 0 0 0-.121-2.558l-.214-.642l-1.893.809l.255.983l-2.08 1.324l-.691-2.701c-.144-.56.14-1.14.672-1.367z\"/><path fill=\"#fcb100\" d=\"M16.893 11.273L16.55 9.48a2.91 2.91 0 0 0-2.564.214l2.587 1.79a.207.207 0 0 0 .288-.055a.23.23 0 0 0 .032-.156\"/><path fill=\"#75e0fc\" d=\"M16.294 14.224a5.2 5.2 0 0 0-.346-1.808l-.012-.03a5.05 5.05 0 0 0-1.246-1.837l-.288-.15l-.592 1.722l1.348.483c.041.017.06.061.048.103a.08.08 0 0 1-.051.048l-.711.214a.1.1 0 0 0-.067.122q.009.03.032.048c.425.352 1.562 1.613 1.587 5.109l.27-2.916c.028-.292.031-.727.028-1.108\"/><path fill=\"#f95725\" d=\"m19.684 6.782l.301-1.687l2.311.371l.32 1.588a.227.227 0 0 1-.269.269zm-1.44 4.094l-1.402.137l-.25-1.306l.435-.358l1.306 1.284a.16.16 0 0 1 .042.09a.143.143 0 0 1-.131.153m-4.588 1.303l2.532-.96l-2.256-1.585l-.16.067l-.417 2.225a.2.2 0 0 0 .01.125a.226.226 0 0 0 .291.128m-2.301 4.046l-.426-1.662l-2.647.605a.23.23 0 0 0-.134.358l.947 1.317z\"/><path fill=\"#e6e6e6\" d=\"M17.286 12.925a.24.24 0 1 0 0-.48a.24.24 0 0 0 0 .48m.263 1.622a.24.24 0 1 0 0-.48a.24.24 0 0 0 0 .48m.3 1.524a.24.24 0 1 1-.48 0a.24.24 0 0 1 .48 0\"/><path fill=\"#f59f00\" d=\"M20.897 3.766a.28.28 0 0 0 .234.317a.28.28 0 0 0 .271-.117c.015.12.107.223.235.242a.274.274 0 0 0 .317-.234l.06-.397a.278.278 0 0 0-.49-.218a.28.28 0 0 0-.236-.297a.28.28 0 0 0-.317.234zm1.322.548a.28.28 0 0 1-.233-.317l.06-.397a.28.28 0 0 1 .317-.234a.28.28 0 0 1 .234.317l-.058.397a.28.28 0 0 1-.32.234\"/><path fill=\"#fdbb11\" d=\"M14.13 7.415a.723.723 0 1 1-1.447 0a.723.723 0 0 1 1.447 0m4.238 0a.723.723 0 1 1-1.447 0a.723.723 0 0 1 1.447 0\"/><path fill=\"#ffc83d\" d=\"M15.29 4.43c-1.18 0-2.11 1-2.02 2.17l.17 2.36c.06.73.64 1.26 1.35 1.26h1.36c.71 0 1.29-.53 1.36-1.27l.17-2.35c.08-1.17-.85-2.17-2.02-2.17z\"/><path fill=\"#d37034\" d=\"M16.78 6.73a.234.234 0 0 0 .32-.03c.08-.11.06-.25-.04-.33c-.01-.02-.36-.28-.87-.22c-.12.02-.22.13-.2.26c.01.13.13.22.26.2a.8.8 0 0 1 .514.111zm-2.95-.04c.05.06.12.09.19.09c.05 0 .1-.01.14-.04a.75.75 0 0 1 .54-.13c.13.02.24-.07.25-.2c.02-.13-.07-.24-.2-.26c-.434-.052-.755.145-.852.204l-.028.016c-.1.08-.12.22-.04.32\"/><path fill=\"#f1a11e\" d=\"m17.69 4.84l-.18-.09c-.12-.06-.24-.14-.34-.24l-.35-.35a.97.97 0 0 0-1-.23c-.23.08-.47.08-.7 0a.805.805 0 0 0-.92.15l-.43.43c-.1.1-.22.18-.34.25l-.18.08c-.33.17-.51.53-.45.89l.24 1.31c.02.13.14.23.27.23c0 0-.03-.37-.04-.61c-.01-.12.04-.24.13-.33l.08-.07a.5.5 0 0 0 .17-.38v-.36c0-.1.07-.19.17-.22c.27-.07.85-.18 1.65-.18s1.38.12 1.65.18c.1.03.17.12.17.22v.37c0 .14.06.28.17.38l.08.07c.09.08.14.2.13.32c-.02.24-.04.6-.04.6c.13-.01.24-.1.26-.23l.24-1.31a.82.82 0 0 0-.44-.88\"/><path fill=\"#fff\" d=\"M13.877 7.281a.616.616 0 0 1 1.204.029v.02a.1.1 0 0 1-.103.102h-.982q-.015.001-.03-.004a.124.124 0 0 1-.089-.147m3.31 0a.614.614 0 0 0-.598-.467a.62.62 0 0 0-.608.496v.02a.1.1 0 0 0 .102.102h.986q.015.001.029-.004a.124.124 0 0 0 .09-.147\"/><path fill=\"#7d4533\" d=\"M14.172 7.33a.394.394 0 1 1 .774.105h-.758a.4.4 0 0 1-.016-.106m2.72-.004a.393.393 0 0 0-.393-.394a.4.4 0 0 0-.397.394q.003.052.016.106h.762a.4.4 0 0 0 .012-.106\"/><path fill=\"#000\" d=\"M14.565 7.102c.125 0 .228.099.228.224q-.001.057-.026.109h-.4a.3.3 0 0 1-.026-.106c0-.125.1-.227.224-.227m1.937 0a.225.225 0 0 0-.201.33h.4a.225.225 0 0 0-.198-.33\"/><path fill=\"#fff\" d=\"M14.501 7.172a.07.07 0 1 1-.14 0a.07.07 0 0 1 .14 0m1.947 0a.07.07 0 1 1-.141 0a.07.07 0 0 1 .14 0\"/><path fill=\"#ed9200\" d=\"m15.366 7.294l-.228.74a.236.236 0 0 0 .225.304h.339a.234.234 0 0 0 .233-.237a.3.3 0 0 0-.01-.07l-.226-.74a.17.17 0 0 0-.218-.11a.18.18 0 0 0-.115.113\"/><path fill=\"#990839\" d=\"M15.532 8.757a1.4 1.4 0 0 1-.64-.154a.065.065 0 0 0-.093.029c-.013.022-.01.048.003.07a.87.87 0 0 0 1.463 0a.07.07 0 0 0-.022-.096a.08.08 0 0 0-.07-.003a1.4 1.4 0 0 1-.641.154\"/></g>","framed-picture":"<g fill=\"none\"><path fill=\"#d3883e\" d=\"m2 2l14 3l14-3v28l-14-3l-14 3z\"/><path fill=\"#f3ad61\" d=\"M30 2H2l14 14z\"/><path fill=\"#b97028\" d=\"M30 30H2l14-14z\"/><path fill=\"#aeddff\" d=\"M5 5h22v4.164L18 22L5 19v-3l1.5-3L5 10z\"/><path fill=\"#fff\" d=\"M24.667 10.114A3 3 0 0 1 27 9v6a3 3 0 0 1-2.009-.772a3 3 0 1 1-2.73-3.217a2 2 0 0 1 2.406-.897M5 16v-6c.981 0 1.853.471 2.4 1.2A1 1 0 0 1 9 12a2 2 0 1 1 0 4z\"/><path fill=\"#14a085\" d=\"M8 17.5L5 19v8h22V12c-1.5 0-2.5.5-4 2l-4.5 4.5c-1 1-1.5 1.5-2.5 1l-4-2c-1.6-.8-3.167-.5-4 0\"/><path fill=\"#96c34a\" d=\"M27 26.812V27H5v-.189c2.564-2.579 6.538-4.311 11-4.311s8.436 1.732 11 4.311\"/><path fill=\"#ff822d\" d=\"M19.056 10.185a.75.75 0 0 0 0-1.37a.75.75 0 0 0-.685-1.186a.75.75 0 0 0-1.186-.685a.75.75 0 0 0-1.37 0a.75.75 0 0 0-1.186.685a.75.75 0 0 0-.685 1.186a.75.75 0 0 0 0 1.37a.75.75 0 0 0 .685 1.186a.75.75 0 0 0 1.186.685a.75.75 0 0 0 1.37 0a.75.75 0 0 0 1.186-.685a.75.75 0 0 0 .685-1.186\"/><path fill=\"#f9c23c\" d=\"M18.705 9.5a2.205 2.205 0 1 1-4.41 0a2.205 2.205 0 0 1 4.41 0\"/></g>","castle":"<g fill=\"none\"><path fill=\"#f8312f\" d=\"M18.73 8.235h-5.42c-.3 0-.5-.32-.36-.59l2.71-5.42a.4.4 0 0 1 .72 0l2.71 5.42c.14.27-.06.59-.36.59M12.348 20H3.652c-.485 0-.802-.417-.58-.773l4.348-8.934c.242-.39.918-.39 1.16 0l4.348 8.934c.221.356-.095.773-.58.773m7.304 0h8.696c.485 0 .802-.417.58-.773l-4.348-8.934c-.242-.39-.918-.39-1.16 0l-4.348 8.934c-.221.356.095.773.58.773\"/><path fill=\"#998ea4\" d=\"M19.391 7h-.447a.6.6 0 0 0-.609.605a.606.606 0 0 1-.609.624h-.285a.6.6 0 0 1-.609-.605a.606.606 0 0 0-.609-.624h-.447a.6.6 0 0 0-.608.605a.606.606 0 0 1-.61.624h-.285a.6.6 0 0 1-.608-.605a.606.606 0 0 0-.61-.624h-.446a.616.616 0 0 0-.609.614v3.811c0 .336.167.575.5.575h.5c-.504 0-1 0-1 1v11h8V13c0-1-.496-1-1-1h.5c.333 0 .5-.239.5-.575V7.614A.6.6 0 0 0 19.39 7\"/><path fill=\"#b4acbc\" d=\"M30 19.198v.39L29.99 30H18.957l-2.99-1.697L12.977 30H2V18.599c0-.333.31-.599.66-.599h.47c.35 0 .63.266.63.599s.28.599.63.599h.289c.35 0 .63-.267.63-.6s.28-.598.63-.598h.46c.35 0 .63.266.63.599s.28.599.629.599h.3c.35 0 .63-.267.63-.6s.28-.598.63-.598h.47c.35 0 .629.266.629.599s.28.599.63.599h.31c.35 0 .63-.267.63-.6s.28-.598.63-.598h.46c.349 0 .629.266.629.599s.28.599.63.599h.29c.35 0 .63-.267.63-.6s.28-.598.63-.598h.499c.35 0 .63.266.63.599s.28.599.63.599h.29c.35 0 .63-.267.63-.6s.279-.598.629-.598h.46c.35 0 .63.266.63.599s.28.599.63.599h.29c.35 0 .629-.267.629-.6s.28-.598.63-.598h.47c.35 0 .63.266.63.599s.28.599.63.599h.289c.35 0 .63-.267.63-.6s.28-.598.63-.598h.46c.35 0 .63.266.63.599s.28.599.629.599h.29c.35 0 .63-.267.63-.6s.28-.598.63-.598h.46c.35 0 .629.266.629.599z\"/><path fill=\"#5235a6\" d=\"M15 14h2v-1c0-.557-.456-1-1-1c-.557 0-1 .456-1 1zm-2 16h5.99v-3.23c0-1.781-1.33-2.77-2.99-2.77c-1.65 0-3 .979-3 2.77z\"/><path fill=\"#26c9fc\" d=\"M7.5 7.306V9.19c0 .215.212.361.414.293l2.35-1.117a.125.125 0 0 0 0-.226l-2.36-1.127a.312.312 0 0 0-.404.293m16 0V9.19c0 .215.212.361.414.293l2.35-1.117a.125.125 0 0 0 0-.226l-2.36-1.127a.312.312 0 0 0-.404.293\"/></g>","boxing-glove":"<g fill=\"none\"><path fill=\"#ca0b4a\" d=\"m22.58 20.82l-1.96 1.4h-6.44l5.51-4.99c-.47-.59-.76-1.33-.76-2.15v-4.02c0-1.89 1.53-3.42 3.42-3.42s3.42 1.53 3.42 3.42l-.05 3.75a7.3 7.3 0 0 1-.59 2.81a7.4 7.4 0 0 1-2.55 3.2\"/><path fill=\"#f8312f\" d=\"M13 2a7 7 0 0 0-7 7v7a6.99 6.99 0 0 0 3 5.745V24h13v-3c.628-.835 1-1.874 1-3V9a7 7 0 0 0-7-7z\"/><path fill=\"#9b9b9b\" d=\"M22 23H9v6.049c0 .53.39.951.861.951H21.14c.48 0 .861-.431.861-.951z\"/><path fill=\"#d3d3d3\" d=\"M17.688 25h-4.376c-.172 0-.312.156-.312.35v2.3c0 .194.14.35.312.35h4.376c.172 0 .312-.156.312-.35v-2.3c0-.194-.14-.35-.312-.35\"/></g>","ring":"<g fill=\"none\"><path fill=\"#00a6ed\" d=\"M17.912 2h-4.65c-.21 0-.42.09-.55.26l-1.89 2.26c-.18.21-.22.51-.1.76l2.02 4.48c.12.26.37.43.66.43h4.39c.28 0 .54-.17.66-.43l2.02-4.48c.11-.25.07-.55-.1-.76l-1.89-2.26a.78.78 0 0 0-.57-.26\"/><path fill=\"#26eafc\" d=\"M20.502 4.83a.64.64 0 0 0-.15-.31l-1.89-2.26a.74.74 0 0 0-.55-.26h-4.65c-.21 0-.42.09-.55.26l-1.89 2.26c-.08.09-.13.2-.15.31z\"/><path fill=\"#b4acbc\" d=\"M19.212 8.53V8.1h-7.23v.43c0 .54-.32 1.02-.8 1.24c-3.79 1.74-6.38 5.65-6.17 10.13c.26 5.56 4.85 10.01 10.41 10.1c5.92.1 10.77-4.7 10.77-10.6c0-4.27-2.54-7.96-6.19-9.64c-.48-.22-.79-.7-.79-1.23m-3.62 18.4c-4.15 0-7.53-3.38-7.53-7.53s3.38-7.53 7.53-7.53s7.53 3.38 7.53 7.53s-3.38 7.53-7.53 7.53\"/></g>","shamrock":"<defs><path id=\"SVG7uvgHdPV\" fill=\"#44911b\" d=\"M22.004 30.004a.73.73 0 0 1-.35-.09c-3.95-2.07-6.4-6.12-6.4-10.58v-2.75c0-.41.34-.75.75-.75s.75.34.75.75v2.75c0 3.9 2.14 7.44 5.6 9.25c.37.19.51.65.32 1.01c-.14.26-.4.41-.67.41\"/></defs><g fill=\"none\"><use href=\"#SVG7uvgHdPV\"/><path fill=\"#86d72f\" d=\"M28.294 16.004a3.81 3.81 0 0 0 1.71-3.36c-.09-1.98-1.72-3.58-3.71-3.64c-.78-.02-1.52.2-2.13.58l-.04.03c-.03.02-.06.04-.1.06l-3.75 2.49c-.28.19-.62-.15-.43-.43l2.49-3.75c.02-.03.04-.06.06-.1l.03-.04c.41-.65.62-1.42.58-2.25c-.12-1.94-1.7-3.5-3.64-3.59c-1.4-.06-2.65.63-3.36 1.71a3.84 3.84 0 0 0-3.36-1.71c-1.98.09-3.58 1.72-3.64 3.71c-.02.78.2 1.52.58 2.13l.03.04c.02.03.04.06.06.1l2.49 3.75c.19.28-.15.62-.43.43l-3.75-2.49c-.03-.02-.06-.04-.1-.06l-.04-.03c-.61-.38-1.35-.6-2.13-.58c-1.99.06-3.62 1.66-3.71 3.64c-.06 1.4.63 2.65 1.71 3.36a3.84 3.84 0 0 0-1.71 3.36a3.825 3.825 0 0 0 3.71 3.64c.78.02 1.52-.2 2.13-.58l.04-.03c.03-.02.06-.04.1-.06l7.5-4.98c.31-.21.72-.21 1.04 0l7.5 4.98c.03.02.06.04.1.06l.04.03c.61.39 1.35.6 2.13.58a3.825 3.825 0 0 0 3.71-3.64c.06-1.4-.64-2.65-1.71-3.36\"/><path fill=\"#86d72f\" d=\"M12.824 2.004a3.82 3.82 0 0 0-3.82 3.82c0 .74.21 1.44.58 2.03l.03.04c.02.03.04.06.06.1l5.33 8.01h1V3.714a3.8 3.8 0 0 0-3.18-1.71m-10.82 17.18a3.82 3.82 0 0 0 3.82 3.82c.74 0 1.44-.21 2.03-.58l.04-.03c.03-.02.06-.04.1-.06l8.01-5.33v-1H3.714a3.8 3.8 0 0 0-1.71 3.18m28-6.36a3.82 3.82 0 0 0-3.82-3.82c-.74 0-1.44.21-2.03.58l-.04.03a1 1 0 0 1-.1.06l-8.01 5.33v1h12.29a3.8 3.8 0 0 0 1.71-3.18\"/><use href=\"#SVG7uvgHdPV\"/><path fill=\"#86d72f\" d=\"m28.299 16l-.005.004c1.07.71 1.77 1.96 1.71 3.36a3.825 3.825 0 0 1-3.71 3.64c-.78.02-1.52-.19-2.13-.58l-.04-.03c-.04-.02-.07-.04-.1-.06l-7.5-4.98a.94.94 0 0 0-1.04 0l-7.49 4.98a1 1 0 0 0-.1.06l-.04.03a3.8 3.8 0 0 1-2.14.58a3.825 3.825 0 0 1-3.71-3.64a3.83 3.83 0 0 1 1.707-3.359l.003-.001a3.81 3.81 0 0 1-1.71-3.36c.09-1.98 1.72-3.58 3.71-3.64c.78-.02 1.52.2 2.13.58l.04.03c.04.02.07.04.1.06l3.75 2.49c.27.184.598-.13.446-.404L9.674 7.994a1 1 0 0 0-.06-.1l-.03-.04a3.8 3.8 0 0 1-.568-1.715a3.8 3.8 0 0 1 .051-1.017a3.82 3.82 0 0 1 1.942-2.66a3.76 3.76 0 0 1 2.744-.344a3.8 3.8 0 0 1 2.25 1.596a3.81 3.81 0 0 1 3.36-1.71c1.94.09 3.52 1.65 3.64 3.59c.04.83-.17 1.6-.58 2.25l-.03.04a1 1 0 0 1-.06.1l-2.49 3.75c-.183.27.13.598.404.446l3.767-2.506c.04-.02.07-.04.1-.06l.04-.03a3.8 3.8 0 0 1 1.714-.568q.21-.018.426-.012q.302.01.591.064a3.82 3.82 0 0 1 2.661 1.94c.268.492.43 1.047.458 1.636A3.81 3.81 0 0 1 28.298 16\"/></g>","bouquet":"<g fill=\"none\"><path fill=\"#44911b\" d=\"M21.515 4.245c-1.05 1.07-1.05 2.85.05 3.95l.112.112a3 3 0 0 0-.195.275c-.723-.425-1.785-.301-2.557.483l-10.08 10.3c-.72.74-.85 1.713-.499 2.413q-.13.083-.25.179l-.11-.112c-1.1-1.1-2.88-1.1-3.95-.05l-1.32 1.31c-.07.07-.06.17.01.24c1.257 1.13 3.201 1.13 4.436-.038c-.08.248-.123.51-.127.778v1.86c0 .09.08.17.17.16c1.72-.09 3.11-1.51 3.11-3.26v-.059l12.99 2.35c.07.02.13.07.14.14l.81 4.14c.12.59.86.74 1.34.26l4.12-4.12c.48-.48.33-1.22-.26-1.34l-2.56-.5l-1.66-.32c-.07-.01-.13-.06-.14-.13l-2.67-12.74h.14c1.75 0 3.17-1.39 3.26-3.11c.01-.09-.07-.17-.16-.17h-1.86q-.405.006-.778.126c1.168-1.235 1.169-3.179.038-4.437a.17.17 0 0 0-.24-.01z\"/><path fill=\"#00a6ed\" d=\"m23.414 25.203l.227 1.082l2.682-2.681l-1.136-.218z\"/><path fill=\"#f70a8d\" d=\"m17.225 12.035l4.64-1.93l-1.15-2.76c-.72-1.73-2.1-3.1-3.84-3.8a.627.627 0 0 0-.81.34a7 7 0 0 0 0 5.36zm-5.19 4.95l-1.93 4.64l-2.76-1.15c-1.73-.72-3.1-2.1-3.8-3.84c-.13-.32.03-.68.34-.81a7 7 0 0 1 5.36 0z\"/><path fill=\"#ff6dc6\" d=\"M20.125 2.025c.21-.09.48.07.59.34l1.25 3c.34.83.67 2.11.66 2.9c.01 1.95-1.06 3.23-2.64 3.89c-1.71.7-3.54.41-4.94-1.23c-.33-.39-.81-1.27-1.06-1.76c-.09-.17-.17-.35-.25-.53h.01l-1.19-2.87c-.11-.28-.03-.58.19-.67c1.51-.63 3.72 1.04 5.19 2.97c.26.34.68.17.62-.25c-.33-2.41.05-5.17 1.57-5.79m-18.1 17.86c-.09.21.07.48.34.59l3 1.25c.83.34 2.11.67 2.9.66c1.95.01 3.23-1.06 3.89-2.64c.7-1.71.41-3.54-1.23-4.94c-.39-.33-1.27-.81-1.76-1.06c-.17-.09-.35-.17-.53-.25v.01l-2.87-1.19c-.28-.11-.58-.03-.67.19c-.63 1.51 1.04 3.72 2.97 5.19c.34.26.17.68-.25.62c-2.41-.33-5.17.05-5.79 1.57\"/><path fill=\"#fff478\" d=\"M8.345 16.015c-.63-1-.27-2.32.78-2.85l.95-.48l-.78-.65c-.89-.75-.96-2.09-.16-2.93c.82-.85 2.19-.81 2.96.08l.63.73l.44-.95c.5-1.07 1.8-1.48 2.82-.89c1 .58 1.3 1.9.65 2.86l-.51.75l1.16.1c1.17.1 2.01 1.18 1.8 2.34a2.01 2.01 0 0 1-2.46 1.59l-.84-.18l.26.77c.33 1.11-.36 2.27-1.49 2.52c-1.15.25-2.27-.54-2.41-1.71l-.15-1.14l-.78.57c-.93.7-2.25.45-2.87-.53\"/><path fill=\"#ffb02e\" d=\"M13.075 14.815a1.89 1.89 0 1 0 0-3.78a1.89 1.89 0 0 0 0 3.78\"/></g>","party-popper":"<g fill=\"none\"><path fill=\"#f9c23c\" d=\"m5.05 29.9l1.472-.394l.394-.855l2.55.067l2.653-.71l.598-.926l2.482.102l2.591-.694c1.8-.48 2.41-2.74 1.09-4.06L9.56 13.1c-1.32-1.32-3.58-.72-4.06 1.09l-.773 2.887l.108 2.344l-.88.542l-.79 2.951l.132 2.248l-.863.484l-.344 1.284c-.49 1.8 1.16 3.45 2.96 2.97\"/><path fill=\"#3f5fff\" d=\"M7.8 25.053c-1.48-1.383-2.74-3.047-3.854-5.058l.778-2.904c1.278 2.798 2.716 4.889 4.441 6.5c1.663 1.553 3.633 2.697 6.07 3.583l-3.128.837c-1.602-.797-3.027-1.764-4.306-2.958m-3.514 2.833a12 12 0 0 1-1.855-2.234l.745-2.783c.703 1.49 1.49 2.634 2.476 3.557c.984.92 2.208 1.659 3.838 2.285l-2.989.8a12 12 0 0 1-2.215-1.625\"/><path fill=\"#6d4534\" d=\"M19.11 25.69c1.4-1.4-.34-5.4-3.88-8.94S7.7 11.47 6.3 12.87s.34 5.4 3.88 8.94s7.54 5.27 8.93 3.88\"/><path fill=\"#f70a8d\" d=\"M11.61 7.27a9.73 9.73 0 0 1 .72 7.49a9.7 9.7 0 0 1-3.81 5.2c-.52-.65-.97-1.3-1.35-1.93a7.4 7.4 0 0 0 2.91-3.96c.59-1.91.4-3.93-.54-5.69c-.31-.58-.09-1.29.48-1.59c.58-.31 1.29-.09 1.59.48m10.54 9.443a6.65 6.65 0 0 1 6.454-1.01a1.048 1.048 0 0 0 .732-1.965a8.74 8.74 0 0 0-8.486 1.33a1.048 1.048 0 1 0 1.3 1.645M6.01 9.69a1.16 1.16 0 1 0 0-2.32a1.16 1.16 0 0 0 0 2.32m20.12-1.16a1.16 1.16 0 1 1-2.32 0a1.16 1.16 0 0 1 2.32 0\"/><path fill=\"#f9c23c\" d=\"M12.49 3.96a.96.96 0 1 1-1.92 0a.96.96 0 0 1 1.92 0m12.99 20.45a.97.97 0 1 1-1.94 0a.97.97 0 0 1 1.94 0\"/><path fill=\"#00a6ed\" d=\"M21.63 4.02a.95.95 0 0 0-.58-.24a.99.99 0 0 0-1.04.92c-.07 1.1-.83 3.09-1.12 3.76q-.001.008-.005.015q-.005.008-.005.015q-.08.198-.172.39a2.8 2.8 0 0 0-1.358-.92l-.03-.01c-1.35-.45-2.82.28-3.27 1.64c-.22.66-.17 1.36.14 1.98s.84 1.08 1.5 1.3q.106.036.214.045q.76.206 1.465.015a6 6 0 0 1-.099.41c-.14.52.17 1.06.69 1.2a.98.98 0 0 0 1.2-.69a8.2 8.2 0 0 0 .293-2.482q.78-.98 1.247-2.148l.015-.036c.185-.448 1.158-2.802 1.255-4.374c.01-.31-.12-.6-.34-.79m-4.88 5.79c.275.092.558.246.678.876c-.492.457-.808.407-1.088.314a1 1 0 0 0-.102-.028a.6.6 0 0 1-.288-.292a.58.58 0 0 1-.03-.48c.11-.33.47-.51.8-.4zm1.52 8.35c3.41-.95 6.98-.52 10.06 1.22c.57.33.77 1.04.46 1.6c-.32.57-1.04.77-1.61.45a10.85 10.85 0 0 0-8.27-1c-2.31.64-4.29 2-5.72 3.88c-.61-.42-1.24-.9-1.86-1.44c1.73-2.27 4.14-3.93 6.94-4.71m-1.646-1.175a1.15 1.15 0 1 1-2.3 0a1.15 1.15 0 0 1 2.3 0\"/></g>","airplane-arrival":"<g fill=\"none\"><g clip-path=\"url(#SVGkRCCwb7V)\"><path fill=\"#9b9b9b\" d=\"m14.756 8.442l2.03 1.263l2.197-.712a1.03 1.03 0 0 0-.895-.976l-3.22-.425zm-1.19 8.814l3.22.425c.56.069.961.589.886 1.158a1.026 1.026 0 0 1-1.158.886l-3.22-.424z\"/><path fill=\"#0084ce\" d=\"M6.754 4.317L8.17 7.586L5 8L2.03 6.78l.583-4.471a.64.64 0 0 1 .719-.556a4.36 4.36 0 0 1 3.422 2.564m6.614-.79l4.516 5.323l-3.384.65l-2.754-1.451l-1.322-2.537c-.67-1.285.384-2.784 1.813-2.597a1.77 1.77 0 0 1 1.131.612\"/><path fill=\"#cdc4d6\" d=\"m2.03 6.78l-.136 1.015a6.174 6.174 0 0 0 5.324 6.924l19.047 2.484c1.905.245 3.66-1.144 3.919-3.118c.258-1.975-1.084-3.775-2.99-4.02z\"/><path fill=\"#00a6ed\" d=\"M25.538 12.702a.777.777 0 0 0 .667.87l3.987.519l.007-.009a3.6 3.6 0 0 0-.134-1.567l-3.657-.48a.76.76 0 0 0-.87.667\"/><path fill=\"#0084ce\" d=\"m15.449 12.687l5.032.651c.875.11 1.154 1.243.43 1.755l-9.956 6.936a1.8 1.8 0 0 1-1.25.31c-1.43-.188-2.067-1.915-1.092-2.98l5.72-6.26a1.29 1.29 0 0 1 1.116-.412\"/><path fill=\"#636363\" d=\"M30.003 25a1 1 0 0 0-1-1h-26a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h26a1 1 0 0 0 1-1z\"/><path fill=\"#9b9b9b\" d=\"M4.5 26.5a.5.5 0 0 0 0 1H8a.5.5 0 0 0 0-1zm6.5 0a.5.5 0 0 0 0 1h3.5a.5.5 0 0 0 0-1zm6 .5a.5.5 0 0 1 .5-.5H21a.5.5 0 0 1 0 1h-3.5a.5.5 0 0 1-.5-.5m7-.5a.5.5 0 0 0 0 1h3.5a.5.5 0 0 0 0-1z\"/></g><defs><clipPath id=\"SVGkRCCwb7V\"><path fill=\"#fff\" d=\"M0 0h32v32H0z\"/></clipPath></defs></g>","bat":"<g fill=\"none\"><path fill=\"#a56953\" d=\"M19.386 9.585L26.68 2.2l.046-.052c.091-.105.237-.274.393-.189c.232.127.165.372.069.533c-.868 1.456-.914 4.876 2.417 5.533c.143.033.276.276.055.497c-1.05 1.05-2.972 4.475.265 7.071c.114.063.246.232-.143.409l-.121.05c-.787.319-3.93 1.59-2.83 6.656l-6.32-6.32c.675-.607 1.398-2.602-1.104-5.723c-.491-.612-.022-1.081-.022-1.081M9.74 19.23l-7.383 7.294q-.02.021-.052.047c-.105.09-.274.237-.188.393c.126.232.371.165.533.069c1.455-.869 4.875-.915 5.533 2.416c.033.144.276.276.496.056c1.05-1.05 4.475-2.972 7.071.265c.063.114.232.245.41-.144l.05-.12c.318-.788 1.59-3.93 6.656-2.83l-6.32-6.32c-.608.675-2.603 1.397-5.723-1.104c-.613-.492-1.082-.022-1.082-.022\"/><path fill=\"#6d4534\" d=\"M22.549 18.073c-.083-.7-.404-1.42-1.076-2.092l-4-4c-.32-.32-.651-.187-.507.51l.309 2.805c-.42.347-1.363 1.187-1.779 1.78l-2.883-.233c-.719-.077-.862.243-.553.553l.585.577c.916.9 2.558 2.515 3.415 3.422c.413.414 1.187.896 2.121 1.023c.535.604 1.374 1.5 2.63 2.756c2.993 2.993 4.545 1.566 5.396.783l.084-.076c1.624-1.624.552-3.47-1.006-5.182c-.81-.89-1.889-1.895-2.736-2.626\"/><path fill=\"#ff8687\" d=\"M19.065 20.71c-.448-.447-.42-1.558-.127-1.85c.375-.376 1.569-.266 1.906.071c.215.216.243.53-.53 1.304c-.774.773-1.094.63-1.25.475\"/><path fill=\"#1c1c1c\" d=\"M19.5 18a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1m-2 2a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1\"/></g>","high-voltage":"<path fill=\"#ff822d\" d=\"m17.831 3.306l-9.726 13.9c-.26.37-.045.794.395.794h4c.35 0 .5.14.5.5v10.763c0 .71.86 1.02 1.27.45l9.618-12.828c.27-.37.052-.885-.388-.885H20c-.5 0-1-.5-1-1V3.5c0-.5-.76-.774-1.169-.194\"/>","christmas-tree":"<g fill=\"none\"><path fill=\"#6d4534\" d=\"M19.157 29.988h-6.311c-.536 0-.943-.47-.826-.96l.515-2.13l3.374-1.059l3.56 1.059l.513 2.13c.108.49-.289.96-.825.96\"/><path fill=\"#44911b\" d=\"m14.86 7.19l-2.68 4.792c-.5.89.12 2.018 1.12 2.018h.608C11.747 14 10 15.592 10 17.56c0 .8.71 1.439 1.579 1.439h.144C9.116 19 7 21.227 7 23.97C7 25.65 8.294 27 9.878 27h12.244C23.716 27 25 25.639 25 23.97c.01-2.743-2.106-4.97-4.723-4.97h.144C21.3 19 22 18.352 22 17.56c0-1.959-1.747-3.56-3.908-3.56h.558c1 0 1.62-1.118 1.12-2.018L17.09 7.19c-.49-.89-1.73-.89-2.23 0\"/><path fill=\"#f8312f\" d=\"M18.982 18.306a1.29 1.29 0 1 0 0-2.58a1.29 1.29 0 0 0 0 2.58m-8.005 7.081a1.29 1.29 0 1 0 0-2.58a1.29 1.29 0 0 0 0 2.58m12.313-1.359a1.29 1.29 0 1 1-2.58 0a1.29 1.29 0 0 1 2.58 0\"/><path fill=\"#fcd53f\" d=\"M18.289 12.016a1.29 1.29 0 1 1-2.58 0a1.29 1.29 0 0 1 2.58 0m-4.313 5.274a1.29 1.29 0 1 0 0-2.58a1.29 1.29 0 0 0 0 2.58M16 23.254a1.29 1.29 0 1 0 0-2.58a1.29 1.29 0 0 0 0 2.58\"/><path fill=\"#f9c23c\" d=\"m17.005 3.09l.695.106a.43.43 0 0 1 .242.735l-.503.493a.43.43 0 0 0-.125.377l.116.695a.434.434 0 0 1-.628.455l-.619-.329a.43.43 0 0 0-.406 0l-.619.329a.434.434 0 0 1-.628-.455l.116-.695a.43.43 0 0 0-.126-.377l-.502-.493a.43.43 0 0 1 .242-.735l.696-.097a.44.44 0 0 0 .328-.232l.31-.628a.432.432 0 0 1 .773 0l.309.628a.48.48 0 0 0 .329.223\"/></g>","blue-heart":"<g fill=\"none\"><path fill=\"#0074ba\" d=\"M6 6c4.665-2.332 8.5.5 10 2.5c1.5-2 5.335-4.832 10-2.5c6 3 4.5 10.5 0 15c-2.196 2.196-6.063 6.063-8.891 8.214a1.76 1.76 0 0 1-2.186-.041C12.33 27.08 8.165 23.165 6 21C1.5 16.5 0 9 6 6\"/><path fill=\"#1345b7\" d=\"M16 8.5v3.049c1.27-2.684 4.425-6.269 9.658-5.712c-4.51-2.03-8.195.712-9.658 2.663m-4.054-2.963C10.26 4.95 8.225 4.887 6 6C0 9 1.5 16.5 6 21c2.165 2.165 6.33 6.08 8.923 8.173a1.76 1.76 0 0 0 2.186.04q.381-.29.785-.619c-2.854-2.142-6.86-5.518-9.035-7.462c-4.957-4.43-6.61-11.814 0-14.768a9.7 9.7 0 0 1 3.087-.827\"/><ellipse cx=\"23.477\" cy=\"12.594\" fill=\"#5092ff\" rx=\"2.836\" ry=\"4.781\" transform=\"rotate(30 23.477 12.594)\"/></g>","pink-heart":"<g fill=\"none\"><path fill=\"#ff6aa0\" d=\"M6 5.998c4.665-2.332 8.5.5 10 2.5c1.5-2 5.336-4.832 10-2.5c6 3 4.5 10.5 0 15c-2.195 2.196-6.062 6.063-8.89 8.214a1.764 1.764 0 0 1-2.187-.041C12.33 27.078 8.165 23.163 6 20.998c-4.5-4.5-6-12 0-15\"/><path fill=\"#e25c82\" d=\"M16 8.498v3.05c1.27-2.685 4.426-6.27 9.658-5.713c-4.51-2.03-8.195.712-9.658 2.663m-4.054-2.963c-1.684-.587-3.72-.65-5.946.463c-6 3-4.5 10.5 0 15c2.165 2.165 6.33 6.08 8.923 8.173a1.764 1.764 0 0 0 2.186.04q.382-.29.786-.618c-2.855-2.143-6.861-5.519-9.036-7.463c-4.956-4.43-6.609-11.814 0-14.768a9.7 9.7 0 0 1 3.087-.827\"/><ellipse cx=\"23.477\" cy=\"12.592\" fill=\"#ff8fc1\" rx=\"2.836\" ry=\"4.781\" transform=\"rotate(30 23.477 12.592)\"/></g>","guitar":"<g fill=\"none\"><path fill=\"#d3d3d3\" d=\"M26.585 2.056c.35-.15.75.01.9.36c.07.16.07.33.01.48c-.04.14-.05.28.01.41l.35.77l-.65.28l-.34-.78a.6.6 0 0 0-.3-.28a.66.66 0 0 1-.34-.34c-.15-.35.01-.75.36-.9m-.68 1.08a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.58.58 0 0 1-.01-.41c.04-.14.04-.31-.02-.47m-1.59.72a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.53.53 0 0 1-.01-.41a.64.64 0 0 0-.02-.47\"/><path fill=\"#ca0b4a\" d=\"M16.525 23.076a3.1 3.1 0 0 1 2.49-2.77c.55-.11 1.09-.3 1.61-.56c.76-.38 1.07-1.31.69-2.07a1.546 1.546 0 0 0-2.07-.69c-1.29.65-2.85.4-3.88-.63a3.365 3.365 0 0 1-.02-4.73c.6-.61.63-1.59.03-2.2s-1.59-.61-2.19-.01c-.93.93-1.52 2.08-1.76 3.29c-.27 1.36-1.42 2.35-2.8 2.48c-1.66.15-3.27.86-4.53 2.13c-2.83 2.86-2.79 7.57.1 10.37c2.85 2.77 7.41 2.74 10.23-.08a7.3 7.3 0 0 0 2.1-4.53\"/><path fill=\"#f4f4f4\" d=\"M15.385 18.046c-.31-.11-.6-.29-.85-.54a2.7 2.7 0 0 1-.39-.5a2.3 2.3 0 0 1-.32-.9c-.06-.39-.29-.72-.62-.91c-.14-.08-.3-.13-.46-.15c-.47-.05-.93.17-1.18.58c-.31.51-.87.84-1.52.87c-1.09.04-2.13.45-2.92 1.25l-.02.02c-.99 1.02-.97 2.65.03 3.65l2.25 2.25c.94.94.22 2.21.21 3.1c0 .16.03.33.09.48c.27.7 1.08 1.03 1.78.75c.75-.3 1.43-.74 2.01-1.33c.51-.51.91-1.09 1.21-1.73c.28-.62.4-1.29.52-1.97c.16-.89.6-1.71 1.32-2.39c.54-.59 1.12-.92 1.94-1.11c.17-.04.54-.18.69-.28c.26-.17.32-.38.25-.56c-.21-.6-.72-.42-1.11-.35c-.67.13-1.24.06-1.42.04c-.05-.01-.09-.01-.14-.02c-.25-.04-1.01-.13-1.35-.25\"/><path fill=\"#9b9b9b\" d=\"m9.365 24.766l-2.41-2.41c-.1-.1-.26-.1-.36 0l-1.07 1.05c-.1.1-.1.26 0 .36l2.41 2.41c.1.1.26.1.36 0l1.06-1.06c.11-.09.11-.25.01-.35\"/><path fill=\"#d3d3d3\" d=\"m12.205 17.966l1.53 1.53c.24.24.24.62 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0m-2.01 2.02l1.53 1.53c.23.23.23.61 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0\"/><path fill=\"#635994\" d=\"M25.055 8.536L24.5 7l-1.325-.344l-9.53 9.53c-.25.25-.25.65 0 .89l.99.99c.25.25.65.25.89 0z\"/><path fill=\"#ca0b4a\" d=\"m26.195 8.406l1.08-1.81c.12-.2.36-.29.58-.2c.57.22 1.24.1 1.68-.38c.54-.58.55-1.49.02-2.07c-.52-.57-1.26-.58-1.97-.26l-4.1 1.89c-.45.25-.53.86-.17 1.23l1.7 1.7c.34.33.9.29 1.18-.1\"/></g>","stadium":"<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"M4 11H3v3.73c-.37.324-.66.74-.83 1.21l-.01.03q-.003.015-.01.03c-.07.2-.11.41-.13.63c-.01.1-.02.2-.02.3V29h28V16.93c0-.15-.01-.3-.04-.44c-.02-.17-.06-.34-.11-.49q-.007-.015-.01-.03l-.01-.03A2.94 2.94 0 0 0 27.07 14H27v-3h-1v3h-3v-3h-1v3h-2v-2h-1v2h-6v-2h-1v2H8v-3H7v3H4.93c-.324 0-.637.054-.93.152z\"/><path fill=\"#212121\" d=\"M11.959 12h8.082a.96.96 0 0 0 .959-.96V6.96a.96.96 0 0 0-.959-.96h-8.082a.96.96 0 0 0-.959.96v4.08c0 .53.43.96.959.96M13 22.993A2.993 2.993 0 0 1 16 20c1.66 0 3 1.337 3 2.993V29h-6zm-9 1.999A2.99 2.99 0 0 1 7 22c1.65 0 3 1.346 3 2.991V29H4zM25 22c-1.66 0-3 1.338-3 2.996V29h6v-4.004A3.007 3.007 0 0 0 25 22\"/><path fill=\"#f8312f\" d=\"M30 16.94v.07H2v-.07c0-.1.01-.2.02-.3c.02-.22.06-.43.13-.63h27.7c.05.15.09.32.11.49c.03.14.04.29.04.44M5.97 3.52a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0M19.505 8h-1.01A.5.5 0 0 1 18 7.5c0-.276.222-.5.495-.5h1.01c.273 0 .495.224.495.5s-.222.5-.495.5M3 10.413v1.142c0 .32.4.531.769.41l1.946-.62c.38-.12.38-.551 0-.671l-2.006-.651c-.34-.09-.709.1-.709.39m4 0v1.142c0 .32.4.531.769.41l1.946-.62c.38-.12.38-.551 0-.671l-2.006-.651c-.34-.09-.709.1-.709.39m15 1.138v-1.144c0-.294.37-.486.709-.375l2.006.648c.38.122.38.547 0 .668l-1.946.618c-.37.122-.769-.101-.769-.415m4-1.14v1.144c0 .32.4.531.769.41l1.947-.61c.379-.121.379-.542 0-.673l-2.007-.651c-.34-.11-.709.09-.709.38m-7 .089a.5.5 0 1 0 1.002-.002A.5.5 0 0 0 19 10.5m4.49-1.48a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1m4.45-5.49a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0\"/><path fill=\"#8d65c5\" d=\"M11.47 5.02a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1M5.81 8.83c-.2.2-.52.2-.72 0l-.96-.96c-.2-.2-.2-.52 0-.72s.52-.2.72 0l.96.96c.2.2.2.52 0 .72m16.26-2.96c.2.2.52.2.72 0s.2-.52 0-.72l-.96-.96c-.2-.2-.52-.2-.72 0s-.2.52 0 .72z\"/><path fill=\"#ffb02e\" d=\"M8.88 4.83c-.2.2-.52.2-.72 0s-.2-.52 0-.72l.96-.96c.2-.2.52-.2.72 0s.2.52 0 .72zM12 7.5a.5.5 0 0 0 .5.5c.275 0 .51-.224.5-.5a.5.5 0 0 0-1 0m.424 3.5h1.152a.414.414 0 0 0 .424-.424V9.424A.427.427 0 0 0 13.575 9h-1.15a.427.427 0 0 0-.425.424v1.152c0 .232.192.424.424.424M28.47 9a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1\"/><path fill=\"#00d26a\" d=\"M25.81 7.83c-.2.2-.52.2-.72 0a.526.526 0 0 1 0-.72l.96-.96c.2-.2.52-.2.72 0s.2.52 0 .72zM15 7.5a.5.5 0 0 0 .5.5c.286 0 .51-.224.5-.5a.5.5 0 0 0-1 0m.424 3.5h1.152c.242 0 .434-.189.424-.418V9.448a.424.424 0 0 0-.424-.418h-1.152a.424.424 0 0 0-.424.418v1.134c0 .229.192.418.424.418M7.49 8.02a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1\"/></g>","video-camera":"<g fill=\"none\"><path fill=\"#321b41\" d=\"M2 9a1 1 0 0 1 1-1h.14a.86.86 0 0 1 .86.86a.9.9 0 0 0 .044.272l.85 2.552a1 1 0 0 1 0 .632l-.85 2.551A.9.9 0 0 0 4 15.14a.86.86 0 0 1-.86.86H3a1 1 0 0 1-1-1zm27 5h-1l-1 4l1 4h1a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1M16.5 25L7 26v2a2 2 0 0 0 2 2h15a2 2 0 0 0 2-2v-2zM18 10H6l1 4h15a4 4 0 0 0-4-4\"/><path fill=\"#d3d3d3\" d=\"M4 9h1.5A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15H4zm3 5h19v12H7zm6.5 13a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1z\"/><path fill=\"#ca0b4a\" d=\"M19 27.5a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0\"/><path fill=\"#e6e6e6\" d=\"M26 14h2v8h-2zM9 16a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v2h1a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1h-1v2a1 1 0 0 1-1 1H10a1 1 0 0 1-1-1z\"/><path fill=\"#321b41\" d=\"M11 18a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1z\"/></g>","crown":"<g fill=\"none\"><path fill=\"#00a6ed\" fill-rule=\"evenodd\" d=\"M6.94 23.5a1.58 1.58 0 1 1-3.16 0a1.58 1.58 0 0 1 3.16 0m21.26 0a1.58 1.58 0 1 1-3.16 0a1.58 1.58 0 0 1 3.16 0\" clip-rule=\"evenodd\"/><path fill=\"#e19747\" fill-rule=\"evenodd\" d=\"m10.25 13.27l3.18 4.27l-6.59.76l2.12-4.89c-.51-.2-.87-.7-.87-1.28c0-.76.62-1.38 1.38-1.38a1.383 1.383 0 0 1 .78 2.52m12.76.14l2.12 4.89l-6.59-.76l3.18-4.27c-.36-.25-.6-.67-.6-1.14c0-.76.62-1.38 1.38-1.38s1.38.62 1.38 1.38c0 .58-.36 1.08-.87 1.28\" clip-rule=\"evenodd\"/><path fill=\"#ffb02e\" d=\"M29.98 13.09c0-.76-.62-1.38-1.38-1.38s-1.38.62-1.38 1.38c0 .28.09.55.23.76c-.22 0-.44.05-.65.19l-3.93 2.54c-.52.33-1.2.21-1.57-.29l-4.37-5.93a.7.7 0 0 0-.11-.13a1.721 1.721 0 1 0-1.66 0c-.04.04-.08.08-.11.13l-4.37 5.93c-.36.5-1.05.62-1.57.29l-3.93-2.54c-.21-.14-.43-.19-.65-.19c.15-.22.23-.48.23-.76c0-.76-.62-1.38-1.38-1.38S2 12.33 2 13.09s.62 1.38 1.38 1.38c.05 0 .1 0 .14-.01c-.13.23-.18.5-.12.79L6 28.22c.19.93 1.01 1.6 1.96 1.6h16.06c.95 0 1.77-.67 1.96-1.6l2.6-12.97c.06-.29 0-.57-.12-.79c.05 0 .1.01.14.01c.76 0 1.38-.62 1.38-1.38\"/><path fill=\"#00a6ed\" d=\"M15.99 26a2.5 2.5 0 1 0 0-5a2.5 2.5 0 0 0 0 5\"/><path fill=\"#f8312f\" fill-rule=\"evenodd\" d=\"M11 23.5a1.5 1.5 0 1 1-3 0a1.5 1.5 0 0 1 3 0m13 0a1.5 1.5 0 1 1-3 0a1.5 1.5 0 0 1 3 0\" clip-rule=\"evenodd\"/></g>","repeat-button":"<g fill=\"none\"><path fill=\"#00a6ed\" d=\"M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z\"/><path fill=\"#fff\" d=\"m25.865 10.218l-3.4-3.108c-.238-.24-.654-.062-.665.28v1.27a.36.36 0 0 1-.363.364h-9.865C8.505 9.033 6 11.507 6 14.563v3.151a.36.36 0 0 0 .603.27l2.245-2.058a.33.33 0 0 0 .115-.25v-1.102a2.62 2.62 0 0 1 2.62-2.62l9.864.031c.198 0 .364.167.364.364v1.268c0 .343.405.53.655.291l3.399-3.118a.374.374 0 0 0 0-.572M6.135 21.771l3.4 3.108c.238.24.654.063.665-.28V23.33a.36.36 0 0 1 .363-.363h9.865c3.067-.01 5.572-2.485 5.572-5.541v-3.113a.36.36 0 0 0-.603-.27L23.152 16.1a.33.33 0 0 0-.115.25v1.066a2.62 2.62 0 0 1-2.62 2.62l-9.864-.032a.37.37 0 0 1-.364-.364v-1.268c0-.343-.405-.53-.655-.291l-3.399 3.118a.375.375 0 0 0 0 .572\"/></g>","glasses":"<g fill=\"none\"><path fill=\"#533566\" d=\"M2.99 10a.997.997 0 0 0-.99.999V11c0 .5.252.75.504 1.002c.253.251.506.503.506 1.006v.155a4 4 0 0 0-.006.217v2.24c0 2.95 2.204 5.37 4.933 5.37H9.91c2.803 0 5.09-2.48 5.09-5.52v-1.473h.004c0-.536.314-.997.999-.997c.64 0 .959.397.997.894v1.576c0 3.04 2.28 5.51 5.087 5.51h1.975c2.723 0 4.948-2.4 4.948-5.36v-1.616h.003V13c0-.499.246-.748.492-.997c.245-.249.49-.497.495-.993v-.014a.997.997 0 0 0-.99-.996h-9.02a1 1 0 0 0-.18.017a3.02 3.02 0 0 0-1.854.933q-.124.117-.24.235c-.428.428-.819.819-1.713.819c-.914 0-1.29-.38-1.728-.821a10 10 0 0 0-.261-.257a3 3 0 0 0-1.815-.908A1 1 0 0 0 12.01 10z\"/><path fill=\"#83cbff\" d=\"M24.053 20.005c2.215 0 3.95-1.995 3.95-4.395v-2.23c0-1.31-.913-2.38-2.123-2.38h-5.76c-1.21 0-2.105 1.07-2.114 2.38v2.08c0 2.49 1.782 4.545 4.071 4.545zM14.005 15.47c0 2.48-1.799 4.534-4.095 4.534H7.946c-2.213 0-3.943-1.984-3.943-4.384v-2.24c0-1.31.91-2.38 2.117-2.38h5.763c1.208 0 2.123 1.07 2.123 2.38z\"/><path fill=\"#fff\" d=\"M25.773 15.901c1.014-.345 1.499-1.473 1.072-2.518c-.427-1.056-1.603-1.63-2.617-1.286c-1.015.345-1.5 1.474-1.073 2.519s1.603 1.63 2.617 1.285m-14 .004c1.014-.345 1.499-1.474 1.072-2.52c-.427-1.055-1.603-1.63-2.618-1.285c-1.014.335-1.498 1.474-1.072 2.52c.427 1.045 1.603 1.62 2.618 1.285\"/></g>","abacus":"<g fill=\"none\"><path fill=\"#d3d3d3\" d=\"M29 8H3v1h26zm0 5H3v1h26zM3 18h26v1H3zm26 5H3v1h26z\"/><path fill=\"#ff6723\" d=\"M8 2a6 6 0 0 0-6 6v16a6 6 0 0 0 6 6h16a6 6 0 0 0 6-6V8a6 6 0 0 0-6-6zm0 2h16a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4\"/><path fill=\"#f70a8d\" d=\"M6 8a1.5 1.5 0 1 1 3 0a1.5 1.5 0 1 1 3 0a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0v1a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0a1.5 1.5 0 1 1-3 0zm18.5-1.5A1.5 1.5 0 0 0 23 8v1a1.5 1.5 0 0 0 3 0V8a1.5 1.5 0 0 0-1.5-1.5\"/><path fill=\"#00a6ed\" d=\"M6 13a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0v1a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0zm18.5-1.5A1.5 1.5 0 0 0 23 13v1a1.5 1.5 0 0 0 3 0v-1a1.5 1.5 0 0 0-1.5-1.5\"/><path fill=\"#fcd53f\" d=\"M6 18a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0v1a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0zm18.5-1.5A1.5 1.5 0 0 0 23 18v1a1.5 1.5 0 0 0 3 0v-1a1.5 1.5 0 0 0-1.5-1.5\"/><path fill=\"#00d26a\" d=\"M6 23a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 1 3 0v1a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 1-3 0zm18.5-1.5A1.5 1.5 0 0 0 23 23v1a1.5 1.5 0 0 0 3 0v-1a1.5 1.5 0 0 0-1.5-1.5\"/></g>","woman-singer":"<g fill=\"none\"><path fill=\"#f1a11e\" d=\"M22.178 13.424c.208-.435.322-.918.322-1.43c0-.672-.199-1.297-.55-1.818a3.16 3.16 0 0 1-.53-1.77v-.01A3.3 3.3 0 0 0 18.126 5.1a.56.56 0 0 1-.454-.227A3.25 3.25 0 0 0 15 3.5c-1.098 0-2.074.54-2.67 1.373a.55.55 0 0 1-.455.237A3.3 3.3 0 0 0 8.58 8.405v.01c0 .634-.18 1.24-.53 1.77a3.26 3.26 0 0 0-.55 1.81c0 .51.114.994.322 1.43a.54.54 0 0 1 0 .454A3.213 3.213 0 0 0 10.71 18.5h8.57c1.771 0 3.21-1.44 3.21-3.21c0-.502-.113-.985-.321-1.411a.58.58 0 0 1 .009-.455\"/><path fill=\"#433b6b\" d=\"M7.137 20.952A12.25 12.25 0 0 0 3 29h8v-4.945zM19 29h8a12.26 12.26 0 0 0-4.14-8.043L19 24.055z\"/><path fill=\"#fcb100\" d=\"M14.527 17c-1.554 0-3.08.225-4.527.648l1.473 7.77c.964.37 2.01.582 3.107.582a8.9 8.9 0 0 0 2.933-.503L19 17.662A15.1 15.1 0 0 0 14.527 17\"/><path fill=\"#e6e6e6\" d=\"m12.5 24l.987 5h3.037l.976-4.947a7.4 7.4 0 0 1-2.428.4A7.2 7.2 0 0 1 12.5 24\"/><path fill=\"#8b62bf\" d=\"M5.172 16.858L11 29h3l-2.5-12.5H5.397a.25.25 0 0 0-.225.358m19.656 0L19 29h-3l2.5-12.5h6.103a.25.25 0 0 1 .225.358\"/><path fill=\"#ffc83d\" d=\"M18.911 8.86h-3.172a3.82 3.82 0 0 1-3.144-1.657a.258.258 0 0 0-.455.057l-.076.189c-.236.55-.662.975-1.193 1.212c-.028.01-.066.028-.104.038c-.227.123-.776.483-.795 1.43l.132 3.163c.114 2.803 2.273 4.678 4.896 4.678s4.782-1.875 4.896-4.678l.123-3.012c0-1.325-.928-1.42-1.108-1.42\"/><path fill=\"#f92f60\" d=\"M14.128 8.502a3.83 3.83 0 0 1-1.533-1.3a.27.27 0 0 0-.169-.107l-1.947 5.687h1.818l-.495 2.718l3.626-5.17h-1.89z\"/><path fill=\"#000\" d=\"M12.396 10.697c.559 0 1.013.388 1.307.824q-.345.103-.676.197c-.444.127-.877.25-1.332.409l-.473-.426c-.19-.18-.18-.502.038-.654a2 2 0 0 1 1.136-.35m5.218 0c-.56 0-1.023.388-1.307.824q.369.111.727.213c.422.121.84.242 1.28.393l.474-.426c.19-.18.18-.502-.038-.654a2 2 0 0 0-1.136-.35\"/><path fill=\"#fff\" d=\"M12.566 10.801c-.653 0-1.202.445-1.354 1.051a.283.283 0 0 0 .275.341h2.225c.142 0 .256-.132.227-.265a1.4 1.4 0 0 0-1.373-1.127m4.868 0c.653 0 1.202.445 1.354 1.051c.038.17-.095.341-.265.341h-2.226c-.142 0-.255-.133-.227-.265a1.39 1.39 0 0 1 1.364-1.127\"/><path fill=\"#7d4533\" d=\"M11.885 11.957a.89.89 0 1 1 1.78 0c0 .075-.01.16-.038.236h-1.714a1 1 0 0 1-.029-.236m6.232 0a.89.89 0 0 0-.89-.89a.875.875 0 0 0-.881.89c0 .085.01.16.028.236h1.714a1 1 0 0 0 .029-.236\"/><path fill=\"#000\" d=\"M12.765 11.445a.51.51 0 0 1 .511.511a.43.43 0 0 1-.066.237h-.9a.513.513 0 0 1 .455-.748m4.47 0a.51.51 0 0 0-.511.511c0 .085.018.161.066.237h.9a.513.513 0 0 0-.455-.748\"/><path fill=\"#ed9200\" d=\"M12.633 11.606a.16.16 0 1 1-.322 0a.16.16 0 0 1 .322 0m4.46 0a.16.16 0 1 1-.322 0a.16.16 0 0 1 .322 0m-2.439.184l-.496 1.738c-.103.356.14.722.487.722h.73c.345 0 .589-.366.486-.722l-.496-1.738c-.103-.387-.599-.387-.71 0\"/><path fill=\"#990839\" d=\"M15 15.206c-.55 0-1.07-.14-1.508-.385c-.153-.085-.306.096-.214.246c.367.587.999.982 1.723.982c.723 0 1.355-.395 1.722-.982c.092-.15-.071-.32-.214-.246a3.1 3.1 0 0 1-1.508.385\"/><path fill=\"#d37034\" d=\"M18.4 10.148a.22.22 0 0 0 .132.038c.095 0 .18-.048.227-.142a.265.265 0 0 0-.094-.37c-.029-.019-.9-.502-1.894-.322a.267.267 0 0 0-.218.313c.028.151.17.246.313.218c.736-.13 1.4.2 1.516.257zm-7.17-.095a.28.28 0 0 0 .238.132a.3.3 0 0 0 .132-.028c.01-.01.73-.407 1.534-.265a.256.256 0 0 0 .303-.218c.029-.142-.075-.284-.217-.312c-.954-.182-1.785.263-1.886.317l-.008.005a.273.273 0 0 0-.095.369\"/><path fill=\"#f59f00\" d=\"M27 21c.551 0 1 .41 1 .912V24h-2v-2.088c0-.503.449-.912 1-.912\"/><path fill=\"#321b41\" d=\"M25.68 19.67a2.46 2.46 0 1 0 0-4.92a2.46 2.46 0 0 0 0 4.92\"/><path fill=\"#d3d3d3\" d=\"m23.32 16.54l4.77.02c.31 0 .57.26.57.57c0 .32-.25.57-.57.57l-4.77-.02c-.32 0-.57-.25-.57-.57s.25-.57.57-.57m1.55 8.97c.04.4.37.7.77.7c.39 0 .73-.29.78-.69l.72-6.33l-2.93-.01z\"/><path fill=\"#f4f4f4\" d=\"M25.65 21.57a.48.48 0 1 0 0-.96a.48.48 0 0 0 0 .96\"/><path fill=\"#ffc83d\" d=\"M23.785 23.021c-.416 0-.766.363-.785.822a.88.88 0 0 0 .34.737a.88.88 0 0 0-.34.715c0 .3.133.555.34.716a.88.88 0 0 0-.34.715c0 .299.133.555.34.715a.9.9 0 0 0-.34.737c.01.47.369.822.785.822h3.336c.482 0 .879-.438.879-.993v-4.014c0-.545-.387-.993-.879-.993h-3.336z\"/></g>","studio-microphone":"<g fill=\"none\"><path fill=\"#998ea4\" d=\"M18.209 25.01h-4.39v1.24h4.39z\"/><path fill=\"#b4acbc\" d=\"M17.289 2h-2.56c-2.55 0-4.63 2.07-4.63 4.63v10.74c0 2.56 2.07 4.63 4.63 4.63h2.56c2.56 0 4.63-2.07 4.63-4.63V6.63c0-2.56-2.08-4.63-4.63-4.63m6.63 10.88a1 1 0 0 1 1 1v4.29A6.83 6.83 0 0 1 18.09 25h-.001l-4.258.01h-.002c-3.764 0-6.82-3.059-6.82-6.83v-4.29a1 1 0 1 1 2 0v4.29a4.83 4.83 0 0 0 4.819 4.83l4.258-.01h.003a4.83 4.83 0 0 0 4.83-4.83v-4.29a1 1 0 0 1 1-1M11.289 26h9.44c.93 0 1.78.51 2.21 1.32l.99 1.82c.21.39-.07.86-.51.86H8.589c-.44 0-.72-.47-.51-.86l.99-1.82c.44-.81 1.3-1.32 2.22-1.32\"/><path fill=\"#212121\" d=\"M10.099 8.12h4.76a.749.749 0 1 1 0 1.5h-4.76zm7.06 0h4.76v1.5h-4.76a.749.749 0 1 1 0-1.5m-7.06 3.19h4.76c.42 0 .75.33.75.75c0 .41-.33.75-.75.75h-4.76zm0 3.18h4.76a.749.749 0 1 1 0 1.5h-4.76zm11.82-3.18h-4.76c-.42 0-.75.33-.75.75c0 .41.33.75.75.75h4.76zm-4.76 3.18h4.76v1.5h-4.76a.749.749 0 1 1 0-1.5\"/></g>","film-projector":"<g fill=\"none\"><path fill=\"#636363\" d=\"M18.447 18.796a6 6 0 1 0 3.106-11.592a6 6 0 0 0-3.106 11.592m2.6-8.034a.5.5 0 0 1-.836-.224l-.557-2.08a.5.5 0 0 1 .612-.613l2.08.557a.5.5 0 0 1 .225.837zm-2.095 4.476a.5.5 0 0 1 .836.224l.558 2.08a.5.5 0 0 1-.612.613l-2.081-.558a.5.5 0 0 1-.224-.836zm-1.19-1.19L16.24 15.57a.5.5 0 0 1-.837-.224l-.557-2.08a.5.5 0 0 1 .612-.613l2.081.557a.5.5 0 0 1 .224.837m4.7-1.26a.5.5 0 0 1-.224-.836l1.523-1.523a.5.5 0 0 1 .836.224l.558 2.08a.5.5 0 0 1-.613.613zm-.436 1.626l2.08.557a.5.5 0 0 1 .225.837l-1.523 1.523a.5.5 0 0 1-.837-.224l-.557-2.08a.5.5 0 0 1 .612-.613m-3.44-3.44a.5.5 0 0 1-.612.612l-2.081-.558a.5.5 0 0 1-.224-.836l1.523-1.523a.5.5 0 0 1 .836.224zm2.468 2.308a1.09 1.09 0 1 1-2.108-.564a1.09 1.09 0 0 1 2.108.564M10.25 19.263a5.5 5.5 0 1 0-5.5-9.526a5.5 5.5 0 0 0 5.5 9.526m-3.5-6.928a.5.5 0 0 1-.75.433l-1.5-.866a.5.5 0 0 1 0-.866L6 10.17a.5.5 0 0 1 .75.433zm1.5 4.33a.5.5 0 0 1 .75-.433l1.5.866a.5.5 0 0 1 0 .866L9 18.83a.5.5 0 0 1-.75-.433zm-1.5 0v1.732a.5.5 0 0 1-.75.433l-1.5-.866a.5.5 0 0 1 0-.866l1.5-.866a.5.5 0 0 1 .75.433M9 12.768a.5.5 0 0 1-.75-.433v-1.732A.5.5 0 0 1 9 10.17l1.5.866a.5.5 0 0 1 0 .866zm.75 1.299l1.5-.866a.5.5 0 0 1 .75.433v1.732a.5.5 0 0 1-.75.433l-1.5-.866a.5.5 0 0 1 0-.866m-4.5 0a.5.5 0 0 1 0 .866l-1.5.866a.5.5 0 0 1-.75-.433v-1.732a.5.5 0 0 1 .75-.433zM8.366 14a1 1 0 1 1-1.732 1a1 1 0 0 1 1.732-1\"/><path fill=\"#bebebe\" d=\"M25 13a5 5 0 1 0-10 0a5 5 0 0 0 10 0m1 0a6 6 0 1 1-12 0a6 6 0 0 1 12 0m-14 1.5a4.5 4.5 0 1 0-9 0a4.5 4.5 0 0 0 9 0m1 0a5.5 5.5 0 1 1-11 0a5.5 5.5 0 0 1 11 0\"/><path fill=\"#9b9b9b\" d=\"M8 17a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-2h3v-5h-3v-2a2 2 0 0 0-2-2z\"/><path fill=\"#ca0b4a\" d=\"M21 26a1 1 0 1 1-2 0a1 1 0 0 1 2 0\"/><path fill=\"#f4f4f4\" d=\"M21 21a1 1 0 1 1-2 0a1 1 0 0 1 2 0\"/><path fill=\"#321b41\" d=\"M8.5 22a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM8 24.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5\"/><path fill=\"#636363\" d=\"M25 20.118a1 1 0 0 1 .553-.894l3-1.5a1 1 0 0 1 1.447.894v9.905a1 1 0 0 1-1.371.928l-3-1.2a1 1 0 0 1-.629-.928z\"/></g>","writing-hand":"<g fill=\"none\"><path fill=\"#d67d00\" d=\"M9.995 15.583a2.5 2.5 0 0 1 5 0v8.42h6.95v-4h8.04v8.76c0 .68-.55 1.24-1.24 1.24h-9.24c-2.49 0-4.51-2.02-4.51-4.51v2.01a2.5 2.5 0 0 1-5 0z\"/><path fill=\"#ffc83d\" d=\"m13.045 9.653l15.85 6.88c.67.29 1.1.94 1.1 1.67v9.81h-6.81c-1.88 0-3.57-.86-4.62-2.3c-.49-.67-1.4-.85-2.12-.45l-3.26 1.82A3.005 3.005 0 0 1 9.095 26H8v-3.5l-1.325.013a2.52 2.52 0 0 1-2.17 1.25c-.43 0-.86-.11-1.25-.34c-1.2-.7-1.61-2.22-.92-3.42l5.2-8.68a4.42 4.42 0 0 1 5.51-1.67M8.125 20h4.125v.69l2.265-1.307q.228-.131.465-.218a3.487 3.487 0 0 0-3.475-3.162c-.67 0-1.29 1.36-1.62 1.95z\"/><path fill=\"#f95725\" d=\"m19.185 2.083l2.38 1.38c.3.17.4.55.23.85l-9.401 16.294l-2.21 1.276a3.005 3.005 0 0 0-.991 4.272l-.558.968c-.16.28-.39.53-.66.72l-2.75 2.08a.468.468 0 0 1-.73-.42l.38-3.44c.03-.34.13-.67.3-.96l13.16-22.79c.17-.3.55-.4.85-.23\"/><path fill=\"#fbb8ab\" d=\"m8.552 27.256l-3.43-2.058a2.3 2.3 0 0 0-.247.865L4.61 28.46l1.469.816l1.896-1.433c.226-.16.424-.361.577-.587\"/><path fill=\"#000\" d=\"m4.685 27.723l-.19 1.78c-.03.39.41.64.73.42l1.4-1.07z\"/><path fill=\"#d3d3d3\" d=\"m16.395 5.673l3.46 2l1.04-1.8l-3.46-2z\"/></g>","tomato":"<g fill=\"none\"><path fill=\"#008463\" d=\"M15.99 5a1 1 0 0 1 1 1v4.42a1 1 0 1 1-2 0V6a1 1 0 0 1 1-1\"/><path fill=\"#f8312f\" d=\"M19.97 9.99H12c-5.53 0-10 4.48-10 10c0 5.53 4.48 10 10 10h7.96c5.53 0 10-4.48 10-10c.01-5.52-4.47-10-9.99-10\"/><path fill=\"#00d26a\" d=\"M15.4 12.66H9.64c-3.13 0-5.66-2.53-5.66-5.66h5.76c3.13 0 5.66 2.53 5.66 5.66M27.97 7h-5.76c-3.13 0-5.66 2.53-5.66 5.66h5.76c3.13 0 5.66-2.53 5.66-5.66\"/><path fill=\"#00f397\" d=\"M5.75 15.07h5.77a5.65 5.65 0 0 0 4.468-2.187a5.65 5.65 0 0 0 4.472 2.187h5.76c0-3.12-2.54-5.66-5.66-5.66h-9.15c-3.13 0-5.66 2.53-5.66 5.66\"/></g>","soccer-ball":"<g fill=\"none\"><circle cx=\"16\" cy=\"16\" r=\"13.527\" fill=\"#f4f4f4\"/><path fill=\"#bebebe\" d=\"M10.743 5.394a.5.5 0 0 0-.566-.424l-.495.07a.5.5 0 0 0-.424.566l.5 3.5a.5.5 0 0 0 .565.425l.495-.071a.5.5 0 0 0 .425-.566zm9.093 1.659a.5.5 0 0 0-.671-.224l-5 2.5a.5.5 0 0 0-.224.671l.224.447a.5.5 0 0 0 .67.224l5-2.5a.5.5 0 0 0 .224-.67zm4.412 2.891a.5.5 0 0 0-.536-.461l-.499.037a.5.5 0 0 0-.46.537l.5 6.646a.5.5 0 0 0 .535.46l.499-.037a.5.5 0 0 0 .461-.536zM9.336 11.553a.5.5 0 0 0-.671-.224l-5.823 2.912a.5.5 0 0 0-.274.397q-.02.195-.034.393a.5.5 0 0 0 .052.259l.079.158a.5.5 0 0 0 .67.223l6-3a.5.5 0 0 0 .224-.67zm5.042 2.299a.5.5 0 0 0-.684.18l-.252.432a.5.5 0 0 0 .18.684l6 3.5a.5.5 0 0 0 .684-.18l.252-.432a.5.5 0 0 0-.18-.684zm-4.085 1.629a.5.5 0 0 0-.54.457l-.5 6a.5.5 0 0 0 .457.54l.498.041a.5.5 0 0 0 .54-.456l.5-6a.5.5 0 0 0-.457-.54zm18.543 2.072a.5.5 0 0 0-.671-.224l-3 1.5a.5.5 0 0 0-.224.671l.224.448a.5.5 0 0 0 .67.223l3-1.5a.5.5 0 0 0 .224-.67zm-24.778.946a.5.5 0 0 0-.706-.038l-.311.28a.5.5 0 0 0-.151.491l.044.177a.5.5 0 0 0 .113.208l4.396 4.885a.5.5 0 0 0 .706.037l.371-.334a.5.5 0 0 0 .038-.706zm16.792 3.065a.5.5 0 0 0-.664-.245l-6.5 3a.5.5 0 0 0-.245.664l.21.454a.5.5 0 0 0 .664.244l6.5-3a.5.5 0 0 0 .244-.663zm2.464.909a.5.5 0 0 0-.558.434l-.5 4a.5.5 0 0 0 .434.558l.19.024a.5.5 0 0 0 .33-.073q.177-.113.351-.23a.5.5 0 0 0 .216-.352l.467-3.74a.5.5 0 0 0-.434-.559zM9.677 25.97a.5.5 0 0 0-.707 0l-.51.51a.5.5 0 0 0 .076.77q.221.148.448.286a.5.5 0 0 0 .614-.073l.432-.432a.5.5 0 0 0 0-.707zm3.773.43a.5.5 0 0 0-.7.1l-.3.4a.5.5 0 0 0 .1.7c1.098.824 2.408 1.357 3.57 1.685q.345.097.674.172a.5.5 0 0 0 .146.011a13.5 13.5 0 0 0 1.785-.243a.5.5 0 0 0-.064-.989a11 11 0 0 1-2.133-.395c-1.054-.297-2.176-.764-3.078-1.44\"/><path fill=\"#3f5fff\" d=\"m7.243 6.69l2.63-.658a1 1 0 0 0 .242-.096l3.66-2.033a1 1 0 0 0 .51-.79a12.96 12.96 0 0 0-7.384 3.602a1 1 0 0 0 .342-.026m-3.738 12.91A13 13 0 0 1 3 16c0-1.427.23-2.8.655-4.084L4 14.398V19.5zm20.855 6.357a12.95 12.95 0 0 1-6.178 2.862l.318-.318l4.5-2zM28.523 12.5A13 13 0 0 1 29 16a13 13 0 0 1-.834 4.592c-.43-.629-.8-1.642-.166-2.592c.8-1.2.667-4.167.5-5.5zm-5.715-7.577q.588.364 1.134.784l1.636 2.618a1 1 0 0 1-.14 1.238l-.886.885a1 1 0 0 1-1.221.15l-3.846-2.307A1 1 0 0 1 19 7.434V5.617a1 1 0 0 1 1.11-.994zM9.629 9.057l-2.237 3.354a1 1 0 0 0 .033 1.155l2.115 2.82a1 1 0 0 0 1.172.33l3.66-1.465a1 1 0 0 0 .628-.928V10.32a1 1 0 0 0-.804-.98l-3.54-.709a1 1 0 0 0-1.027.426m4.781 16.067l-.26 1.83c-.082.568-.63.99-1.201.942c-1.17-.098-2.865-.312-3.949-1.396c-1.1-1.1-1.572-2.02-1.812-2.76c-.138-.43.092-.88.495-1.082l1.798-.899a1 1 0 0 1 1.002.063l3.493 2.328a1 1 0 0 1 .435.974M19 22.198v-4.021a1 1 0 0 1 .629-.928l3.642-1.457a1 1 0 0 1 1.185.347l1.663 2.328a1 1 0 0 1 .044 1.095l-2.292 3.82a1 1 0 0 1-1.075.462l-3.013-.67a1 1 0 0 1-.783-.976\"/><path fill=\"#1c5cd7\" fill-rule=\"evenodd\" d=\"M30 16c0 7.732-6.268 14-14 14S2 23.732 2 16S8.268 2 16 2s14 6.268 14 14M16 29c7.18 0 13-5.82 13-13S23.18 3 16 3S3 8.82 3 16s5.82 13 13 13\" clip-rule=\"evenodd\"/></g>","plus":"<path fill=\"#785dc8\" d=\"M19.05 5.06c0-1.68-1.37-3.06-3.06-3.06s-3.07 1.38-3.06 3.06v7.87H5.06C3.38 12.93 2 14.3 2 15.99c0 1.68 1.38 3.06 3.06 3.06h7.87v7.86c0 1.68 1.37 3.06 3.06 3.06c1.68 0 3.06-1.37 3.06-3.06v-7.86h7.86c1.68 0 3.06-1.37 3.06-3.06c0-1.68-1.37-3.06-3.06-3.06h-7.86z\"/>","multiply":"<path fill=\"#785dc8\" d=\"M7.223 2.893a3.07 3.07 0 0 0-4.33 0a3.084 3.084 0 0 0 0 4.34l8.747 8.744l-8.737 8.746a3.07 3.07 0 0 0 0 4.33a3.07 3.07 0 0 0 4.33 0l8.74-8.745l8.74 8.735a3.07 3.07 0 0 0 4.33 0a3.07 3.07 0 0 0 0-4.33l-8.738-8.738l8.747-8.752a3.07 3.07 0 0 0 0-4.33c-1.2-1.19-3.15-1.19-4.34 0l-8.74 8.749z\"/>","divide":"<path fill=\"#785dc8\" d=\"M16 11a4 4 0 1 0 0-8a4 4 0 0 0 0 8M2 16.5c0-1.68 1.38-3.06 3.06-3.06h21.85c1.69 0 3.06 1.38 3.06 3.06c0 1.69-1.38 3.06-3.06 3.06H5.06C3.38 19.57 2 18.19 2 16.5M20 26a4 4 0 1 1-8 0a4 4 0 0 1 8 0\"/>","handshake":"<g fill=\"none\"><path fill=\"#ffc83d\" d=\"M11.406 6.156c-5.275-.65-7.156 2-8.062 3.219c-2.469 3.64-.985 7.64.812 9.563c0 0 10.094 9.828 10.375 10.093s.946 1.172 2.547.914c1.398-.225 1.797-1.914 1.797-1.914s1.032.842 2.516 0c1.156-.656 1.109-1.968 1.109-1.968s1.238.62 2.563-.5c1.192-1.01.453-2.782.453-2.782s1.07.176 1.828-.656c1.025-1.125.672-2.547 0-3.187L19.625 10.5l-.594-3.125z\"/><path fill=\"#d67d00\" d=\"m26.707 22.593l-2.226-2.257a.5.5 0 1 0-.712.703l1.764 1.788l-.017-.046s.582.096 1.191-.188m-2.729 3.557l-2.31-2.563a.5.5 0 0 0-.743.67l1.66 1.841c.199.076.73.232 1.393.053m-3.402 2.2l-1.806-1.913a.5.5 0 1 0-.727.687l.904.957c.199.13.795.45 1.629.269m-2.173.703c-.759.202-2.167.265-3.137-.773l-.776.71l.041.04q.044.042.1.1c.328.34 1.01 1.046 2.447.814c.622-.1 1.046-.49 1.325-.892\"/><path fill=\"#f59f00\" d=\"M6.375 6.813c-1.687 2.166-4.287 7.775.313 11.625L5.24 19.993l-1.084-1.055C2.36 17.016.875 13.016 3.344 9.375l.04-.055c.525-.706 1.366-1.839 2.95-2.567z\"/><path fill=\"#d67d00\" d=\"M17.25 23.688c1.203 1.39-.3 3.162-1 3.906L5.669 16.584c1.974-2.002 3.278-2.203 4.16-1.334c.88.869.468 1.484.468 1.484s1.194-.678 2.453.563c1.26 1.241.39 2.187.39 2.187s1.3-.234 2.22.797c1.03 1.157.374 2.5.374 2.5s.79.068 1.516.907\"/><path fill=\"#ffc83d\" d=\"M12.438 8c3.234-1.297 8.14-1.953 10.39-1.984c1.531 0 3.481.37 5.547 2.797c3.3 3.874.828 8.296-1.125 10.093V17.5s-7.506-6.536-7.75-6.766c-.45-.425-2.302-.296-2.5-.234c-.604.188-1.65.5-3 1c-1.098.407-1.969.078-2.328-.766c-.36-.843-.842-2.09.765-2.734\"/><path fill=\"#d67d00\" d=\"M28.31 17.71a8.4 8.4 0 0 1-1.06 1.196c-2.76-2.406-8.378-7.325-8.828-7.75s-.974-.406-1.172-.344A79 79 0 0 0 13.75 12c-1.098.407-2.203-.422-2.562-1.266c-.33-.771-.356-1.879.87-2.556l.632-.277l.05-.019c-1.953 1.468-.228 3.262 1.385 3.056c.567-.073 1.5-.266 2.406-.5c.36-.094.713-.259 1.046-.414c.625-.293 1.18-.552 1.58-.243c1.5 1.165 5.976 4.968 9.154 7.929\"/><path fill=\"#ffc83d\" d=\"M8.82 16.879a2.203 2.203 0 0 0-3.09-.398L3.812 18.1c-.883.735-1.112 2.11-.467 3.002c.584.808 1.48 1.142 2.303.908c-.365.835-.334 1.903.367 2.49c.655.547 1.464.922 2.275.669c-.078.535.08 1.121.63 1.705c.52.551 1.276.826 2.087.643c-.107.572.074 1.208.743 1.853c.819.79 2.08.858 3.265-.23l.772-.9c.62-.78 1.478-2.136.196-3.288c-.443-.398-.952-.619-1.481-.62c.287-.7.282-1.558-.55-2.38c-.52-.513-1.157-.736-1.86-.568c.38-.808.371-1.633-.39-2.385c-.691-.683-1.543-1.007-2.643-.39c.194-.596.148-1.228-.24-1.731\"/><path fill=\"#d67d00\" d=\"M9.034 17.242L4.31 21.907c.418.186.873.229 1.31.112l3.469-3.426l-.029.016c.15-.459.156-.94-.026-1.367m3.212 2.584L6.96 25.085c.425.171.878.226 1.332.085l3.807-3.786l-.005.001c.245-.52.328-1.048.153-1.559m2.326 3.071l-4.918 4.498c.404.177.865.231 1.345.125l3.513-3.213c.17-.427.23-.912.06-1.41\"/></g>","heavy-equals-sign":"<path fill=\"#785dc8\" d=\"M5.063 7C3.381 7 2 8.343 2 10c0 1.647 1.381 3 3.063 3h21.874C28.618 13 30 11.657 30 10c0-1.647-1.372-3-3.063-3zm0 12C3.381 19 2 20.343 2 22c0 1.647 1.381 3 3.063 3h21.874C28.618 25 30 23.657 30 22c0-1.647-1.372-3-3.063-3z\"/>","minus":"<path fill=\"#785dc8\" d=\"M2 15.99c0-1.69 1.38-3.06 3.06-3.06h21.85c1.69 0 3.06 1.38 3.06 3.06c0 1.69-1.38 3.06-3.06 3.06H5.06C3.38 19.05 2 17.67 2 15.99\"/>","play-button":"<g fill=\"none\"><path fill=\"#00a6ed\" d=\"M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z\"/><path fill=\"#fff\" d=\"M23.5 15.134a1 1 0 0 1 0 1.732l-12 6.928a1 1 0 0 1-1.5-.866V9.072a1 1 0 0 1 1.5-.866z\"/></g>"};
+const TIPS=[];
+const PHRASES=[];
+const SONGS=[{"id":"theateam","era":"e1","year":2011,"when":"2011年6月（デビュー曲）","icon":"a-button-blood-type","yt":"UAWcs5H-qgQ","wiki":["en:The A Team (Ed Sheeran song)"],"title":"The A Team","kana":"ジ・エイ・ティーム","ja":"ジ・Aチーム","lit":"「Aチーム」","nuance":"ふつう「Aチーム」は、いちばん上の、えらばれたチームのこと。でもこの曲では明るい意味ではない。イギリスでは、とくに危険な薬物を「クラスA」と呼ぶ。その薬物から抜け出せない人たちのことを、皮肉をこめて「Aチーム」と呼んでいる。","insong":"寒い冬の夜に、路上で暮らす若い女性の姿を歌っている。やさしいギターの音とは反対に、つらく悲しい物語。","story":"18才のとき、ホームレスの人を支える団体「クライシス」のクリスマスの集まりで歌い、そこで出会った女性の話をもとに作った。デビュー曲としてイギリスで3位に入り、その年にイギリスでいちばん売れたデビュー曲になった。アメリカのグラミー賞では「最優秀楽曲賞」の候補になった。2012年6月には、エリザベス女王の即位60年を祝うバッキンガム宮殿前のコンサートで、この曲を歌った。"},{"id":"legohouse","era":"e1","year":2011,"when":"2011年11月","icon":"brick","yt":"c4BLVznuWnU","wiki":["en:Lego House"],"title":"Lego House","kana":"レゴウ・ハウス","ja":"レゴ・ハウス","lit":"「レゴの家」","nuance":"おもちゃのブロックで作った家。こわれても、またいちから組み立て直せる。大切な人との関係を、そんなレゴの家にたとえている。LEGO はデンマークの会社の名前で、デンマーク語の「よく遊べ（leg godt）」から作られた。","gram":"名詞を2つ並べて前の名詞が後ろを説明するとき、前の名詞にはふつう複数の s をつけない：a shoe shop（くつ屋。くつはたくさんあっても shoes にしない）、a ticket office（きっぷ売り場）。","insong":"大切な人との関係があぶなくなっていると気づいて、もう一度組み立て直して守りたい、という気持ちを歌っている。","story":"エドは、ありきたりのラブソングにならないように、レゴのような身近なものをたとえに使ったと話している。ミュージック・ビデオでは、映画「ハリー・ポッター」のロン役で知られるルパート・グリントが、エドにそっくりの、ちょっと行きすぎたファンを演じた。イギリスで5位のヒット。2025年には、エドの「ア・リトル・モア」のビデオで、14年ぶりにルパートが登場した。"},{"id":"givemelove","era":"e1","year":2012,"when":"2012年11月","icon":"heart-with-arrow","yt":"FOjdXSrtUxA","wiki":["en:Give Me Love (Ed Sheeran song)"],"title":"Give Me Love","kana":"ギヴ・ミー・ラヴ","ja":"ギヴ・ミー・ラヴ","lit":"「わたしに愛をちょうだい」","nuance":"「愛してほしい」という、とてもまっすぐなお願い。命令の形だけれど、ここでは、心からの強い願いになっている。","gram":"Give me a minute.（ちょっと待って＝1分ちょうだい）のように、give me ＋時間 は「〜だけ待って」というよく使う言い方。","insong":"別れたあと、さびしくてたまらず、もう一度愛してほしいと願う気持ちを歌っている。後半は、お願いをくり返しながら、だんだん大きく盛り上がっていく。","story":"デビューアルバム「＋」の最後に入っている曲で、このアルバムからの6枚目（最後）のシングル。エドと、プロデューサーのジェイク・ゴスリング、クリス・レナードの3人で作った。ミュージック・ビデオは、恋の矢を放つ天使「キューピッド」が主人公の、少し暗くて悲しい物語になっている。"},{"id":"sing","era":"e2","year":2014,"when":"2014年4月","icon":"microphone","yt":"tlYcUqEPN58","wiki":["en:Sing (Ed Sheeran song)"],"title":"Sing","kana":"スィング","ja":"シング","lit":"「歌って」","nuance":"たった1語だけれど、動詞で始まるので「歌って！」とさそう文になる。いっしょに声を出そう、と相手をのせる言葉。","insong":"夜の街で気になる相手と出会い、どきどきしながら近づいていく様子を、軽いリズムで歌う。高い裏声も聞きどころ。","story":"アメリカの人気プロデューサー、ファレル・ウィリアムスといっしょに作った曲で、2作目のアルバム「×」の最初のシングル。それまでのギターの弾き語りとはちがうダンス曲で、エドにとって初めてのイギリス1位になった。"},{"id":"thinkingoutloud","era":"e2","year":2014,"when":"2014年9月","icon":"man-dancing","yt":"lp-EO5I60KA","wiki":["en:Thinking Out Loud"],"title":"Thinking Out Loud","kana":"スィンキング・アウト・ラウド","ja":"シンキング・アウト・ラウド","lit":"「声に出して考えている」","nuance":"think out loud は「考えていることを、そのまま口に出す」という決まった言い方。心の中で思っていることを、かざらずに相手に話す感じ。","gram":"think out loud は「考えていることを、そのまま声に出す」という決まった言い方：I'm just thinking out loud.（思ったことを、ちょっと口に出しているだけ）。out loud は aloud（声に出して）と同じ意味。","insong":"年をとって見た目が変わっても、ずっとあなたを愛し続ける、と語りかけるラブソング。結婚式でもよく使われる曲になった。","story":"2014年2月、ウェールズに住むシンガーソングライターのエイミー・ワッジがエドの家に遊びに来たとき、夜中の2時から20分ほどで作ったと言われている。2016年、アメリカのグラミー賞で「最優秀楽曲賞」をとった。ミュージック・ビデオでは、エドがダンサーのブリタニー・チェリーと社交ダンスをおどる。エドはツアーの合間に、毎日何時間もおどる練習をしたという。"},{"id":"photograph","era":"e2","year":2015,"when":"2015年5月","icon":"framed-picture","yt":"nSDgHBxUbVQ","wiki":["en:Photograph (Ed Sheeran song)"],"title":"Photograph","kana":"フォウトグラーフ","ja":"フォトグラフ","lit":"「写真」","nuance":"1枚の写真。この曲では、はなれていても、写真を見れば思い出がよみがえる、大切な思い出のしるし。","gram":"photo（写真）は photograph を短くした言葉。photo（光）＋graph（かいたもの）＝「光でかいたもの」。形が変わると強く読む場所が動くので注意：PHO-to-graph（フォ）、pho-TO-gra-pher（写真家。トグ）、pho-to-GRAPH-ic（写真の。グラ）。","insong":"遠くはなれた大切な人に、いっしょにすごした思い出は写真の中にずっと残るよ、と語りかける。ツアーで長く家をはなれるエド自身の気持ちが重なっている。","story":"2012年5月、バンド「スノウ・パトロール」のジョニー・マクデイド（北アイルランド出身）と作った。ジョニーが持っていた、ピアノの3つの音のくり返しから生まれた曲。ミュージック・ビデオは、エドの家族が撮りためたホームビデオでできていて、赤ちゃんのエドがギターを始め、大きなステージに立つまでが見られる。"},{"id":"castleonthehill","era":"e3","year":2017,"when":"2017年1月6日","icon":"castle","yt":"K0ibBPhiaG0","wiki":["en:Castle on the Hill","en:Framlingham Castle"],"title":"Castle on the Hill","kana":"カースル・オン・ザ・ヒル","ja":"キャッスル・オン・ザ・ヒル","lit":"「丘の上の城」","nuance":"エドが育った町フラムリンガムにある、本物のお城のこと。ふるさとの景色の目印で、「なつかしいふるさと」そのものを表している。","gram":"castle の t は読まない（カースル）。listen（リスン）、whistle（ウィスル）の t も同じ。","insong":"子どものころの友だちや、初めての恋、少しやんちゃだった思い出をふり返りながら、ふるさとへ帰る道を車で走る気持ちを歌っている。エドは「サフォークへのラブソング」と呼んだ。","story":"1年の休みから戻ったエドが、「シェイプ・オブ・ユー」と同じ日に出した曲。2曲はイギリスのチャートの1位と2位に入った。ビデオはふるさとサフォークで撮影され、10代のエドと友だちを、地元の少年たちが演じた。曲が出たあと、フラムリンガム城を見に来る人が世界中から増えた。"},{"id":"shapeofyou","era":"e3","year":2017,"when":"2017年1月6日","icon":"boxing-glove","yt":"JGwWNGJdvx8","wiki":["en:Shape of You"],"title":"Shape of You","kana":"シェイプ・オヴ・ユー","ja":"シェイプ・オブ・ユー","lit":"「あなたの形」","nuance":"shape は「形・すがた」。ここでは好きになった人のすがたや見た目のことで、その人に夢中になっている気持ちを表している。","gram":"your shape とも言えるが、the shape of you にすると「あなた」が最後に来て目立ち、歌のリズムもよくなる。英語では、伝えたいことを文の最後に置くと目立つ。","insong":"バーで出会った人と、少しずつ仲よくなっていく様子を、はずむリズムで歌う。マリンバのような音のくり返しが耳に残る。","story":"はじめは自分で歌うつもりはなく、歌手のリアーナに合うと思って作った曲だった。自分で出すと世界中で大ヒットし、イギリスでは14週も1位になった。2021年12月には、音楽配信のスポティファイで初めて30億回再生をこえた曲になった。ミュージック・ビデオでは、エドがボクシングのジムで練習し、最後は相撲の元力士と対戦する。"},{"id":"perfect","era":"e3","year":2017,"when":"2017年9月（シングル）","icon":"ring","yt":"2Vv-BfVoq4g","wiki":["en:Perfect (Ed Sheeran song)"],"title":"Perfect","kana":"パーフィクト","ja":"パーフェクト","lit":"「完ぺき」","nuance":"「完ぺきな・申し分ない」。この曲では、好きな人のことを、ほかにはいない最高の人だと感じる気持ち。","gram":"「完ぺきに仕上げる」という動詞のときは、per-FECT と後ろを強く読む（形容詞は PER-fect）。record（RE-cord 記録／re-CORD 記録する）も同じように、使い方で強く読む場所が変わる。","insong":"この人とずっといっしょに生きていきたい、という思いを、ゆったりと揺れるリズムにのせて、まっすぐに歌うラブソング。","story":"学校時代からの友だちで、のちに妻になったチェリー・シーボーンさんを思って作った。2017年12月には、アメリカの歌手ビヨンセといっしょに歌った版も出て、その年のイギリスの「クリスマス1位」になった。ミュージック・ビデオは、オーストリアの雪山のスキー場で撮影された。"},{"id":"galwaygirl","era":"e3","year":2017,"when":"2017年3月","icon":"shamrock","yt":"87gWaABqGYs","wiki":["en:Galway Girl (Ed Sheeran song)","en:Galway"],"title":"Galway Girl","kana":"ゴールウェイ・ガール","ja":"ゴールウェイ・ガール","lit":"「ゴールウェイの女の子」","nuance":"ゴールウェイは、アイルランドの西の海ぞいにある、音楽のさかんな町。「ゴールウェイの女の子」で、陽気でパワフルな女の子を思いうかべさせる。","insong":"アイルランドのパブで出会った女の子と、音楽を楽しみ、おどってすごす楽しい夜を、にぎやかなフィドル（バイオリン）の音にのせて歌う。","story":"エドの家族はアイルランドにルーツがある。北アイルランドの民族音楽のバンド「ベオガ」といっしょに作り、伝統楽器の音を入れた。レコード会社は「民族音楽っぽい曲は売れない」と心配したが、エドが説得してアルバムに入れたと伝えられている。ビデオには、アイルランドの俳優シアーシャ・ローナンが出演した。"},{"id":"supermarketflowers","era":"e3","year":2017,"when":"2017年3月（アルバム「÷」）","icon":"bouquet","yt":"bIB8EWqCPrQ","wiki":["en:Supermarket Flowers"],"title":"Supermarket Flowers","kana":"スーパマーキット・フラウアズ","ja":"スーパーマーケット・フラワーズ","lit":"「スーパーで買った花」","nuance":"花屋の高い花ではなく、スーパーで手軽に買える花。ふだんの暮らしの中にある花で、身近な人との毎日の思い出を感じさせる。","insong":"亡くなったおばあちゃんを家族で見送る気持ちを、エドのお母さんの立場から歌っている。悲しみだけでなく、「ありがとう」という気持ちがこもっている。","story":"「÷」を作っている間に、エドのお母さんのお母さん（おばあちゃん）が重い病気になり、アルバムができあがる直前に亡くなった。エドは、母親が自分の母親を失う気持ちを想像して、この曲を書いた。シングルではないが、とても多くの人に聴かれている。"},{"id":"idontcare","era":"e4","year":2019,"when":"2019年5月","icon":"party-popper","yt":"y83x7MgzWOA","wiki":["en:I Don't Care (Ed Sheeran and Justin Bieber song)"],"title":"I Don't Care","kana":"アイ・ドウント・ケア","ja":"アイ・ドント・ケア","lit":"「わたしは気にしない」","nuance":"「どうでもいい・気にしない」。冷たく聞こえることもあるが、ここでは「まわりがどうでも、あなたがいればいい」という意味。","gram":"I don't care. は「気にしない・どうでもいい」。言い方によっては冷たく聞こえるので注意。「どちらでもいいよ」とやわらかく言うなら I don't mind.。care about 〜 は「〜を大切に思う」：I care about you.（あなたのことを大切に思っている）。","insong":"苦手なにぎやかなパーティーで落ち着かなくても、好きな人がそばにいれば平気、という気持ちを、エドとジャスティン・ビーバーが交代で歌う。","story":"カナダの歌手ジャスティン・ビーバーとの2度目の曲（1度目は、エドが曲作りに加わったビーバーの「ラヴ・ユアセルフ」）。いろいろな歌手と組んだアルバム「No.6 コラボレーションズ・プロジェクト」の最初のシングルで、イギリスで8週続けて1位になった。"},{"id":"takemebacktolondon","era":"e4","year":2019,"when":"2019年7月（アルバム「No.6」）","icon":"airplane-arrival","yt":"ehQcuKhO5n0","wiki":["en:Take Me Back to London"],"title":"Take Me Back to London","kana":"テイク・ミー・バック・トゥ・ランダン","ja":"テイク・ミー・バック・トゥ・ロンドン","lit":"「わたしをロンドンへ連れて帰って」","nuance":"back があるので、ただ「連れて行って」ではなく、「（もといた場所へ）連れて帰って」。長い旅のあと、ホームのロンドンへ帰りたい気持ち。","gram":"back は「元の場所へ」の意味を足す：take me back（連れて帰る）、come back（帰ってくる）、go back（もどる）。London は、日本語の「ロンドン」より「ランダン」に近い音。","insong":"世界中をツアーで回ったあと、ロンドンに帰ってきたエドと、ロンドン育ちのラッパー、ストームジーが、ここまでの道のりを、かけあいで歌う。","story":"ロンドン南部のクロイドンで育ったストームジーとの曲で、イギリス生まれのラップ「グライム」のスタイル。アルバムが出た次の週にイギリスで1位になり、5週続けた。8月には、ほかのラッパーも加わったリミックス版も出た。"},{"id":"badhabits","era":"e5","year":2021,"when":"2021年6月","icon":"bat","yt":"orJSJGHjBLI","wiki":["en:Bad Habits (Ed Sheeran song)"],"title":"Bad Habits","kana":"バッド・ハビッツ","ja":"バッド・ハビッツ","lit":"「悪いくせ」","nuance":"habit は、毎日のようにくり返す「くせ・習慣」。bad habits は、やめたほうがいいとわかっているのに、ついやってしまうこと。","gram":"break a habit で「くせをやめる」：I want to break this bad habit.（この悪いくせをやめたい）。habit は自分のくせ、custom は社会のしきたり（習慣）、と使い分ける。","insong":"夜おそくまで遊び歩いてしまう、やめたいのにやめられない自分のくせのことを、明るくはずむダンスのリズムで歌う。","story":"2021年1月に作られた曲で、アルバム「＝」の最初のシングル。それまでのギター中心の曲とちがう、1980年代風のダンス曲になった。イギリスで11週も1位を続け、2021年にいちばん売れた曲になった。ミュージック・ビデオでは、エドがピンクのスーツを着た吸血鬼になっている。"},{"id":"shivers","era":"e5","year":2021,"when":"2021年9月","icon":"high-voltage","yt":"Il0S8BoucSA","wiki":["en:Shivers (Ed Sheeran song)"],"title":"Shivers","kana":"シヴァズ","ja":"シヴァーズ","lit":"「ぞくぞく（ふるえ）」","nuance":"shiver は、寒さやこわさ、うれしさで、体が「ぶるっ」とふるえること。この曲では、好きな人を思うと、体じゅうがぞくぞくするほどときめく気持ち。","gram":"shiver は「ふるえる」（動詞）にも「ふるえ」（名詞）にもなる。名詞の shivers は「ぞくぞくする感じ」で、こわいときにも、わくわくするときにも使う：It gave me shivers.（ぞくっとした）。","insong":"好きな人といっしょにいると、体じゅうがぞくぞくするほどうれしい、という気持ちを、軽快なリズムで歌うラブソング。","story":"アルバム「＝」から出たシングル。「バッド・ハビッツ」の11週の1位を終わらせたのは、エド自身のこの曲だった。ミュージック・ビデオは「バッド・ハビッツ」と同じ監督デイヴ・マイヤーズが作り、俳優のアナソフィア・ロブがエドといっしょにおどっている。"},{"id":"merrychristmas","era":"e5","year":2021,"when":"2021年12月","icon":"christmas-tree","yt":"Q_yuO8UNGmY","wiki":["en:Merry Christmas (song)"],"title":"Merry Christmas","kana":"メリ・クリスマス","ja":"メリー・クリスマス","lit":"「楽しいクリスマスを」","nuance":"merry は「楽しい・陽気な」という、少し古風な言葉。Merry Christmas! は「楽しいクリスマスを（すごしてね）」というあいさつ。旅のあいだに使ってみよう。","gram":"もとは I wish you a merry Christmas.（楽しいクリスマスを祈っています）という文で、それが短くなったあいさつ。イギリスでは Happy Christmas! もよく使う。エリザベス女王も、クリスマスのスピーチで a happy Christmas と言っていた。","insong":"大切な人といっしょにすごすクリスマスの楽しさを歌う、明るくにぎやかなクリスマスソング。","story":"エルトン・ジョンとの曲。売り上げは、エドがふるさとで作った「エド・シーラン・サフォーク音楽基金」と、「エルトン・ジョン・エイズ基金」に寄付された。ビデオには、昔のクリスマスの名曲のビデオをまねした場面がたくさん出てくる。この年のイギリスの「クリスマス1位」は、この曲を「ソーセージロール」の歌に変えた替え歌（エドとエルトンも参加）にゆずったが、年末にまた1位にもどった。"},{"id":"eyesclosed","era":"e6","year":2023,"when":"2023年3月","icon":"blue-heart","yt":"u6wOyMUs74I","wiki":["en:Eyes Closed (Ed Sheeran song)"],"title":"Eyes Closed","kana":"アイズ・クロウズド","ja":"アイズ・クローズド","lit":"「目を閉じて」","nuance":"「目を閉じたまま」。目を閉じれば、もういない大切な人が、まだそばにいるように感じられる、というせつない気持ち。","gram":"closed は close（閉じる）の過去分詞で、「閉じた・閉じられた」。「with ＋名詞＋closed」で「〜を閉じたまま」：with my eyes closed（目を閉じたまま）。I can do it with my eyes closed.（目をつぶってでもできる＝かんたんだ）。close は「閉じる」なら「クロウズ」、「近い」なら「クロウス」と、音が変わる。","insong":"大切な人を失った悲しみの中で、それでも前に進もうとする気持ちを歌う。明るめのリズムなのに、中身はとても悲しい。","story":"もとは2018年に作った失恋の歌だったが、2022年に親友のジャマール・エドワーズが亡くなったあと、その悲しみを歌う曲に作り変えた。アルバム「−」の最初のシングルで、イギリスで1位になった。これでエドのイギリス1位は14曲になり、歌手のクリフ・リチャードやグループのウエストライフと並んだ。"},{"id":"azizam","era":"e7","year":2025,"when":"2025年4月","icon":"pink-heart","yt":"MI9ZpIKgyf0","wiki":["en:Azizam (song)"],"title":"Azizam","kana":"アズィーザム","ja":"アジザム","lit":"「わたしの大切な人」","nuance":"英語ではなく、ペルシャ語（イランなどで話されることば）。「わたしの愛しい人・大切な人」という意味の、親しい人への呼びかけ。英語の my dear や darling にあたる。","gram":"aziz（大切な・愛しい）に、「わたしの」を表す -am がついた形。英語では my（わたしの）を前に置くが、ペルシャ語では後ろにつける。英語で親しい人を呼ぶ言葉には、my dear、darling、love などがある。イギリスでは、お店の人が客に Thanks, love.（ありがとね）のように love と呼びかけることもある。","insong":"大切な人への愛を、ペルシャの音楽の雰囲気を取り入れた、明るくおどれるリズムで歌う。","story":"イラン系スウェーデン人のプロデューサー、イリヤ・サルマンザデーに「自分のルーツのペルシャの音楽を取り入れた曲を作ってみよう」と言われて作った。2025年9月のアルバム「プレイ」の最初のシングル。エドは、全部ペルシャ語で歌った版も録音したと話している。"}];
+const ITEMS=[{"kind":"person","ml":"どんな人","fl":"まめ知識","id":"m-ed","icon":"guitar","wiki":["en:Ed Sheeran"],"name":"Ed Sheeran","kana":"","ja":"エド・シーラン","mean":"1991年2月17日、イングランド北部のハリファックス生まれのシンガーソングライター。本名はエドワード・クリストファー・シーラン。4才のころから、東部サフォークの小さな町フラムリンガムで育った。トレードマークは赤い髪と、たくさんのタトゥー。","fact":"小さいころから教会の聖歌隊で歌い、子どものうちにギターを始めて、曲を作るようになった。10代でロンドンに出て、小さなライブを数えきれないほど重ねた。イギリスで1位になった曲は、2023年までに14曲。世界でいちばんレコードが売れている歌手のひとり。"},{"kind":"place","ml":"どんな場所","fl":"エドとのつながり","id":"p-wembley","icon":"stadium","wiki":["en:Wembley Stadium"],"name":"Wembley Stadium","kana":"","ja":"ウェンブリー・スタジアム","mean":"ロンドン北西部にある、9万人が入るイギリスでいちばん大きなスタジアム。サッカーのイングランド代表の試合や、大きなコンサートが行われる。地下鉄のウェンブリー・パーク駅から歩いて行ける。","fact":"2015年7月、エドは3晩続けてここで歌い、毎晩8万人が集まった。バンドはなしで、ギターとループペダルだけで、ひとりでスタジアムをいっぱいにした。そのライブは「ジャンパーズ・フォー・ゴールポスト」という映像作品になった。名前は、セーター（ジャンパー）を地面に置いてゴールの代わりにする、公園でのサッカー遊びのこと。"},{"kind":"person","ml":"どんな人","fl":"エドとのつながり","id":"m-jamal","icon":"video-camera","wiki":["en:Jamal Edwards"],"name":"Jamal Edwards","kana":"","ja":"ジャマール・エドワーズ","mean":"ロンドン西部のアクトンで育ち、10代で YouTube の音楽チャンネル「SB.TV」を始めた人。新しいラッパーや歌手を次々に紹介して、イギリスの音楽を大きく動かした。","fact":"2010年、まだ無名だったエドがSB.TVで歌った動画がきっかけで、のちのマネージャーやレコード会社がエドを見つけた。2人は親友になった。ジャマールは2022年に31才で亡くなり、エドは「アイズ・クローズド」などで、その悲しみを歌った。"},{"kind":"place","ml":"どんな場所","fl":"エドとのつながり","id":"p-palace","icon":"crown","wiki":["en:Buckingham Palace"],"name":"Buckingham Palace","kana":"バキンガム・パレス","ja":"バッキンガム宮殿","mean":"ロンドン中心部にある、イギリスの王さまの宮殿。宮殿の前で行われる衛兵の交代は、観光の人気。夏には、中の部屋を見学できる時期もある。","fact":"10代でロンドンに出たころ、寝る場所がない夜に、宮殿の近くのアーチの下で寝たことがあると、エドは本に書いている。そして2012年6月、その宮殿の前で行われた女王の即位60年のコンサートで「ジ・Aチーム」を歌った。2022年の即位70年のお祝いでは「パーフェクト」を歌った。"},{"kind":"fact","ml":"ひとことで","fl":"くわしく","id":"f-loop","icon":"repeat-button","wiki":["en:Live looping"],"name":"Loop Pedal","kana":"","ja":"ループペダル","mean":"足でふむと、その場でひいたギターや歌った声を録音して、くり返し流してくれる機械。音をどんどん重ねていける。","fact":"エドはこれを使って、たったひとりで、何人もで演奏しているような音を作る。ギターの係の人といっしょに作った自分用のループペダルには「チューイー」という名前がついている。2026年には、ループペダルでひとりで歌う「ループ・ツアー」を行っている。"},{"kind":"person","ml":"どんな人","fl":"エドとのつながり","id":"m-elton","icon":"glasses","wiki":["en:Elton John"],"name":"Elton John","kana":"","ja":"エルトン・ジョン","mean":"ロンドン郊外のピナー生まれの、イギリスを代表する歌手・ピアニスト。「ユア・ソング」などで知られ、派手なめがねと衣装がトレードマーク。","fact":"デビューのころのエドのマネージャーは、エルトンの会社「ロケット」の人で、エルトンはエドの相談相手になった。「×」の大ヒットのあと、「少し休みなさい」とすすめたのもエルトン。2021年には、2人でクリスマスの曲を出した。"},{"kind":"place","ml":"どんな場所","fl":"エドとのつながり","id":"p-framlingham","icon":"castle","wiki":["en:Framlingham Castle"],"name":"Framlingham Castle","kana":"フラムリンガム・カースル","ja":"フラムリンガム城","mean":"イングランド東部サフォークの小さな町フラムリンガムにある、12世紀に建てられた城。高い城壁の上を歩いて一周できる。ロンドンからは、電車とバスで2時間半ほど。","fact":"エドが4才から育った町のお城で、「キャッスル・オン・ザ・ヒル」のお城はここ。曲が出たあと、世界中からファンが見に来るようになった。"},{"kind":"fact","ml":"ひとことで","fl":"くわしく","id":"f-maths","icon":"abacus","name":"Plus, Multiply, Divide, Equals, Subtract","kana":"プラス・マルティプライ・ディヴァイド・イークワルズ・サブトラクト","ja":"アルバムの名前は算数の記号","mean":"エドのアルバムは、＋（plus 足す）、×（multiply かける）、÷（divide 割る）、＝（equals 等しい）、−（subtract 引く）と、算数の記号が名前になっている。","fact":"「×」は、「＋でやったことを、かけ算で大きくする」という意味でつけたと話している。記者が記事を書くとき、キーボードで記号をさがさないといけないのがおもしろい、と冗談も言った。2022年からは、記号のアルバムの曲をまとめて歌う「数学ツアー（+−=÷×ツアー）」を行った。記号のシリーズは「−」で終わった。"},{"kind":"person","ml":"どんな人","fl":"エドとのつながり","id":"m-taylor","icon":"woman-singer","wiki":["en:Taylor Swift"],"name":"Taylor Swift","kana":"","ja":"テイラー・スウィフト","mean":"アメリカの歌手・ソングライター。自分で作った曲で、世界中に多くのファンがいる。","fact":"2012年に知り合い、テイラーの家の庭のトランポリンの上で、いっしょに「エヴリシング・ハズ・チェンジド」を作った。2013年にはエドがテイラーのツアーの前座をつとめ、半年ほどいっしょにアメリカを回った。今も仲のよい友だち。"},{"kind":"place","ml":"どんな場所","fl":"エドとのつながり","id":"p-bedford","icon":"studio-microphone","wiki":["en:The Bedford, Balham"],"name":"The Bedford","kana":"ザ・ベッドフォド","ja":"ザ・ベッドフォード（バラム）","mean":"ロンドン南部のバラムにある古いパブ（イギリスの酒場）。建物は国の文化財に選ばれていて、店の中の小さなステージで、長くライブが行われてきた。","fact":"デビュー前のエドが歌っていた店のひとつで、2010年には、ここで録音したライブの作品「ライブ・アット・ザ・ベッドフォード」を出した。子どもが入れる時間は店のきまりによるので、行くときは大人といっしょに確かめよう。"},{"kind":"fact","ml":"ひとことで","fl":"くわしく","id":"f-yesterday","icon":"film-projector","wiki":["en:Yesterday (2019 film)"],"name":"Yesterday","kana":"イェスタデイ","ja":"映画「イエスタデイ」","mean":"2019年のイギリス映画。ある日、世界中の人がビートルズを忘れてしまい、ビートルズの曲を覚えている売れない歌手だけが、その曲を歌ってスターになっていく、というお話。","fact":"エドは本人の役で出演し、主人公の才能に気づいて、自分のツアーの前座にさそう。この役は、はじめは別の有名な歌手に頼む予定だったという。ことばの「ビートルズ」のコースとあわせて見ると楽しい。"},{"kind":"person","ml":"どんな人","fl":"エドとのつながり","id":"m-amy","icon":"writing-hand","wiki":["en:Amy Wadge"],"name":"Amy Wadge","kana":"","ja":"エイミー・ワッジ","mean":"イングランドのブリストル近くで生まれ、ウェールズに住むシンガーソングライター。ほかの歌手といっしょに曲を作る「共作」の名人。","fact":"エドが17才のころに知り合い、2010年には、2人で作った曲を集めた作品「ソングス・アイ・ロウト・ウィズ・エイミー」を出した。「シンキング・アウト・ラウド」をいっしょに作り、2016年のグラミー賞をエドと2人で受け取った。"},{"kind":"fact","ml":"ひとことで","fl":"くわしく","id":"f-ketchup","icon":"tomato","wiki":["en:Heinz Tomato Ketchup"],"name":"Tomato Ketchup","kana":"トマートウ・ケチャップ","ja":"ケチャップが大好き","mean":"エドは大のケチャップ好きで知られる。うでには、ケチャップのびんのラベルのタトゥーまである。tomato はイギリスでは「トマートウ」、アメリカでは「トメイトウ」に近い音。","fact":"2019年、エドからケチャップの会社ハインツに SNS で声をかけたのがきっかけで、エドの名前をもじった「エドチャップ」というラベルのケチャップが、限定で発売された。"},{"kind":"fact","ml":"ひとことで","fl":"くわしく","id":"f-ipswich","icon":"soccer-ball","wiki":["en:Portman Road","en:Ipswich Town F.C."],"name":"Ipswich Town","kana":"イプスウィッチ・タウン","ja":"イプスウィッチ・タウン（サッカー）","mean":"サフォークの中心の町イプスウィッチにある、サッカーのクラブ。ホームのスタジアムはポートマン・ロード。","fact":"エドは子どものころからのファン。2021年からユニフォームの胸のスポンサーになり、2024年にはクラブの株も少し買った。「÷」のツアーの最後のコンサートは、2019年8月、イプスウィッチの公園で行われた。"}];
+const ERAS=[{"id":"e1","years":"2011〜2012年","ja":"「＋（プラス）」でデビュー","icon":"plus","color":"#C2561F","short":"ロンドンで歌い続け、デビューアルバムへ","desc":"エドは1991年2月17日、イングランド北部のハリファックスで生まれ、4才のころ東部サフォークの小さな町フラムリンガムに引っ越した。10代でロンドンに出て、友だちの家のソファや床で寝ながら、小さな店でライブを重ねた。2010年、YouTube の音楽チャンネル「SB.TV」で歌った動画が注目され、2011年6月に「ジ・Aチーム」でデビュー。9月に出たアルバム「＋（プラス）」はイギリスで1位になった。"},{"id":"e2","years":"2013〜2015年","ja":"「×（マルチプライ）」で世界へ","icon":"multiply","color":"#23864A","short":"ひとりでスタジアムをいっぱいにする","desc":"2013年、テイラー・スウィフトのアメリカ・ツアーで前座をつとめた。2014年6月の2作目「×（マルチプライ）」は、「＋」でやったことを「かけ算」で大きくする、という意味の名前。「シング」で初めてイギリスの1位をとり、「シンキング・アウト・ラウド」は世界的なヒットになった。2015年7月には、ロンドンのウェンブリー・スタジアムで3晩続けて、ギターとループペダルだけで歌った。その年の12月から1年間、スマホやSNSをやめて、日本やガーナなど世界を旅した。"},{"id":"e3","years":"2017〜2018年","ja":"「÷（ディバイド）」の大ヒット","icon":"divide","color":"#2375B5","short":"2曲同時に発表し、世界中で聴かれる","desc":"旅から戻ったエドは、2017年1月6日、「キャッスル・オン・ザ・ヒル」と「シェイプ・オブ・ユー」の2曲を同じ日に出し、イギリスのチャートで1位と2位に入った。3月のアルバム「÷（ディバイド）」には、ふるさとや家族を思う曲も多い。2017年から2019年まで続いた「÷」のツアーは、それまでで世界でいちばん売り上げの大きいコンサートツアーになった。"},{"id":"e4","years":"2019年","ja":"「No.6」いろいろな歌手と","icon":"handshake","color":"#7E4FC0","short":"全部の曲に、ほかの歌手が参加したアルバム","desc":"2019年7月の「No.6 コラボレーションズ・プロジェクト」は、全部の曲に、ほかの歌手やラッパーが参加したアルバム。「No.6」は、デビュー前の2011年に自分で出した作品「No.5 コラボレーションズ・プロジェクト」の続き、という意味。ジャスティン・ビーバーとの「アイ・ドント・ケア」は、イギリスで8週続けて1位になった。"},{"id":"e5","years":"2021年","ja":"「＝（イコールズ）」父親になって","icon":"heavy-equals-sign","color":"#C73A6C","short":"結婚、父親になったこと、別れを見つめる","desc":"2020年8月に娘が生まれ、エドは父親になった。2021年10月のアルバム「＝（イコールズ）」について、エドは「この数年で人生が大きく変わった。結婚し、父親になり、大切な人を失った。そのことをふり返ったアルバム」と話している。「バッド・ハビッツ」は11週も1位を続け、2021年にイギリスでいちばん売れた曲になった。12月にはエルトン・ジョンとクリスマスの曲も出した。"},{"id":"e6","years":"2022〜2023年","ja":"「−（サブトラクト）」悲しみを歌う","icon":"minus","color":"#4F6178","short":"親友の死と、家族の病気をこえて","desc":"2022年2月、親友のジャマール・エドワーズが亡くなり、家族の病気も重なった。エドはその気持ちを正直に曲にして、2023年5月にアルバム「−（サブトラクト）」を出した。「引き算」の名前のとおり、かざりを引いた静かな曲が多い。2022年からは、記号のアルバムの曲をまとめて歌う「数学ツアー（+−=÷×ツアー）」で世界を回った。記号のアルバムは「−」で終わった。"},{"id":"e7","years":"2025年〜","ja":"「プレイ」新しい音楽へ","icon":"play-button","color":"#1F8282","short":"世界の音楽を取り入れて、楽しむ","desc":"記号のシリーズを終えたエドは、2025年9月12日にアルバム「プレイ」を出した。play は「遊ぶ」と「演奏する」の両方の意味。最初の曲「アジザム」はペルシャ語（イランなどのことば）の曲名で、ほかにも世界のいろいろな音楽を取り入れている。イギリスで9枚目の1位のアルバムになった。2026年には、ループペダルを使ってひとりで歌う「ループ・ツアー」も行っている。"}];
+const READ={"photoKey":"ed-read:photos","search":"Ed Sheeran","hello":"Hello!","intro":"エド・シーランの曲名は、短い言葉でできているものが多いんだ。1語だけの曲名にも、英語のしくみがかくれているよ。曲名の英語と、曲が生まれた物語を読んでみよう！","kinds":[{"k":"place","title":"ゆかりの場所","sub":"ロンドンと、ふるさとサフォーク","label":"ゆかりの場所"},{"k":"person","title":"エドとまわりの人","sub":"","label":"エドとまわりの人"},{"k":"fact","title":"まめ知識","sub":"","label":"まめ知識"}]};
+const MASCOT={"body":"<g transform=\"translate(0 1.5) scale(.86)\"><path fill=\"#ff822d\" d=\"M17.558 5.98A12 12 0 0 0 16.86 8h-2.58c-.17-.69-.41-1.386-.715-2.057l-3.534-.92l-3.466.913a10.9 10.9 0 0 0-.985 4.484v7.77c0 .45-.36.81-.81.81H2.63c-.41 0-.71.4-.6.8q.174.616.402 1.209l13.153 4.846l13.144-4.847q.227-.592.401-1.208c.11-.4-.19-.8-.61-.8h-2.14c-.45 0-.81-.36-.81-.81v-7.77a10.9 10.9 0 0 0-.962-4.428l-3.567-.969z\"/><path fill=\"#ff6723\" d=\"M10.19 3.98a8.64 8.64 0 0 1 2.64 4.4a10 10 0 0 0-5.76 4.36V10.4c0-2.47 1.06-4.79 2.87-6.42c.07-.06.18-.06.25 0m13.88 6.44v2.31a10 10 0 0 0-5.77-4.35a8.6 8.6 0 0 1 2.63-4.39c.07-.06.18-.06.25 0a8.57 8.57 0 0 1 2.89 6.43\"/><path fill=\"#ffdea7\" d=\"M28.73 20.99h-6.46c-1.75 0-3.46.55-4.88 1.57l-1.81 1.29l-1.81-1.29a8.37 8.37 0 0 0-4.88-1.57H2.42C4.43 26.26 9.53 30 15.5 30h.14c5.98-.01 11.08-3.75 13.09-9.01\"/><path fill=\"#212121\" d=\"M13.58 5.95c-.65-1.43-1.6-2.75-2.79-3.71c-.2-.16-.45-.24-.7-.24s-.5.08-.7.24c-1.21.97-2.18 2.26-2.83 3.71zm8.18-3.71c-.2-.16-.45-.24-.7-.24s-.5.08-.7.24c-1.2.97-2.16 2.31-2.81 3.76h7.07c-.66-1.47-1.63-2.78-2.86-3.76M15.58 25.63c.54.82 1.48 1.37 2.54 1.37c.27 0 .49-.22.49-.5s-.22-.5-.5-.5c-1.12 0-2.04-.91-2.04-2.04a.5.5 0 0 0-.052-.226a1 1 0 0 0 .172-.134l1.13-1.13a.865.865 0 0 0-.61-1.48h-2.26c-.78 0-1.17.93-.62 1.48l1.13 1.13q.076.075.165.13a.5.5 0 0 0-.055.23c0 1.12-.91 2.04-2.04 2.04c-.28 0-.5.22-.5.5s.22.5.5.5c1.06 0 2-.55 2.55-1.37\"/></g>","acc":"","eyes":{"normal":"<g transform=\"translate(0 1.5) scale(.86)\"><ellipse cx=\"12\" cy=\"18.5\" rx=\"1.25\" ry=\"1.55\" fill=\"#212121\"/><ellipse cx=\"19\" cy=\"18.5\" rx=\"1.25\" ry=\"1.55\" fill=\"#212121\"/><circle cx=\"12.45\" cy=\"17.9\" r=\".45\" fill=\"#fff\"/><circle cx=\"19.45\" cy=\"17.9\" r=\".45\" fill=\"#fff\"/></g><g transform=\"translate(14 13) scale(.6)\"><path fill=\"#d3d3d3\" d=\"M26.585 2.056c.35-.15.75.01.9.36c.07.16.07.33.01.48c-.04.14-.05.28.01.41l.35.77l-.65.28l-.34-.78a.6.6 0 0 0-.3-.28a.66.66 0 0 1-.34-.34c-.15-.35.01-.75.36-.9m-.68 1.08a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.58.58 0 0 1-.01-.41c.04-.14.04-.31-.02-.47m-1.59.72a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.53.53 0 0 1-.01-.41a.64.64 0 0 0-.02-.47\"/><path fill=\"#C98234\" d=\"M16.525 23.076a3.1 3.1 0 0 1 2.49-2.77c.55-.11 1.09-.3 1.61-.56c.76-.38 1.07-1.31.69-2.07a1.546 1.546 0 0 0-2.07-.69c-1.29.65-2.85.4-3.88-.63a3.365 3.365 0 0 1-.02-4.73c.6-.61.63-1.59.03-2.2s-1.59-.61-2.19-.01c-.93.93-1.52 2.08-1.76 3.29c-.27 1.36-1.42 2.35-2.8 2.48c-1.66.15-3.27.86-4.53 2.13c-2.83 2.86-2.79 7.57.1 10.37c2.85 2.77 7.41 2.74 10.23-.08a7.3 7.3 0 0 0 2.1-4.53\"/><path fill=\"#F3C98B\" d=\"M15.385 18.046c-.31-.11-.6-.29-.85-.54a2.7 2.7 0 0 1-.39-.5a2.3 2.3 0 0 1-.32-.9c-.06-.39-.29-.72-.62-.91c-.14-.08-.3-.13-.46-.15c-.47-.05-.93.17-1.18.58c-.31.51-.87.84-1.52.87c-1.09.04-2.13.45-2.92 1.25l-.02.02c-.99 1.02-.97 2.65.03 3.65l2.25 2.25c.94.94.22 2.21.21 3.1c0 .16.03.33.09.48c.27.7 1.08 1.03 1.78.75c.75-.3 1.43-.74 2.01-1.33c.51-.51.91-1.09 1.21-1.73c.28-.62.4-1.29.52-1.97c.16-.89.6-1.71 1.32-2.39c.54-.59 1.12-.92 1.94-1.11c.17-.04.54-.18.69-.28c.26-.17.32-.38.25-.56c-.21-.6-.72-.42-1.11-.35c-.67.13-1.24.06-1.42.04c-.05-.01-.09-.01-.14-.02c-.25-.04-1.01-.13-1.35-.25\"/><path fill=\"#5C3A1B\" d=\"m9.365 24.766l-2.41-2.41c-.1-.1-.26-.1-.36 0l-1.07 1.05c-.1.1-.1.26 0 .36l2.41 2.41c.1.1.26.1.36 0l1.06-1.06c.11-.09.11-.25.01-.35\"/><path fill=\"#d3d3d3\" d=\"m12.205 17.966l1.53 1.53c.24.24.24.62 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0m-2.01 2.02l1.53 1.53c.23.23.23.61 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0\"/><path fill=\"#7A4E26\" d=\"M25.055 8.536L24.5 7l-1.325-.344l-9.53 9.53c-.25.25-.25.65 0 .89l.99.99c.25.25.65.25.89 0z\"/><path fill=\"#C98234\" d=\"m26.195 8.406l1.08-1.81c.12-.2.36-.29.58-.2c.57.22 1.24.1 1.68-.38c.54-.58.55-1.49.02-2.07c-.52-.57-1.26-.58-1.97-.26l-4.1 1.89c-.45.25-.53.86-.17 1.23l1.7 1.7c.34.33.9.29 1.18-.1\"/><circle cx=\"12.2\" cy=\"21.2\" r=\"2\" fill=\"#4A2A10\"/></g>","happy":"<g transform=\"translate(0 1.5) scale(.86)\"><path d=\"M10.7 19.1q1.3-1.9 2.6 0M17.7 19.1q1.3-1.9 2.6 0\" fill=\"none\" stroke=\"#212121\" stroke-width=\"1\" stroke-linecap=\"round\"/></g><g transform=\"translate(14 13) scale(.6)\"><path fill=\"#d3d3d3\" d=\"M26.585 2.056c.35-.15.75.01.9.36c.07.16.07.33.01.48c-.04.14-.05.28.01.41l.35.77l-.65.28l-.34-.78a.6.6 0 0 0-.3-.28a.66.66 0 0 1-.34-.34c-.15-.35.01-.75.36-.9m-.68 1.08a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.58.58 0 0 1-.01-.41c.04-.14.04-.31-.02-.47m-1.59.72a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.53.53 0 0 1-.01-.41a.64.64 0 0 0-.02-.47\"/><path fill=\"#C98234\" d=\"M16.525 23.076a3.1 3.1 0 0 1 2.49-2.77c.55-.11 1.09-.3 1.61-.56c.76-.38 1.07-1.31.69-2.07a1.546 1.546 0 0 0-2.07-.69c-1.29.65-2.85.4-3.88-.63a3.365 3.365 0 0 1-.02-4.73c.6-.61.63-1.59.03-2.2s-1.59-.61-2.19-.01c-.93.93-1.52 2.08-1.76 3.29c-.27 1.36-1.42 2.35-2.8 2.48c-1.66.15-3.27.86-4.53 2.13c-2.83 2.86-2.79 7.57.1 10.37c2.85 2.77 7.41 2.74 10.23-.08a7.3 7.3 0 0 0 2.1-4.53\"/><path fill=\"#F3C98B\" d=\"M15.385 18.046c-.31-.11-.6-.29-.85-.54a2.7 2.7 0 0 1-.39-.5a2.3 2.3 0 0 1-.32-.9c-.06-.39-.29-.72-.62-.91c-.14-.08-.3-.13-.46-.15c-.47-.05-.93.17-1.18.58c-.31.51-.87.84-1.52.87c-1.09.04-2.13.45-2.92 1.25l-.02.02c-.99 1.02-.97 2.65.03 3.65l2.25 2.25c.94.94.22 2.21.21 3.1c0 .16.03.33.09.48c.27.7 1.08 1.03 1.78.75c.75-.3 1.43-.74 2.01-1.33c.51-.51.91-1.09 1.21-1.73c.28-.62.4-1.29.52-1.97c.16-.89.6-1.71 1.32-2.39c.54-.59 1.12-.92 1.94-1.11c.17-.04.54-.18.69-.28c.26-.17.32-.38.25-.56c-.21-.6-.72-.42-1.11-.35c-.67.13-1.24.06-1.42.04c-.05-.01-.09-.01-.14-.02c-.25-.04-1.01-.13-1.35-.25\"/><path fill=\"#5C3A1B\" d=\"m9.365 24.766l-2.41-2.41c-.1-.1-.26-.1-.36 0l-1.07 1.05c-.1.1-.1.26 0 .36l2.41 2.41c.1.1.26.1.36 0l1.06-1.06c.11-.09.11-.25.01-.35\"/><path fill=\"#d3d3d3\" d=\"m12.205 17.966l1.53 1.53c.24.24.24.62 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0m-2.01 2.02l1.53 1.53c.23.23.23.61 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0\"/><path fill=\"#7A4E26\" d=\"M25.055 8.536L24.5 7l-1.325-.344l-9.53 9.53c-.25.25-.25.65 0 .89l.99.99c.25.25.65.25.89 0z\"/><path fill=\"#C98234\" d=\"m26.195 8.406l1.08-1.81c.12-.2.36-.29.58-.2c.57.22 1.24.1 1.68-.38c.54-.58.55-1.49.02-2.07c-.52-.57-1.26-.58-1.97-.26l-4.1 1.89c-.45.25-.53.86-.17 1.23l1.7 1.7c.34.33.9.29 1.18-.1\"/><circle cx=\"12.2\" cy=\"21.2\" r=\"2\" fill=\"#4A2A10\"/></g>","sad":"<g transform=\"translate(0 1.5) scale(.86)\"><ellipse cx=\"12\" cy=\"19\" rx=\"1.1\" ry=\"1.3\" fill=\"#212121\"/><ellipse cx=\"19\" cy=\"19\" rx=\"1.1\" ry=\"1.3\" fill=\"#212121\"/><path d=\"M10.3 17.3l2.8-.9M20.7 17.3l-2.8-.9\" stroke=\"#7a3410\" stroke-width=\".7\" stroke-linecap=\"round\"/><path d=\"M10.9 21.2c.45.65.7 1.1.7 1.45a.7.7 0 0 1-1.4 0c0-.35.25-.8.7-1.45\" fill=\"#4fb3ff\"/></g><g transform=\"translate(14 13) scale(.6)\"><path fill=\"#d3d3d3\" d=\"M26.585 2.056c.35-.15.75.01.9.36c.07.16.07.33.01.48c-.04.14-.05.28.01.41l.35.77l-.65.28l-.34-.78a.6.6 0 0 0-.3-.28a.66.66 0 0 1-.34-.34c-.15-.35.01-.75.36-.9m-.68 1.08a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.58.58 0 0 1-.01-.41c.04-.14.04-.31-.02-.47m-1.59.72a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.53.53 0 0 1-.01-.41a.64.64 0 0 0-.02-.47\"/><path fill=\"#C98234\" d=\"M16.525 23.076a3.1 3.1 0 0 1 2.49-2.77c.55-.11 1.09-.3 1.61-.56c.76-.38 1.07-1.31.69-2.07a1.546 1.546 0 0 0-2.07-.69c-1.29.65-2.85.4-3.88-.63a3.365 3.365 0 0 1-.02-4.73c.6-.61.63-1.59.03-2.2s-1.59-.61-2.19-.01c-.93.93-1.52 2.08-1.76 3.29c-.27 1.36-1.42 2.35-2.8 2.48c-1.66.15-3.27.86-4.53 2.13c-2.83 2.86-2.79 7.57.1 10.37c2.85 2.77 7.41 2.74 10.23-.08a7.3 7.3 0 0 0 2.1-4.53\"/><path fill=\"#F3C98B\" d=\"M15.385 18.046c-.31-.11-.6-.29-.85-.54a2.7 2.7 0 0 1-.39-.5a2.3 2.3 0 0 1-.32-.9c-.06-.39-.29-.72-.62-.91c-.14-.08-.3-.13-.46-.15c-.47-.05-.93.17-1.18.58c-.31.51-.87.84-1.52.87c-1.09.04-2.13.45-2.92 1.25l-.02.02c-.99 1.02-.97 2.65.03 3.65l2.25 2.25c.94.94.22 2.21.21 3.1c0 .16.03.33.09.48c.27.7 1.08 1.03 1.78.75c.75-.3 1.43-.74 2.01-1.33c.51-.51.91-1.09 1.21-1.73c.28-.62.4-1.29.52-1.97c.16-.89.6-1.71 1.32-2.39c.54-.59 1.12-.92 1.94-1.11c.17-.04.54-.18.69-.28c.26-.17.32-.38.25-.56c-.21-.6-.72-.42-1.11-.35c-.67.13-1.24.06-1.42.04c-.05-.01-.09-.01-.14-.02c-.25-.04-1.01-.13-1.35-.25\"/><path fill=\"#5C3A1B\" d=\"m9.365 24.766l-2.41-2.41c-.1-.1-.26-.1-.36 0l-1.07 1.05c-.1.1-.1.26 0 .36l2.41 2.41c.1.1.26.1.36 0l1.06-1.06c.11-.09.11-.25.01-.35\"/><path fill=\"#d3d3d3\" d=\"m12.205 17.966l1.53 1.53c.24.24.24.62 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0m-2.01 2.02l1.53 1.53c.23.23.23.61 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0\"/><path fill=\"#7A4E26\" d=\"M25.055 8.536L24.5 7l-1.325-.344l-9.53 9.53c-.25.25-.25.65 0 .89l.99.99c.25.25.65.25.89 0z\"/><path fill=\"#C98234\" d=\"m26.195 8.406l1.08-1.81c.12-.2.36-.29.58-.2c.57.22 1.24.1 1.68-.38c.54-.58.55-1.49.02-2.07c-.52-.57-1.26-.58-1.97-.26l-4.1 1.89c-.45.25-.53.86-.17 1.23l1.7 1.7c.34.33.9.29 1.18-.1\"/><circle cx=\"12.2\" cy=\"21.2\" r=\"2\" fill=\"#4A2A10\"/></g>"},"head":"0 2.5 28 27"};
+const LANG={"id":"ed","label":"エド・シーラン","title":"エド・シーランの曲名で英語","name":"Ginger","nameJa":"ジンジャー","lang":"en-GB","credit":"イラスト：Fluent Emoji（Microsoft・MIT License）。案内役のジンジャーは、その中のキツネに、ギターを木の色にぬり直して持たせたものです。歌詞はのせていません（曲名と、日本語での説明だけ。例文はこのアプリで作った文です）。曲は「曲を聴く」から公式の動画で聴けます。写真：ウィキペディア、ウィキメディア コモンズ。"};
+const COURSES=[{"id":"fr","label":"フランス語","sub":"ココといっしょに 326語","head":"<svg viewBox=\"2 0.4 13 13\"><g fill=\"none\"><path fill=\"#ff6723\" d=\"M14.85 28.5h-.92l1.11-4.25h-1.5l-1.11 4.25h-1.2c-.66 0-1.19.53-1.19 1.19c0 .17.14.31.31.31h5.38c.17 0 .31-.14.31-.31c0-.66-.54-1.19-1.19-1.19\"/><path fill=\"#ff822d\" d=\"m5.03 10.25l-1.81-.77a.368.368 0 0 1-.09-.62l2.36-1.98L6 9zm12.9 18.25h.92c.65 0 1.19.53 1.19 1.19c0 .17-.14.31-.31.31h-5.38c-.17 0-.31-.14-.31-.31c0-.66.53-1.19 1.19-1.19h1.2l1.11-4.25h1.5z\"/><path fill=\"#6d4534\" d=\"M5 15v-3l4.36-2.24L13.957 12l.16.31A3.13 3.13 0 0 0 16.895 14c.61 0 1.105-.49 1.105-1.1l9.45 4.1a.81.81 0 0 0-.78.62C25.502 22.43 21.164 26 15.996 26C9.918 26 5 21.08 5 15\"/><path fill=\"#44911b\" d=\"M18 10.74V13a4 4 0 0 0 4 4h6.53c.2 0 .39-.13.44-.33s-.04-.39-.2-.49l-1.84-1.06a.505.505 0 0 1-.21-.66c.13-.26.45-.36.7-.21l1.56.9c.44.25.91.06 1-.44a.67.67 0 0 0-.32-.7l-2.72-1.57a.505.505 0 0 1-.21-.66c.13-.26.45-.36.7-.21l1.56.9c.44.25.91.06 1-.44a.67.67 0 0 0-.32-.7l-2.72-1.57a.505.505 0 0 1-.21-.66c.13-.26.45-.36.7-.21l1.85 1.07c.28.16.62-.09.54-.41C29.16 6.93 26.8 5 23.992 5A6.004 6.004 0 0 0 18 10.74\"/><path fill=\"#ffb02e\" d=\"m13.96 12l-2.069-4l-.391-2.5c-.5-.96-2.34-2-3.5-2c-2.5 0-3 1.84-3 3.5v5z\"/><path fill=\"#f8312f\" d=\"M13.03 4.01c-.49-.49-1.18-.67-1.82-.54c-.15.03-.29-.05-.35-.2A2.01 2.01 0 0 0 9 2c-.7 0-1.31.36-1.67.9c-.09.14-.26.2-.42.16Q6.685 3 6.46 3C5.64 3.02 5 3.72 5 4.54V7a2.996 2.996 0 0 1 5.66-1.38l1.227 2.373L13.04 6.84c.78-.78.78-2.04-.01-2.83\"/><path fill=\"#f8312f\" d=\"M7.25 10.25A2.25 2.25 0 1 0 5 8v1.26c0 .45-.26.87-.66 1.07l-.41.2c-.57.29-.93.87-.93 1.51v.93c0 .54.41 1 .95 1.03c.57.03 1.05-.43 1.05-1v-1.84c0-.5.41-.91.91-.91z\"/><path fill=\"#a56953\" d=\"M8.11 16c-.55 0-.96.51-.84 1.05c.93 3.98 4.51 6.95 8.77 6.95s7.83-2.97 8.76-6.95a.857.857 0 0 0-.84-1.05z\"/></g><g class=\"beret\" transform=\"rotate(-16 8.4 3.3)\"><ellipse cx=\"8.4\" cy=\"3.3\" rx=\"4.2\" ry=\"1.7\" fill=\"#262a4f\"/><path d=\"M5.2 2.9c.9-.9 2.4-1.3 4-1.2c1.1.1 2 .4 2.6.8c-1.6-.4-4.4-.3-6.6.4\" fill=\"#40467f\"/><path d=\"M8.2 1.8l.3-1.1h.7l-.2 1.1z\" fill=\"#262a4f\"/></g><circle cx=\"6.7\" cy=\"7.7\" r=\".72\" fill=\"#212121\"/><circle cx=\"6.95\" cy=\"7.45\" r=\".22\" fill=\"#fff\"/></svg>"},{"id":"uk","label":"イギリス英語","sub":"ロビンといっしょに 300語","head":"<svg viewBox=\"2 1.6 15 15\"><path fill=\"#8a5a3c\" d=\"M17.568 6.22c-.13-.42-.3-.82-.52-1.19h.62c1.29 0 2.33-1.04 2.33-2.33c0-.38-.32-.7-.7-.7h-7.46c-3.18 0-5.78 2.48-5.99 5.61l-1.29 11.18c-.38 3.31 2.2 6.21 5.53 6.21h13.75l-.003-.01h5.283c.4 0 .72-.32.72-.72v-9.15c0-.52-.55-.87-1.03-.65l-7.342 3.42L19.168 11h-.004z\"/><path fill=\"#6f4630\" d=\"M19.17 11l2.3 6.89l7.34-3.42c.48-.22 1.03.13 1.03.65v2.1l-8.6 4.1c-1.6-2.9-2.3-6.2-2.07-10.32z\"/><path fill=\"#f6eadb\" d=\"M4.95 20.2c1.2 2.1 3.6 3.1 6.2 2.9c1.7-.1 3.1-.9 4.1-2.1c.5 1.6.4 3.1-.4 4.2H10.09c-2.6 0-4.6-2-5.14-5z\"/><path fill=\"#ee6a2c\" d=\"M5.85 7.61c.7-1.75 2.5-2.85 4.55-2.85c2.6 0 4.25 2.15 4.3 4.95c.05 3.6-1.15 7.1-3.75 9.25c-1.95 1.6-4.75 1.6-6.39-.25z\"/><path fill=\"#4a3b33\" d=\"m6.388 7.22l-3.07 1.61c-.36.19-.43.68-.13.97l2.61 2.47z\"/><path fill=\"#9a6a4f\" d=\"M18.558 28.5h-1.78l1.2-6h-1.5l-1.2 6h-3.5l1.2-6h-1.5l-1.2 6h-1.8c-.73 0-1.33.52-1.47 1.21c-.04.15.09.29.24.29h12.53c.16 0 .28-.14.25-.29a1.51 1.51 0 0 0-1.47-1.21\"/><circle cx=\"10.1\" cy=\"9.1\" r=\".95\" fill=\"#212121\"/><circle cx=\"10.42\" cy=\"8.78\" r=\".3\" fill=\"#fff\"/></svg>"},{"id":"bt","label":"ビートルズ","sub":"ビートといっしょに 曲名で読む英語","head":"<svg viewBox=\"4 2.5 24 22\"><path fill=\"#14a085\" d=\"m18.722 3.76l-1.35 2.26c1.54.56 2.64 2.03 2.64 3.76v.26h-7.99v-.27c0-1.71 1.08-3.17 2.6-3.74l-1.32-2.28a.493.493 0 0 1 .18-.68c.24-.14.54-.06.68.18l1.47 2.55l.026-.003c.12-.009.233-.018.354-.018c.11 0 .22 0 .33.01l1.52-2.55c.15-.23.45-.31.69-.17c.23.15.31.45.17.69m-8.3 10.711a.744.744 0 0 0 .48-1.32L8.292 11c-.49-.4-.77-.99-.77-1.62v-2.2c0-.49-.19-.96-.54-1.31l-.67-.67a.754.754 0 0 0-1.06 0c-.29.29-.29.77 0 1.06l.68.68c.07.07.1.15.1.25v2.2c0 1.08.48 2.09 1.31 2.77l2.61 2.14c.13.11.3.17.47.17m11.2 0a.744.744 0 0 1-.48-1.32l2.61-2.14c.48-.4.76-.99.76-1.61V7.2c0-.49.19-.96.54-1.31l.68-.68c.29-.29.77-.29 1.06 0s.29.77 0 1.06l-.68.68c-.07.07-.1.15-.1.25v2.2c0 1.08-.48 2.09-1.31 2.77l-2.61 2.14c-.14.1-.31.16-.47.16m-16.84 15.5c-.41 0-.75-.34-.75-.75v-3.05c0-.81.31-1.57.88-2.14l2.33-2.33c.29-.29.77-.29 1.06 0s.29.77 0 1.06l-2.33 2.33c-.29.29-.45.67-.45 1.08v3.05c.01.42-.33.75-.74.75m23.22-.75c0 .41-.34.75-.75.75s-.75-.33-.74-.75v-3.05c0-.41-.16-.79-.45-1.08l-2.33-2.33a.754.754 0 0 1 0-1.06c.29-.29.77-.29 1.06 0l2.33 2.33c.57.57.88 1.33.88 2.14zm1.25-11.81c-.22 0-.44-.1-.59-.29l-.91-1.18c-.24-.31-.6-.48-.99-.48h-3.65c-.41 0-.75-.34-.75-.75s.34-.75.75-.75h3.65c.85 0 1.65.39 2.17 1.06l.91 1.18c.25.33.19.8-.13 1.05c-.14.11-.3.16-.46.16m-26.96-.16c.14.11.3.16.46.16c.22 0 .44-.1.59-.29l.91-1.18c.24-.3.6-.48.99-.48h3.65c.41 0 .75-.34.75-.75s-.34-.75-.75-.75h-3.65a2.7 2.7 0 0 0-2.17 1.06l-.91 1.18c-.26.33-.2.8.13 1.05\"/><path fill=\"#0e8a55\" d=\"M22.012 10.97L16 10l-5.978.97v1.53h3v2.59H14v13.86h4V15.09h2.052V12.5h1.96z\"/><path fill=\"#00d26a\" d=\"M10.022 11H22l.002-1c0-1.22-.99-2.21-2.21-2.21h-7.56c-1.22 0-2.21.99-2.21 2.21zm3.75.99h-3.11c-3.11 0-5.64 2.52-5.64 5.63v2.35c0 5.17 3.92 9.47 8.95 9.99a.933.933 0 0 0 1.04-.93v-15.8c.01-.68-.55-1.24-1.24-1.24m7.6 0h-3.11c-.69 0-1.25.56-1.24 1.24v15.8c0 .56.48.99 1.04.93c5.03-.52 8.95-4.82 8.95-9.99v-2.35c0-3.11-2.53-5.63-5.64-5.63\"/><circle cx=\"11.6\" cy=\"16.6\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"20.4\" cy=\"16.6\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"12\" cy=\"17\" r=\"1.45\" fill=\"#212121\"/><circle cx=\"20.8\" cy=\"17\" r=\"1.45\" fill=\"#212121\"/><circle cx=\"12.45\" cy=\"16.45\" r=\".5\" fill=\"#fff\"/><circle cx=\"21.25\" cy=\"16.45\" r=\".5\" fill=\"#fff\"/><path d=\"M8.6 11.2C8.4 4.4 23.6 4.4 23.4 11.2\" fill=\"none\" stroke=\"#2b2b3a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"6.9\" y=\"9.3\" width=\"3.1\" height=\"4.4\" rx=\"1.3\" fill=\"#f8312f\"/><rect x=\"22\" y=\"9.3\" width=\"3.1\" height=\"4.4\" rx=\"1.3\" fill=\"#f8312f\"/><rect x=\"7.6\" y=\"10\" width=\"1\" height=\"3\" rx=\".5\" fill=\"#ff8a80\"/><rect x=\"22.7\" y=\"10\" width=\"1\" height=\"3\" rx=\".5\" fill=\"#ff8a80\"/></svg>"},{"id":"ed","label":"エド・シーラン","sub":"ジンジャーといっしょに 曲名で読む英語","head":"<svg viewBox=\"0 2.5 28 27\"><g transform=\"translate(0 1.5) scale(.86)\"><path fill=\"#ff822d\" d=\"M17.558 5.98A12 12 0 0 0 16.86 8h-2.58c-.17-.69-.41-1.386-.715-2.057l-3.534-.92l-3.466.913a10.9 10.9 0 0 0-.985 4.484v7.77c0 .45-.36.81-.81.81H2.63c-.41 0-.71.4-.6.8q.174.616.402 1.209l13.153 4.846l13.144-4.847q.227-.592.401-1.208c.11-.4-.19-.8-.61-.8h-2.14c-.45 0-.81-.36-.81-.81v-7.77a10.9 10.9 0 0 0-.962-4.428l-3.567-.969z\"/><path fill=\"#ff6723\" d=\"M10.19 3.98a8.64 8.64 0 0 1 2.64 4.4a10 10 0 0 0-5.76 4.36V10.4c0-2.47 1.06-4.79 2.87-6.42c.07-.06.18-.06.25 0m13.88 6.44v2.31a10 10 0 0 0-5.77-4.35a8.6 8.6 0 0 1 2.63-4.39c.07-.06.18-.06.25 0a8.57 8.57 0 0 1 2.89 6.43\"/><path fill=\"#ffdea7\" d=\"M28.73 20.99h-6.46c-1.75 0-3.46.55-4.88 1.57l-1.81 1.29l-1.81-1.29a8.37 8.37 0 0 0-4.88-1.57H2.42C4.43 26.26 9.53 30 15.5 30h.14c5.98-.01 11.08-3.75 13.09-9.01\"/><path fill=\"#212121\" d=\"M13.58 5.95c-.65-1.43-1.6-2.75-2.79-3.71c-.2-.16-.45-.24-.7-.24s-.5.08-.7.24c-1.21.97-2.18 2.26-2.83 3.71zm8.18-3.71c-.2-.16-.45-.24-.7-.24s-.5.08-.7.24c-1.2.97-2.16 2.31-2.81 3.76h7.07c-.66-1.47-1.63-2.78-2.86-3.76M15.58 25.63c.54.82 1.48 1.37 2.54 1.37c.27 0 .49-.22.49-.5s-.22-.5-.5-.5c-1.12 0-2.04-.91-2.04-2.04a.5.5 0 0 0-.052-.226a1 1 0 0 0 .172-.134l1.13-1.13a.865.865 0 0 0-.61-1.48h-2.26c-.78 0-1.17.93-.62 1.48l1.13 1.13q.076.075.165.13a.5.5 0 0 0-.055.23c0 1.12-.91 2.04-2.04 2.04c-.28 0-.5.22-.5.5s.22.5.5.5c1.06 0 2-.55 2.55-1.37\"/></g><g transform=\"translate(0 1.5) scale(.86)\"><ellipse cx=\"12\" cy=\"18.5\" rx=\"1.25\" ry=\"1.55\" fill=\"#212121\"/><ellipse cx=\"19\" cy=\"18.5\" rx=\"1.25\" ry=\"1.55\" fill=\"#212121\"/><circle cx=\"12.45\" cy=\"17.9\" r=\".45\" fill=\"#fff\"/><circle cx=\"19.45\" cy=\"17.9\" r=\".45\" fill=\"#fff\"/></g><g transform=\"translate(14 13) scale(.6)\"><path fill=\"#d3d3d3\" d=\"M26.585 2.056c.35-.15.75.01.9.36c.07.16.07.33.01.48c-.04.14-.05.28.01.41l.35.77l-.65.28l-.34-.78a.6.6 0 0 0-.3-.28a.66.66 0 0 1-.34-.34c-.15-.35.01-.75.36-.9m-.68 1.08a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.58.58 0 0 1-.01-.41c.04-.14.04-.31-.02-.47m-1.59.72a.683.683 0 0 0-.9-.36c-.35.15-.51.55-.36.9c.07.16.19.27.34.34c.13.06.24.15.3.28l.34.78l.65-.28l-.34-.78a.53.53 0 0 1-.01-.41a.64.64 0 0 0-.02-.47\"/><path fill=\"#C98234\" d=\"M16.525 23.076a3.1 3.1 0 0 1 2.49-2.77c.55-.11 1.09-.3 1.61-.56c.76-.38 1.07-1.31.69-2.07a1.546 1.546 0 0 0-2.07-.69c-1.29.65-2.85.4-3.88-.63a3.365 3.365 0 0 1-.02-4.73c.6-.61.63-1.59.03-2.2s-1.59-.61-2.19-.01c-.93.93-1.52 2.08-1.76 3.29c-.27 1.36-1.42 2.35-2.8 2.48c-1.66.15-3.27.86-4.53 2.13c-2.83 2.86-2.79 7.57.1 10.37c2.85 2.77 7.41 2.74 10.23-.08a7.3 7.3 0 0 0 2.1-4.53\"/><path fill=\"#F3C98B\" d=\"M15.385 18.046c-.31-.11-.6-.29-.85-.54a2.7 2.7 0 0 1-.39-.5a2.3 2.3 0 0 1-.32-.9c-.06-.39-.29-.72-.62-.91c-.14-.08-.3-.13-.46-.15c-.47-.05-.93.17-1.18.58c-.31.51-.87.84-1.52.87c-1.09.04-2.13.45-2.92 1.25l-.02.02c-.99 1.02-.97 2.65.03 3.65l2.25 2.25c.94.94.22 2.21.21 3.1c0 .16.03.33.09.48c.27.7 1.08 1.03 1.78.75c.75-.3 1.43-.74 2.01-1.33c.51-.51.91-1.09 1.21-1.73c.28-.62.4-1.29.52-1.97c.16-.89.6-1.71 1.32-2.39c.54-.59 1.12-.92 1.94-1.11c.17-.04.54-.18.69-.28c.26-.17.32-.38.25-.56c-.21-.6-.72-.42-1.11-.35c-.67.13-1.24.06-1.42.04c-.05-.01-.09-.01-.14-.02c-.25-.04-1.01-.13-1.35-.25\"/><path fill=\"#5C3A1B\" d=\"m9.365 24.766l-2.41-2.41c-.1-.1-.26-.1-.36 0l-1.07 1.05c-.1.1-.1.26 0 .36l2.41 2.41c.1.1.26.1.36 0l1.06-1.06c.11-.09.11-.25.01-.35\"/><path fill=\"#d3d3d3\" d=\"m12.205 17.966l1.53 1.53c.24.24.24.62 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0m-2.01 2.02l1.53 1.53c.23.23.23.61 0 .85a.61.61 0 0 1-.85 0l-1.53-1.53a.61.61 0 0 1 0-.85a.61.61 0 0 1 .85 0\"/><path fill=\"#7A4E26\" d=\"M25.055 8.536L24.5 7l-1.325-.344l-9.53 9.53c-.25.25-.25.65 0 .89l.99.99c.25.25.65.25.89 0z\"/><path fill=\"#C98234\" d=\"m26.195 8.406l1.08-1.81c.12-.2.36-.29.58-.2c.57.22 1.24.1 1.68-.38c.54-.58.55-1.49.02-2.07c-.52-.57-1.26-.58-1.97-.26l-4.1 1.89c-.45.25-.53.86-.17 1.23l1.7 1.7c.34.33.9.29 1.18-.1\"/><circle cx=\"12.2\" cy=\"21.2\" r=\"2\" fill=\"#4A2A10\"/></g></svg>"},{"id":"dl","label":"ディズニー","sub":"フラムといっしょに 名前で読むフランス語・英語","head":"<svg viewBox=\"2 1.5 16 16\"><path fill=\"#9B6BF2\" d=\"M12.783 6.96h5.14c.3 0 .54.24.54.54v.6a2.32 2.32 0 0 1-2.306 2.32h1.626c.38 0 .69.31.69.69v1.7c0 1.76-1.067 3.19-3.19 3.19h-2.5zm16.19 11.03c-.64-.63-1.51-.99-2.41-.99h-1.25c-.18 0-.32-.15-.32-.32v-.95c0-.4-.33-.73-.73-.73h-2.71c-.98 0-1.89.48-2.45 1.28L16.493 20h7.49l-.01 7h4.71c.72 0 1.31-.58 1.31-1.31v-5.26c0-.92-.37-1.79-1.02-2.44\"/><path fill=\"#fcd53f\" d=\"M3.993 7.64c0 .28.22.5.5.5s.5-.22.5-.5V6.262c0-.498 0-.809.507-.809h1.688c.64 0 1.093-.462 1.343-1.052l.43-1.01c.1-.23.452-.297.692-.297h1.98c.46 0 .586-.22.586-.5s-.149-.477-.586-.477h-1.98c-.64 0-1.31.246-1.56.836l-.43 1.02c-.09.23-.236.48-.476.48h-1.57c-.844 0-1.624.297-1.624 1.847zm10.368-4.628h2.455c.11 0 .213.088.173.188l-.999 1.4a.1.1 0 0 1-.081.042h-1.517c-.669 0-.836.86-.852 1.379c-.022.67-1.635.79-1.635 0c0-1.485.755-3.008 2.455-3.008\"/><path fill=\"#FF7DB8\" d=\"M15.188 14.578c-.22 1.235-1.228 2.801-2.278 3.791c-1.21 1.142-3.02 1.543-3.8 2.834c-1.007 1.665.38 3.861 2.423 3.547c3.03-.797 3.748-5.5 6.94-7.125c2.41-1.227 4.848-1.57 7.62 1.063c1.415 1.342 1.9 3.283 1.9 5.172c0 2.86-1.65 6.14-5.41 6.14h-2.94c-.44 0-.69-.306-.69-.656c.125-2.424 2.89-1.695 3.531-2.235s.51-1.558.51-2.52V22.5l-.494-1H21l-4.213 5.07l-4.564 2.833L8.5 28.5c-.27-.12-1.007.59-1.267.44l-.5.77c-.12.18-.32.29-.54.29h-2.66c-.43 0-.68-.47-.44-.82l1.548-2.313L4 22.5l.5-3.5l5.5-4l.877-2H6.553c-.84 0-1.71-.956-1.71-1.605c0-.149.156-.446.344-.446h4.258c.16 0 .242-.194.13-.308l-.27-.274c-.22-.22-.54-.312-.797-.312h-3.59c-.652 0-1.012-.475-1.012-.995V6.99c0-.43.281-.763.797-.842c.69-.104 1.195.134 1.688.555c.19.17.462.287.722.287h1.08c.659 0 .412-.6 1.018-1.053s1.25-.39 3.055-.39h4.57c.258 0 .445 0 .445.24l-.114.554c-.16.62-.884 1.089-1.304 1.089s-.832-.078-.902.203c0 0 .375.328.375.967c-.005 1.952.07 4.744-.149 5.978\"/><path fill=\"#C2306F\" d=\"M4.672 7.676a.41.41 0 1 1 .82 0v.867a.41.41 0 0 1-.82 0z\"/><path fill=\"#fcd53f\" d=\"M4.64 26.86h-.005c-.903-1.156-1.428-2.835-1.447-4.227c-.01-.72.036-1.566.226-2.266c.602-2.43 2.334-3.99 4.469-5.039c.937-.46 1.994-1.278 1.994-2.328h1.277c.371 0 .479.047.479.471c0 .425-.623 1.824-1.415 2.408c-.255.187-.622.39-1.046.623c-1.454.802-3.567 1.966-4.014 4.132c-.512 2.474.133 4.304.445 4.882zm17.203-6.32c.64.03 1.13.56 1.16 1.2v1.44c-.01-.16-.04-.31-.1-.45c-.13-.28-.38-.51-.66-.62a1.4 1.4 0 0 0-.41-.07h-.04c-.08 0-.15.01-.23.03s-.15.05-.22.08a1.1 1.1 0 0 0-.38.28a.1.1 0 0 0-.03.03c-.01.02-.03.04-.04.05l-.66.87l-1.75 2.32l-.66.87l-.11.15l-.16.2q-.66.81-1.5 1.44a8.35 8.35 0 0 1-4.86 1.64h-.09c-.33 0-.66-.02-1.01-.07q-.165-.022-.338-.055l-.192-.035c-.08-.02-.17-.04-.26-.06a3 3 0 0 1-.26-.07a7.3 7.3 0 0 1-1.82-.77l.82-1.26c.19.11.38.21.58.3c.29.13.55.22.81.29h.02c.07.02.12.03.17.04h.02l.05.01q.076.023.145.035l.025.005l.05.01c.13.03.26.05.36.06h.04c.24.03.5.05.78.05h.07c.31 0 .59-.02.85-.06a6.8 6.8 0 0 0 3.12-1.28c.45-.34.86-.74 1.22-1.18l.15-.18l.1-.13l.66-.87l1.75-2.32l.66-.87l.04-.05l.02-.02c.02-.03.05-.06.07-.08l.04-.05c.25-.27.54-.48.86-.62c.15-.07.31-.12.47-.16h.02c.16-.04.33-.06.51-.07z\"/><ellipse cx=\"10.55\" cy=\"8.55\" rx=\".82\" ry=\"1.02\" fill=\"#2A1020\"/><circle cx=\"10.8\" cy=\"8.2\" r=\".3\" fill=\"#fff\"/></svg>"}];
+
+
+/* 名前で読む外国語 — 読みもの（レッスン・クイズ・記録はない）。ビートルズ・エド・シーラン・ディズニーで共通
+   ビートルズ・エド・シーラン：主役は曲名の一文。歌詞はのせない。曲の中身は日本語で説明するだけ。曲は公式 YouTube で聴く
+   ディズニー：主役はアトラクション名（フランス語と英語がまざる）。動画はない
+   コースごとの言葉（あいさつ・一覧の見出し）は READ、写真の保存場所は READ.photoKey
+   画面の中の言葉（「曲の一覧」「曲を聴く」など）は W。ふだんは曲の言葉で、READ.words で変える
+   名前の言葉は、名前ごとの lang（ないときは READ.lang、それもなければ英語）。HTML の lang に使うだけ
+   読み上げ（音声）はない（ユーザーの希望で 2026-11-23 に外した） */
+
+/* ---------- basics ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const SBYID=Object.fromEntries(SONGS.map(s=>[s.id,s]));
+const IBYID=Object.fromEntries(ITEMS.map(x=>[x.id,x]));
+const EBYID=Object.fromEntries(ERAS.map(e=>[e.id,e]));
+/* 画面の中の言葉。{n} は数 */
+const W=Object.assign({main:'曲名で読む英語',count:'{n}曲・発売順',note:'時代の名前をタップすると、その時代の説明が読めます。歌詞はのせていません。曲は、それぞれの「曲を聴く」から公式の動画で聴けます。',
+  year:'年',back:'曲の一覧',parts:'曲名を区切ると',h3:'曲の中では',h4:'生まれた話',tokyo:'',listen:'曲を聴く',listenSub:'（YouTube・公式の動画）',
+  nav:'ほかの曲',prev:'前の曲',next:'次の曲',eraList:'この時代の曲'},READ.words||{});
+/* 名前の言葉（HTML の lang）。ディズニーは名前ごとに lang を持つ */
+const LG=x=>(x&&x.lang)||READ.lang||'en';
+
+let uid=0;
+function icon(name,cls){
+  let b=ICONS[name]||'';
+  if(b.indexOf('id="')>=0){const s='_'+(++uid);b=b.replace(/id="([^"]+)"/g,'id="$1'+s+'"').replace(/url\(#([^)]+)\)/g,'url(#$1'+s+')').replace(/href="#([^"]+)"/g,'href="#$1'+s+'"');}
+  return `<svg class="ic${cls?' '+cls:''}" viewBox="0 0 32 32" aria-hidden="true">${b}</svg>`;
+}
+/* 案内役（ビートルズはヘッドホンの甲虫ビート、エド・シーランはギターを持ったキツネのジンジャー、ディズニーはピンクのドラゴンのフラム）。見た目の部品は、ことばのマスコットと同じクラス名 */
+function coco(mood,cls){return `<span class="coco ${cls||''}" aria-hidden="true"><svg viewBox="0 0 32 32">${MASCOT.body}${MASCOT.acc||''}${MASCOT.eyes[mood]||MASCOT.eyes.normal}</svg></span>`;}
+const UI={
+  chev:'<path d="M9.5 5.5 16 12l-6.5 6.5"/>',
+  back:'<path d="M14.5 5.5 8 12l6.5 6.5"/>',
+  down:'<path d="M6.5 9.5 12 15l5.5-5.5"/>',
+  tag:'<path d="M3.8 12.3V4.6a.8.8 0 0 1 .8-.8h7.7l8.4 8.4a1.4 1.4 0 0 1 0 2l-6.1 6.1a1.4 1.4 0 0 1-2 0z"/><circle cx="8.3" cy="8.3" r="1.5"/>',
+  bulb:'<path d="M9.3 17.5h5.4M10.3 20.8h3.4"/><path d="M12 3.2a6 6 0 0 0-3.7 10.7c.7.6 1 1.3 1 2.1v1.5h5.4V16c0-.8.3-1.5 1-2.1A6 6 0 0 0 12 3.2z"/>',
+  book:'<path d="M6.6 3.5H19v14H6.8A1.8 1.8 0 0 0 5 19.3V5.1a1.6 1.6 0 0 1 1.6-1.6z"/><path d="M5 19.3A1.8 1.8 0 0 0 6.8 21H19v-3.5"/><path d="M9 8h6"/>',
+  chat:'<path d="M5.2 4.8h13.6a2 2 0 0 1 2 2v8.1a2 2 0 0 1-2 2h-7.1l-4.6 3.4v-3.4H5.2a2 2 0 0 1-2-2V6.8a2 2 0 0 1 2-2z"/>',
+  note:'<path d="M9 18V5.5l10-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>',
+  pin:'<path d="M12 21s-6.6-5.7-6.6-11.1a6.6 6.6 0 0 1 13.2 0C18.6 15.3 12 21 12 21z"/><circle cx="12" cy="9.9" r="2.4"/>',
+  play:'<rect x="2.8" y="5" width="18.4" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/>',
+  image:'<rect x="3.5" y="4.5" width="17" height="15" rx="2.2"/><circle cx="9" cy="9.6" r="1.7"/><path d="M4 17.6l5.1-4.9 3.6 3.4 2.6-2.4 4.7 4.3"/>',
+};
+const uiIcon=(n,cls)=>`<svg class="ui${cls?' '+cls:''}" viewBox="0 0 24 24" aria-hidden="true">${UI[n]||''}</svg>`;
+const hkRow=(cls,ic,label,body)=>`<div class="hk ${cls}"><span class="k">${uiIcon(ic)}${label}</span>${body}</div>`;
+
+/* ---------- 旅のしおりとのつながり ---------- */
+/* 旅のしおりの中では、しおりが小さな橋わたし（サーバー呼び出し・コースの切りかえ）をくれる。単体で開いたときは null */
+const HOST=(()=>{try{return window.COCO_HOST||null;}catch(e){return null;}})();
+if(HOST)document.documentElement.classList.add('embed');
+function gas(fn,...args){
+  if(HOST)return Promise.resolve().then(()=>HOST.call(fn,args));
+  return Promise.reject(new Error('offline'));
+}
+/* しおりが入れてくれる、開いた人（メンバー）の情報と、メンバーが入れた写真の一覧 */
+const BOOT=window.BOOT||{};
+const UID=typeof BOOT.id==='string'&&BOOT.id?BOOT.id:null;
+function toast(text){
+  const el=document.createElement('div');el.className='toast';el.setAttribute('role','status');el.textContent=text;
+  document.body.appendChild(el);setTimeout(()=>el.remove(),2800);
+}
+
+/* ---------- 写真（ウィキペディアの記事の代表の写真。自由に使える画像だけが返ってくる） ----------
+   ブラウザから直接聞き、取れないときは、しおりのサーバー経由。結果はこの端末に14日間とっておく */
+const PHOTO_KEY=READ.photoKey;
+let PH=(()=>{try{const o=JSON.parse(localStorage.getItem(PHOTO_KEY)||'null');return o&&o.v===1&&o.map?o:null;}catch(e){return null;}})();
+const BADIMG=/\.svg|(^|[\/_\-(])(map|maps|location|locator|flag|logo|emblem|coat[_-]of[_-]arms)([_\-.)]|$)/i;
+const wikiUrl=(lang,title)=>'https://'+lang+'.wikipedia.org/wiki/'+encodeURIComponent(String(title).replace(/ /g,'_'));
+async function wikiDirect(lang,part){
+  const q=new URLSearchParams({action:'query',format:'json',origin:'*',redirects:'1',prop:'pageimages',piprop:'thumbnail',pithumbsize:'960',pilimit:'50',titles:part.join('|')});
+  const res=await fetch('https://'+lang+'.wikipedia.org/w/api.php?'+q.toString());
+  if(!res.ok)throw new Error('HTTP '+res.status);
+  const j=await res.json(),qq=(j&&j.query)||{},fwd={},byTitle={},out={};
+  (qq.normalized||[]).forEach(n=>{fwd[n.from]=n.to;});
+  (qq.redirects||[]).forEach(r=>{fwd[r.from]=r.to;});
+  Object.keys(qq.pages||{}).forEach(k=>{const pg=qq.pages[k];if(pg&&pg.title)byTitle[pg.title]=pg;});
+  part.forEach(t=>{let x=t;for(let n=0;n<4&&fwd[x];n++)x=fwd[x];const pg=byTitle[x];if(pg&&pg.thumbnail&&pg.thumbnail.source)out[t]={src:pg.thumbnail.source,title:pg.title};});
+  return out;
+}
+async function wikiThumbs(lang,titles){
+  const out={};
+  for(let i=0;i<titles.length;i+=15){
+    const part=titles.slice(i,i+15);let r=null;
+    try{r=await wikiDirect(lang,part);}catch(e){r=null;}
+    if(HOST&&(!r||!Object.keys(r).length)){try{const s=await gas('wikiThumbs',lang,part);if(s&&typeof s==='object')r=s;}catch(e){}}
+    if(r)Object.assign(out,r);
+  }
+  return out;
+}
+let photoBusy=false;
+/* 14日たったら探し直す。電波がないあいだは、古くても今あるものを使う */
+async function loadPhotos(force){
+  if(photoBusy||(!force&&PH&&Date.now()-PH.at<14*864e5)||navigator.onLine===false)return;
+  photoBusy=true;
+  const all=SONGS.concat(ITEMS),map={};
+  try{
+    const wants={};
+    all.forEach(x=>(x.wiki||[]).forEach(w=>{const m=/^(\w+):(.+)$/.exec(w);if(m)(wants[m[1]]=wants[m[1]]||new Set()).add(m[2]);}));
+    const got={};
+    for(const lang of Object.keys(wants))got[lang]=await wikiThumbs(lang,[...wants[lang]]);
+    all.forEach(x=>{
+      for(const w of x.wiki||[]){
+        const m=/^(\w+):(.+)$/.exec(w);if(!m)continue;
+        const r=got[m[1]]&&got[m[1]][m[2]];
+        if(r&&!BADIMG.test(r.src)){map[x.id]={src:r.src,title:r.title,lang:m[1]};break;}
+      }
+    });
+    // 今回見つからなかったもの（電波がとぎれたときなど）は、前に見つけた写真を残す
+    if(PH)all.forEach(x=>{if(!map[x.id]&&PH.map[x.id])map[x.id]=PH.map[x.id];});
+    PH={v:1,at:Date.now(),map};
+    try{localStorage.setItem(PHOTO_KEY,JSON.stringify(PH));}catch(e){}
+    render();
+  }catch(e){}
+  photoBusy=false;
+}
+/* メンバーが入れた写真（「写真を入れる」。しおりのスプレッドシート「〇〇の写真」に保存して、メンバーみんなの画面に出す）
+   kind：pick＝候補から選んだ（コモンズ）、manual＝URLを貼った、upload＝スマホから送った（しおりの持ち主の Google ドライブ） */
+const TCH_KEY=READ.photoKey.replace(/:photos$/,':photoChoice');
+let TCH=(()=>{if(BOOT.tipPhotos&&typeof BOOT.tipPhotos==='object')return BOOT.tipPhotos;try{const o=JSON.parse(localStorage.getItem(TCH_KEY)||'null');return o&&typeof o==='object'?o:{};}catch(e){return {};}})();
+let tchAt=BOOT.tipPhotos?Date.now():0,tchBusy=false;
+function keepTCH(){try{localStorage.setItem(TCH_KEY,JSON.stringify(TCH));}catch(e){}}
+if(BOOT.tipPhotos)keepTCH();
+/* ほかの人が入れた写真を取り直す（20秒に1回まで） */
+function loadPhotoChoices(){
+  if(!HOST||!UID||tchBusy||Date.now()-tchAt<20000)return;
+  tchBusy=true;
+  gas('tipPhotos').then(m=>{
+    tchBusy=false;tchAt=Date.now();
+    if(m&&typeof m==='object'&&JSON.stringify(m)!==JSON.stringify(TCH)){TCH=m;keepTCH();if(!PICK&&!$('#layer').innerHTML)render();}
+  },()=>{tchBusy=false;});
+}
+/* オフライン版の「飛行機の準備」から呼ばれる：写真の一覧を新しくして、使う写真の住所を返す */
+window.offlinePhotos=async()=>{
+  for(let i=0;i<120&&photoBusy;i++)await new Promise(r=>setTimeout(r,500));
+  await loadPhotos(true);
+  return SONGS.concat(ITEMS).map(photoOf).filter(Boolean).map(p=>p.src);
+};
+const mine=x=>{const c=TCH[x.id];return c&&c.kind!=='none'&&/^https:\/\//i.test(c.src||'')?c:null;};
+const wikiOf=x=>PH&&PH.map[x.id]||null;
+function photoOf(x){
+  const c=mine(x);
+  if(c)return {src:c.src,cap:c.kind==='upload'?'メンバーが送った写真':c.kind==='pick'?'メンバーが選んだ写真（Wikimedia Commons）':'メンバーが貼った画像',href:c.kind==='pick'&&/^https:\/\//i.test(c.page||'')?c.page:''};
+  const w=wikiOf(x);
+  return w?{src:w.src,cap:'Wikipedia「'+w.title+'」',href:wikiUrl(w.lang,w.title)}:null;
+}
+/* 「写真を入れる」は、ウィキペディアの写真がないものだけ（メンバーが入れた写真は、あとから変えられる）。しおりの中で開いたときだけ */
+const canAdd=x=>!!(HOST&&UID)&&(!!mine(x)||((!x.wiki||!x.wiki.length||!!PH)&&!wikiOf(x)));
+function thumb(x){
+  const ph=photoOf(x);
+  return ph?`<span class="bth ph"><img src="${esc(ph.src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.remove('ph')">${icon(x.icon)}</span>`:`<span class="bth">${icon(x.icon)}</span>`;
+}
+function photoStage(x,label){
+  const ph=photoOf(x);
+  const add=canAdd(x)?`<button class="tpchg" data-act="photo" data-id="${esc(x.id)}">${uiIcon('image')}${mine(x)?'写真を変える':'写真を入れる'}</button>`:'';
+  const emoji=`<div class="bstage"><span class="tag">${esc(label)}</span><span class="bpic">${icon(x.icon)}</span>${add}</div>`;
+  if(!ph)return emoji;
+  const cred=ph.href?`<a href="${esc(ph.href)}" target="_blank" rel="noopener">${esc(ph.cap)}</a>`:esc(ph.cap);
+  return `<div class="bphoto"><figure class="tphoto"><img src="${esc(ph.src)}" alt="${esc(x.ja)}" referrerpolicy="no-referrer" onerror="this.closest('.bphoto').classList.add('noimg')"><span class="tag">${esc(label)}</span>${add}</figure><div class="bfb">${emoji}</div><p class="tpcred">写真：${cred}</p></div>`;
+}
+
+/* ---------- 写真を入れる（美術館の「写真を選ぶ」と同じ：名前で検索した写真・画像のURL。それに、スマホの写真を送る） ---------- */
+const IMG_INFO={prop:'imageinfo',iiprop:'url|mime|size',iiurlwidth:'960'};
+async function mwApi(host,params){
+  const q=new URLSearchParams(Object.assign({action:'query',format:'json',origin:'*'},params));
+  const res=await fetch('https://'+host+'/w/api.php?'+q.toString());
+  if(!res.ok)throw new Error('写真の検索に失敗しました（'+res.status+'）');
+  const j=await res.json();
+  const pages=j&&j.query&&j.query.pages?Object.keys(j.query.pages).map(k=>j.query.pages[k]):[];
+  return pages.sort((a,b)=>(a.index||0)-(b.index||0));
+}
+const XOF=id=>SBYID[id]||IBYID[id]||null;
+function article(x){const m=/^(\w+):(.+)$/.exec((x.wiki||[])[0]||'');return m?{lang:m[1],title:m[2]}:{lang:'',title:''};}
+/* 検索する名前：英語・フランス語の名前に、コースの言葉（Disneyland Paris など。READ.search）を足す */
+const searchName=x=>(String(x.title||x.name).replace(/[（(].*?[）)]/g,'')+' '+(READ.search||'')).trim();
+function pickPhotos(lists){
+  const out=[],seen=new Set();
+  lists.forEach(([pages,max])=>{
+    let n=0;
+    (pages||[]).slice(0,60).forEach(pg=>{
+      if(n>=max)return;
+      const ii=pg.imageinfo&&pg.imageinfo[0];
+      // 写真（JPEG・WebP）だけ。PNG・SVG は地図や図が多いので外す
+      if(!ii||!ii.thumburl||!/^image\/(jpeg|webp)$/.test(ii.mime||''))return;
+      if((ii.width||0)<400||(ii.height||0)<250)return;
+      if(/logo|icon|flag|map|plan|diagram|signature|coat[ _]of[ _]arms|seal|symbol|locator/i.test(pg.title||''))return;
+      if(seen.has(ii.thumburl))return;
+      seen.add(ii.thumburl);n++;
+      out.push({url:ii.thumburl,small:ii.thumburl.replace(/\/\d+px-/,'/330px-'),page:ii.descriptionurl||'',title:String(pg.title||'').replace(/^[^:]+:/,'')});
+    });
+  });
+  return out;
+}
+async function candsDirect(x){
+  const a=article(x),host=a.lang?a.lang+'.wikipedia.org':'';
+  const jobs=[
+    host?mwApi(host,Object.assign({generator:'images',titles:a.title,redirects:'1',gimlimit:'40'},IMG_INFO)):Promise.resolve(null),
+    mwApi('commons.wikimedia.org',Object.assign({generator:'search',gsrsearch:searchName(x)+' filetype:bitmap',gsrnamespace:'6',gsrlimit:'20'},IMG_INFO)),
+  ];
+  const res=await Promise.allSettled(jobs);
+  if(res.every(r=>r.status==='rejected'))throw res[1].reason;
+  const v=i=>res[i].status==='fulfilled'?res[i].value:null;
+  return pickPhotos([[v(0),10],[v(1),10]]);
+}
+async function photoCands(x){
+  let list=null,err=null;
+  try{list=await candsDirect(x);}catch(e){err=e;}
+  if(HOST&&(!list||!list.length)){
+    const a=article(x);
+    try{const s=await gas('tipPhotoCands',a.lang,a.title,searchName(x));if(Array.isArray(s))list=s;}catch(e){if(!list)throw e;}
+  }
+  if(!list)throw err||new Error('通信エラー');
+  return list.filter(c=>c&&/^https:\/\//.test(c.url||'')).slice(0,16);
+}
+let PICK=null;
+function photoPicker(id){
+  const x=XOF(id);if(!x||!HOST||!UID)return;
+  const c=mine(x);
+  PICK={id,item:!!IBYID[id],list:[]};
+  const name=x.ja||x.title;
+  openModal(`<h2>${c?'写真を変える':'写真を入れる'}</h2><p>「${esc(name)}」の写真を入れます。候補から選ぶか、画像のURLを貼るか、スマホの写真を送ってください。入れた写真は、旅のメンバーみんなの画面に出ます。</p>
+  <div class="pgrid" id="pp-grid"><p class="pphint">写真を探しています…</p></div>
+  <div class="ppurl"><label for="pp-url">画像のURLを貼る</label><div class="ppurl-row"><input id="pp-url" type="url" inputmode="url" autocomplete="off" placeholder="https://…（画像を長押し→「画像アドレスをコピー」）" value="${c&&c.kind==='manual'?esc(c.src):''}"><button class="b3" data-act="pp-use">使う</button></div></div>
+  <div class="ppup"><button class="b3 ghost wide" data-act="pp-file">${uiIcon('image')}スマホの写真を送る</button><input id="pp-file" type="file" accept="image/*" hidden></div>
+  <div class="ppact"><button class="b3 ghost" data-act="pp-back">戻る</button><span class="sp"></span>${c?'<button class="linkbtn" data-act="pp-clear">入れた写真をはずす</button>':''}</div>`);
+  const fi=$('#pp-file');
+  if(fi)fi.addEventListener('change',()=>{const f=fi.files&&fi.files[0];if(f)uploadPhoto(id,f);});
+  const me=PICK;
+  photoCands(x).then(list=>{
+    if(PICK!==me)return;
+    PICK.list=list;
+    const grid=$('#pp-grid');if(!grid)return;
+    grid.innerHTML=list.length
+      ?list.map((p,i)=>`<button class="pcand${c&&p.url===c.src?' on':''}" data-act="pp-pick" data-pi="${i}"${i>=8?' hidden':''} title="${esc(p.title)}"><img src="${esc(p.small)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')+(list.length>8?`<button class="linkbtn pmore" data-act="pp-more">もっと見る（あと${list.length-8}枚）</button>`:'')
+      :'<p class="pphint">候補の写真が見つかりませんでした。画像のURLを貼るか、スマホの写真を送ってください。</p>';
+    grid.querySelectorAll('.pcand img').forEach(img=>img.addEventListener('error',()=>{const b=img.closest('.pcand');if(b)b.remove();}));
+  },e=>{
+    if(PICK!==me)return;
+    const grid=$('#pp-grid');if(grid)grid.innerHTML=`<p class="pphint">写真を探せませんでした：${esc((e&&e.message)||'通信エラー')}</p>`;
+  });
+}
+/* 写真の画面をとじて、もとの画面（読みもののカード、または曲・名前のページ）にもどる */
+function pickerDone(msg){
+  const p=PICK;PICK=null;
+  render();
+  if(p&&p.item)itemModal(p.id);else closeModal();
+  if(msg)toast(msg);
+}
+/* 決める：v＝{kind:'pick'|'manual', src, page, title}。null なら入れた写真をはずす */
+function setPhoto(id,v){
+  const x=XOF(id);if(!x||!HOST||!UID)return;
+  if(navigator.onLine===false){toast('電波がないので、いまは変えられません');return;}
+  const prev=TCH[id];
+  if(v)TCH[id]={src:v.src,kind:v.kind,page:v.page||'',title:v.title||''};else delete TCH[id];
+  keepTCH();
+  gas('setTipPhoto',UID,id,v,'「'+(x.ja||x.title)+'」（'+LANG.label+'）の写真を変更').then(m=>{
+    if(m&&typeof m==='object'){TCH=m;tchAt=Date.now();keepTCH();if(!PICK)render();}
+  },e=>{
+    if(prev)TCH[id]=prev;else delete TCH[id];
+    keepTCH();if(!PICK)render();
+    toast('写真を保存できませんでした：'+((e&&e.message)||'通信エラー'));
+  });
+}
+/* スマホの写真を、長い辺 1600px までの JPEG にして送る */
+async function shrink(file){
+  const url=URL.createObjectURL(file);
+  try{
+    const img=await new Promise((ok,ng)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=()=>ng(new Error('この写真は読みこめませんでした'));im.src=url;});
+    const k=Math.min(1,1600/Math.max(img.naturalWidth||1,img.naturalHeight||1));
+    const w=Math.max(1,Math.round(img.naturalWidth*k)),h=Math.max(1,Math.round(img.naturalHeight*k));
+    const cv=document.createElement('canvas');cv.width=w;cv.height=h;
+    const g=cv.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,w,h);g.drawImage(img,0,0,w,h);
+    const data=cv.toDataURL('image/jpeg',0.85);
+    return data.slice(data.indexOf(',')+1);
+  }finally{URL.revokeObjectURL(url);}
+}
+function uploadPhoto(id,file){
+  const x=XOF(id);if(!x||!HOST||!UID)return;
+  if(navigator.onLine===false){toast('電波がないので、いまは送れません');return;}
+  if(!/^image\//.test(file.type||'image/')){toast('写真のファイルを選んでください');return;}
+  const me=PICK||{id,item:!!IBYID[id],list:[]};
+  me.busy=true;PICK=me;
+  openModal(`<h2>写真を送っています…</h2><p class="pphint">少し時間がかかることがあります。この画面のままお待ちください。</p>`);
+  shrink(file)
+    .then(b64=>gas('uploadPhoto',UID,id,b64,'「'+(x.ja||x.title)+'」（'+LANG.label+'）の写真を送った'))
+    .then(m=>{if(m&&typeof m==='object'){TCH=m;tchAt=Date.now();keepTCH();}pickerDone('写真を入れました');},
+      e=>{pickerDone('');toast('写真を送れませんでした：'+((e&&e.message)||'通信エラー'));});
+}
+
+/* ---------- 画面 ---------- */
+let view='home',cur=null;
+function render(){
+  if(view==='song'&&SBYID[cur])renderSong(SBYID[cur]);
+  else renderHome();
+  loadPhotoChoices();
+  // しおりには「ふつうの画面」と伝える（下のタブを出したまま）
+  if(HOST&&HOST.view){try{HOST.view('today');}catch(e){}}
+}
+function topbar(){
+  const headSvg=`<span class="head" aria-hidden="true"><svg viewBox="${MASCOT.head}">${MASCOT.body}${MASCOT.acc||''}${MASCOT.eyes.normal}</svg></span>`;
+  const many=HOST&&Array.isArray(HOST.courses)&&HOST.courses.length>1;
+  return `<header class="topbar">${many
+    ?`<button class="logo lbtn" data-act="course" aria-label="ことばを切りかえる（いまは${esc(LANG.label)}）">${headSvg}<span class="lchip">${esc(LANG.label)}${uiIcon('down')}</span></button>`
+    :`<div class="logo">${headSvg}${esc(LANG.label)}</div>`}</header>`;
+}
+const songRow=s=>`<button class="tap row" data-act="song" data-id="${s.id}">${thumb(s)}<span class="rt2"><b class="en" lang="${esc(LG(s))}">${esc(s.title)}</b><small>${esc(s.ja)}・${s.year}${esc(W.year)}</small></span>${uiIcon('chev','chev')}</button>`;
+const itemRow=x=>`<button class="tap row" data-act="item" data-id="${x.id}">${thumb(x)}<span class="rt2"><b>${esc(x.ja)}</b><small lang="${esc(LG(x))}">${esc(x.name)}</small></span>${uiIcon('chev','chev')}</button>`;
+function renderHome(){
+  loadPhotos();
+  const tl=ERAS.map(e=>{
+    const songs=SONGS.filter(s=>s.era===e.id);
+    return `<section class="bera" style="--ec:${esc(e.color)}"><button class="tap tle" data-act="era" data-id="${e.id}"><span class="tld">${icon(e.icon)}</span><span class="tlb"><span class="tly">${esc(e.years)}</span><b>${esc(e.ja)}</b><small>${esc(e.short)}</small></span>${uiIcon('chev','chev')}</button>
+      <div class="list grp bsongs">${songs.map(songRow).join('')}</div></section>`;
+  }).join('');
+  const sec=(kind,title,sub)=>`<section class="sec-h"><h2>${title}</h2><span>${sub}</span></section><div class="list grp">${ITEMS.filter(x=>x.kind===kind).map(itemRow).join('')}</div>`;
+  $('#view').innerHTML=topbar()+
+  `<div class="hero">${coco('normal','idle')}<div class="bubble"><span class="fr" lang="${esc(READ.helloLang||'en')}">${esc(READ.hello)}</span> ${esc(READ.intro)}</div></div>
+  <section class="sec-h"><h2>${esc(W.main)}</h2><span>${esc(W.count.replace('{n}',SONGS.length))}</span></section>
+  <p class="credit bnote">${esc(W.note)}</p>
+  <div class="btl">${tl}</div>
+  ${READ.kinds.map(k=>sec(k.k,esc(k.title),esc(k.sub))).join("")}
+  <p class="credit">${esc(LANG.credit)}</p>`;
+}
+function renderSong(s){
+  const i=SONGS.indexOf(s),prev=SONGS[i-1],next=SONGS[i+1],e=EBYID[s.era];
+  const l=LG(s);
+  /* 単語カードは、フランス語の名前だけ（READ.partsLangs）。中学英語レベルの単語の説明はのせない */
+  const parts=(s.parts||[]).map(([en,ja])=>`<span class="bpart"><b lang="${esc(l)}">${esc(en)}</b><small>${esc(ja)}</small></span>`).join('');
+  $('#view').innerHTML=
+  `<div><button class="back" data-act="home">${uiIcon('back')}${esc(W.back)}</button></div>
+  <article class="wcard bsong">
+    ${photoStage(s,s.when)}
+    <div class="iinfo">
+      <span class="bsera" style="--ec:${esc(e.color)}"><i></i>${esc(e.years)}・${esc(e.ja)}</span>
+      <div class="tiph"><h1 class="bline" lang="${esc(l)}">${esc(s.title)}</h1></div>
+      <div class="tipsub"><span class="tja">${esc(s.ja)}</span>${s.kana&&s.kana!==s.ja?`<span class="kana">${esc(s.kana)}</span>`:''}</div>
+      ${parts?`<div class="bparts" aria-label="${esc(W.parts)}">${parts}</div>`:''}
+      <p class="blit">${esc(s.lit)}</p>
+      <div class="hooks">
+        ${hkRow('mn','tag','意味とニュアンス',`<p>${esc(s.nuance)}</p>`)}
+        ${s.gram?hkRow('gm','book','文法・しくみ',`<p>${esc(s.gram)}</p>`):''}
+        ${hkRow('fun','note',esc(W.h3),`<p>${esc(s.insong)}</p>`)}
+        ${hkRow('st','bulb',esc(W.h4),`<p>${esc(s.story)}</p>`)}
+        ${s.tokyo&&W.tokyo?hkRow('tk','pin',esc(W.tokyo),`<p>${esc(s.tokyo)}</p>`):''}
+      </div>
+      ${s.yt&&W.listen?`<a class="b3 ghost wide ytl" href="https://www.youtube.com/watch?v=${esc(s.yt)}" target="_blank" rel="noopener">${uiIcon('play')}${esc(W.listen)}<small>${esc(W.listenSub)}</small></a>`:''}
+    </div>
+  </article>
+  <nav class="bnav" aria-label="${esc(W.nav)}">${prev?`<button class="tap bnv" data-act="song" data-id="${prev.id}"><small>${uiIcon('back')}${esc(W.prev)}</small><b lang="${esc(LG(prev))}">${esc(prev.title)}</b></button>`:'<span></span>'}${next?`<button class="tap bnv nx" data-act="song" data-id="${next.id}"><small>${esc(W.next)}${uiIcon('chev')}</small><b lang="${esc(LG(next))}">${esc(next.title)}</b></button>`:'<span></span>'}</nav>`;
+}
+function itemModal(id){
+  const x=IBYID[id];if(!x)return;
+  const label=(READ.kinds.find(k=>k.k===x.kind)||{}).label||'';
+  openModal(`<div class="wcard tipcard">${photoStage(x,label)}
+    <div class="iinfo"><div class="tiph"><span class="tpn" lang="${esc(LG(x))}">${esc(x.name)}</span></div>
+    <div class="tipsub"><span class="tja">${esc(x.ja)}</span>${x.kana?`<span class="kana">${esc(x.kana)}</span>`:''}</div>
+    <div class="hooks">${hkRow('mn','tag',esc(x.ml),`<p>${esc(x.mean)}</p>`)}${hkRow('fun','bulb',esc(x.fl),`<p>${esc(x.fact)}</p>`)}</div></div></div>
+    <button class="b3 ghost wide" data-act="modal-close">とじる</button>`);
+}
+function eraModal(id){
+  const e=EBYID[id];if(!e)return;
+  const songs=SONGS.filter(s=>s.era===id);
+  openModal(`<div class="erah" style="--ec:${esc(e.color)}"><span class="tld">${icon(e.icon)}</span><div><span class="tly">${esc(e.years)}</span><h2>${esc(e.ja)}</h2></div></div>
+  <p class="erad">${esc(e.desc)}</p>
+  ${songs.length?`<section class="sec-h" style="margin:0"><h2>${esc(W.eraList)}</h2></section><div class="list grp erawl">${songs.map(songRow).join('')}</div>`:''}
+  <button class="b3 ghost wide" data-act="modal-close">とじる</button>`);
+}
+function courseAsk(){
+  const ids=HOST&&Array.isArray(HOST.courses)?HOST.courses:[];
+  const list=COURSES.filter(c=>ids.includes(c.id));
+  openModal(`<h2>ことばを選ぶ</h2><div class="list">${list.map(c=>`<button class="tap row crow" data-act="course-pick" data-id="${esc(c.id)}"${c.id===LANG.id?' aria-current="true"':''}><span class="ri">${c.head}</span><span class="rt2"><b>${esc(c.label)}</b><small>${esc(c.sub)}</small></span>${c.id===LANG.id?'<span class="cur">いまここ</span>':uiIcon('chev','chev')}</button>`).join('')}</div><button class="b3 ghost wide" data-act="modal-close">とじる</button>`);
+}
+function openModal(html){$('#layer').innerHTML=`<div class="modal" data-act="modal-bg"><div class="msheet" role="dialog" aria-modal="true">${html}</div></div>`;const b=$('#layer button');if(b)b.focus({preventScroll:true});}
+function closeModal(){$('#layer').innerHTML='';if(PICK&&!PICK.busy)PICK=null;}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-act]');if(!t)return;
+  const a=t.dataset.act;
+  if(a==='modal-bg'){if(e.target===t)closeModal();return;}
+  if(a==='song'){closeModal();view='song';cur=t.dataset.id;render();window.scrollTo(0,0);}
+  else if(a==='home'){view='home';cur=null;render();window.scrollTo(0,0);}
+  else if(a==='item'){itemModal(t.dataset.id);}
+  else if(a==='era'){eraModal(t.dataset.id);}
+  else if(a==='modal-close'){closeModal();}
+  else if(a==='course'){courseAsk();}
+  else if(a==='course-pick'){closeModal();const id=t.dataset.id;if(id&&id!==LANG.id&&HOST&&HOST.pick)HOST.pick(id);}
+  else if(a==='photo'){photoPicker(t.dataset.id);}
+  else if(a==='pp-pick'){const p=PICK&&PICK.list[+t.dataset.pi];if(!p)return;setPhoto(PICK.id,{kind:'pick',src:p.url,page:p.page,title:p.title});pickerDone('写真を入れました');}
+  else if(a==='pp-more'){document.querySelectorAll('#pp-grid .pcand[hidden]').forEach(x=>{x.hidden=false;});t.remove();}
+  else if(a==='pp-use'){if(!PICK)return;const u=(($('#pp-url')||{}).value||'').trim();if(!/^https:\/\/\S+$/i.test(u)){toast('https:// から始まる画像のURLを貼ってください');return;}setPhoto(PICK.id,{kind:'manual',src:u});pickerDone('写真を入れました');}
+  else if(a==='pp-file'){const f=$('#pp-file');if(f)f.click();}
+  else if(a==='pp-clear'){if(!PICK)return;setPhoto(PICK.id,null);pickerDone('入れた写真をはずしました');}
+  else if(a==='pp-back'){pickerDone('');}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#layer').innerHTML)closeModal();});
+
+/* ---------- start ---------- */
+render();
+</script>
+</body></html>
