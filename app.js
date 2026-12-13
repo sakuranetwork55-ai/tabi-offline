@@ -280,8 +280,9 @@
         st('audio', TEXT.audio, P.audio ? P.audio + '件' : '—', P.audio ? 'ok' : '') +
       '</div>' +
       (running ? '<button type="button" class="btn" data-op="stop">やめる</button>'
-        : '<label class="op-check"><input type="checkbox" id="op-audio"' + (P.want === false ? '' : ' checked') + '><span>フランス語・イギリス英語の録音の声も保存する<small>容量が大きいので Wi-Fi で。なくても、スマホの声で読みます</small></span></label>' +
-          '<button type="button" class="btn primary" data-op="run">' + (P.at ? 'もう一度保存する' : 'まとめて保存する') + '</button>') +
+        : '<label class="op-check"><input type="checkbox" id="op-audio"' + (P.want === false ? '' : ' checked') + '><span>フランス語・イギリス英語の録音の声も保存する<small>約10MB。保存しなくても、スマホの声で読みます</small></span></label>' +
+          '<button type="button" class="btn primary" data-op="run">' + (P.at ? 'もう一度保存する' : 'まとめて保存する') + '</button>' +
+          (P.at ? '' : '<p class="op-size">全部で約65MB、1〜3分ほどかかります。Wi-Fi のあるところで押してください。</p>')) +
       (n ? '<div class="op-note"><b>まだ送っていない変更が ' + n + '件あります</b><p>つながると自動で送ります。</p><button type="button" class="btn" data-op="send">今すぐ送る</button></div>' : '') +
       '<div class="op-tips"><p>準備ができたら、機内モードにして一度開き、確かめておくと安心です。</p><p>背景の地図は、見たことのある範囲だけ出ます。Google マップの「オフラインマップ」でロンドンとパリを保存しておくのがおすすめです。</p><p>動画・場所の検索・移動時間の計算・写真の追加は、電波がいります。</p></div>';
   }
@@ -293,7 +294,7 @@
   const CSS = '#opBtn{position:relative}#opBtn::after{content:"";position:absolute;right:6px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--bad);box-shadow:0 0 0 2px var(--surface)}#opBtn[data-s=ok]::after{background:var(--good,#2e8b57)}' +
     '#op{display:grid;gap:14px;font-size:14px}#op p{margin:0}.op-head{font-size:17px;font-weight:700}.op-head[data-s=ok]{color:var(--blue)}.op-head[data-s=bad]{color:var(--bad)}.op-head small{display:block;font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px}' +
     '.op-list{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}.op-row{display:flex;gap:12px;justify-content:space-between;padding:11px 14px}.op-row+.op-row{border-top:1px solid var(--line)}.op-row b{font-weight:500;color:var(--muted);text-align:right;min-width:0}.op-row b[data-s=ok]{color:var(--blue)}.op-row b[data-s=bad]{color:var(--bad)}' +
-    '.op-note{border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:12px 14px;display:grid;gap:6px}.op-note p,.op-tips{font-size:13px;color:var(--muted)}.op-tips{display:grid;gap:6px}.op-check{display:flex;gap:10px;align-items:flex-start}.op-check input{width:20px;height:20px;flex:none;margin:1px 0 0}.op-check small{display:block;color:var(--muted);font-size:12.5px}' +
+    '.op-note{border:1px solid var(--line);background:var(--surface-2);border-radius:12px;padding:12px 14px;display:grid;gap:6px}.op-note p,.op-tips,.op-size{font-size:13px;color:var(--muted)}.op-tips{display:grid;gap:6px}.op-check{display:flex;gap:10px;align-items:flex-start}.op-check input{width:20px;height:20px;flex:none;margin:1px 0 0}.op-check small{display:block;color:var(--muted);font-size:12.5px}' +
     '.op-first{position:fixed;inset:0;z-index:2000;overflow:auto;background:var(--bg);color:var(--ink);padding:max(48px,env(safe-area-inset-top)) 22px 40px}.op-first>div{max-width:460px;margin:0 auto;display:grid;gap:14px}.op-first h1{font-size:22px;margin:0}.op-first input{font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);width:100%;box-sizing:border-box}';
 
   /** 鍵がないとき（リンクの # のうしろが消えた、直接開いたなど）：リンクを貼ってもらう */

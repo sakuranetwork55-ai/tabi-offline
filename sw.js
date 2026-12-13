@@ -2,7 +2,7 @@
    - 画面のファイルは、入れたときに全部まとめて保存し、いつも保存したものから出す（電波がなくても同じ速さで開く）
    - 写真・文字の形・見たことのある地図は、一度出したものを保存して次から使う
    __VER__ と __FILES__ は build.js が入れる。中身が変わると __VER__ が変わり、新しい版が全部そろってから入れかわる */
-const APP = 'shiori-app-48c8f0790b25';
+const APP = 'shiori-app-7d6801621e92';
 const FILES = ["./","app.js","icon/icon-180.png","icon/icon-192.png","icon/icon-512.png","icon/icon-mask.png","manifest.webmanifest","pages/art.html","pages/bt.html","pages/dl.html","pages/ed.html","pages/fr.html","pages/uk.html","vendor/images/layers-2x.png","vendor/images/layers.png","vendor/images/marker-icon-2x.png","vendor/images/marker-icon.png","vendor/images/marker-shadow.png","vendor/leaflet.css","vendor/leaflet.js","vendor/opening_hours.min.js","vendor/suncalc.js"];
 const IMG = 'shiori-img', FONT = 'shiori-font', TILE = 'shiori-tile';
 const TILE_MAX = 1200;
